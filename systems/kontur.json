@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-11-30T15:01:42+00:00",
+  "generated_at": "2026-12-01T22:51:27+00:00",
   "id": "kontur",
   "organization": null,
   "design_system": "Kontur",
@@ -9,13 +9,13 @@
     "https://guides.kontur.ru/"
   ],
   "detail_url": "/systems/kontur",
-  "pages_indexed": 85,
+  "pages_indexed": 89,
   "coverage_status": "full",
   "hit_max_pages": false,
   "likely_spa": false,
-  "last_checked": "2026-11-01T11:00:37+00:00",
+  "last_checked": "2026-12-01T21:24:16+00:00",
   "last_modified": null,
-  "sitemap_last_modified": "2026-10-30T08:46:22Z",
+  "sitemap_last_modified": "2026-11-30T10:31:58Z",
   "resources": {
     "icons": [
       "https://guides.kontur.ru/re/sources/icons"
@@ -62,10 +62,6 @@
       "title": "Бесконечный скролл — Интерактивность — Принципы — Контур.Гайды"
     },
     {
-      "url": "https://guides.kontur.ru/re/sources/library",
-      "title": "Библиотеки — Библиотеки — Ресурсы — Контур.Гайды"
-    },
-    {
       "url": "https://guides.kontur.ru/principles/data/validation",
       "title": "Валидация — Данные — Принципы — Контур.Гайды"
     },
@@ -74,8 +70,12 @@
       "title": "Время отклика — Интерактивность — Принципы — Контур.Гайды"
     },
     {
+      "url": "https://guides.kontur.ru/re/sources/library",
+      "title": "Все библиотеки — Библиотеки — Ресурсы — Контур.Гайды"
+    },
+    {
       "url": "https://guides.kontur.ru/principles/user-research/choosingresearch",
-      "title": "Выбор метода ЮТ — Пользовательские исследования — Принципы — Контур.Гайды"
+      "title": "Выбор метода юзабилити-тестирования — Пользовательские исследования — Принципы — Контур.Гайды"
     },
     {
       "url": "https://guides.kontur.ru/principles/uidesigner/layouts",
@@ -94,6 +94,10 @@
       "title": "Данные в макетах — Текст — Принципы — Контур.Гайды"
     },
     {
+      "url": "https://guides.kontur.ru/principles/1c/modules",
+      "title": "Дизайн модулей 1С — Модули 1С — Принципы — Контур.Гайды"
+    },
+    {
       "url": "https://guides.kontur.ru/components/navigation/eschekalka",
       "title": "Ещёкалка — Навигация — Компоненты — Контур.Гайды"
     },
@@ -106,20 +110,16 @@
       "title": "Залипающие элементы — Интерактивность — Принципы — Контур.Гайды"
     },
     {
+      "url": "https://guides.kontur.ru/re/sources/icons",
+      "title": "Иконки интерфейса: библиотека Kontur Icons — Контур.Гайды"
+    },
+    {
       "url": "https://guides.kontur.ru/re/sources/icons-products",
       "title": "Иконки продуктов — Библиотеки — Ресурсы — Контур.Гайды"
     },
     {
-      "url": "https://guides.kontur.ru/re/sources/illustrations",
-      "title": "Иллюстрации — Библиотеки — Ресурсы — Контур.Гайды"
-    },
-    {
       "url": "https://guides.kontur.ru/principles/data/inline-editing",
       "title": "Инлайн-редактирование — Данные — Принципы — Контур.Гайды"
-    },
-    {
-      "url": "https://guides.kontur.ru/re/sources/icons",
-      "title": "Интерфейсные иконки — Библиотеки — Ресурсы — Контур.Гайды"
     },
     {
       "url": "https://guides.kontur.ru/principles/uidesigner/guides",
@@ -151,7 +151,7 @@
     },
     {
       "url": "https://guides.kontur.ru/",
-      "title": "Контур.Гайды"
+      "title": "Контур.Гайды — гайды по дизайну интерфейсов: принципы и компоненты"
     },
     {
       "url": "https://guides.kontur.ru/principles/base/layout",
@@ -171,11 +171,19 @@
     },
     {
       "url": "https://guides.kontur.ru/components/popup-elements/modal",
-      "title": "Модальное окно — Попап-элементы — Компоненты — Контур.Гайды"
+      "title": "Модальное окно: когда использовать, правила и примеры — Контур.Гайды"
     },
     {
       "url": "https://guides.kontur.ru/principles/base/grid",
       "title": "Модуль — Базовые — Принципы — Контур.Гайды"
+    },
+    {
+      "url": "https://guides.kontur.ru/principles/ai/ai-designation",
+      "title": "Обозначение в интерфейсе — Искусственный интеллект — Принципы — Контур.Гайды"
+    },
+    {
+      "url": "https://guides.kontur.ru/re/illustrations/object",
+      "title": "Объектные — Иллюстрации — Ресурсы — Контур.Гайды"
     },
     {
       "url": "https://guides.kontur.ru/principles/base/indents",
@@ -294,6 +302,14 @@
       "title": "Страницы ошибок — Экраны — Компоненты — Контур.Гайды"
     },
     {
+      "url": "https://guides.kontur.ru/re/illustrations/photo",
+      "title": "Сюжетные фото — Иллюстрации — Ресурсы — Контур.Гайды"
+    },
+    {
+      "url": "https://guides.kontur.ru/re/illustrations/story",
+      "title": "Сюжетные — Иллюстрации — Ресурсы — Контур.Гайды"
+    },
+    {
       "url": "https://guides.kontur.ru/principles/tables/tables",
       "title": "Таблицы — Таблицы — Принципы — Контур.Гайды"
     },
@@ -319,15 +335,15 @@
     },
     {
       "url": "https://guides.kontur.ru/components/selection-elements/toggle",
-      "title": "Тогл — Элементы выбора — Компоненты — Контур.Гайды"
+      "title": "Тогл (переключатель): когда использовать и как подписывать — Контур.Гайды"
     },
     {
       "url": "https://guides.kontur.ru/components/popup-elements/toast",
-      "title": "Тост — Попап-элементы — Компоненты — Контур.Гайды"
+      "title": "Тост (всплывающее уведомление): правила и примеры — Контур.Гайды"
     },
     {
       "url": "https://guides.kontur.ru/components/popup-elements/tooltip",
-      "title": "Тултип — Попап-элементы — Компоненты — Контур.Гайды"
+      "title": "Тултип (всплывающая подсказка): правила и примеры — Контур.Гайды"
     },
     {
       "url": "https://guides.kontur.ru/principles/base/dark-theme",
@@ -359,7 +375,7 @@
     },
     {
       "url": "https://guides.kontur.ru/components/selection-elements/checkbox",
-      "title": "Чекбокс — Элементы выбора — Компоненты — Контур.Гайды"
+      "title": "Чекбокс: когда использовать, состояния и примеры — Контур.Гайды"
     },
     {
       "url": "https://guides.kontur.ru/re/sources/templates",

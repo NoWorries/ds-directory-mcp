@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-11-30T15:01:42+00:00",
+  "generated_at": "2026-12-01T22:51:27+00:00",
   "id": "semi-design",
   "organization": null,
   "design_system": "Semi Design",
@@ -13,18 +13,18 @@
   "coverage_status": "full",
   "hit_max_pages": false,
   "likely_spa": false,
-  "last_checked": "2026-11-01T11:39:26+00:00",
+  "last_checked": "2026-12-01T22:04:04+00:00",
   "last_modified": null,
-  "sitemap_last_modified": "2026-10-09T09:38:32.779Z",
+  "sitemap_last_modified": "2026-11-23T06:49:47.382Z",
   "resources": {
     "github": [
       "https://github.com/YannLynn/semi-ai-chat-demo"
     ],
     "figma": [
-      "https://figma.com/file/TlLeWouyImYUexTmhdLiIn/D2C-Getting-Start-Demo",
-      "https://figma.com/file/TlLeWouyImYUexTmhdLiIn/D2C-Getting-Start-Demo%EF%BC%88Figma-Community%EF%BC%89",
+      "https://figma.com/community/file/1509783980598707066/semi-design-library",
       "https://figma.com/design/81rCf36kFTcxedsGgAibzd/Semi-Design--Base-",
-      "https://figma.com/community/file/1509783980598707066/semi-design-library"
+      "https://figma.com/file/TlLeWouyImYUexTmhdLiIn/D2C-Getting-Start-Demo%EF%BC%88Figma-Community%EF%BC%89",
+      "https://figma.com/file/TlLeWouyImYUexTmhdLiIn/D2C-Getting-Start-Demo"
     ],
     "mcp": [
       "https://modelcontextprotocol.io/"
@@ -38,14 +38,14 @@
   },
   "unverified_resources": {
     "github": [
-      "https://github.com/stipsan/scroll-into-view-if-needed",
-      "https://github.com/bvaughn/react-virtualized",
-      "https://github.com/yiminghe/async-validator",
-      "https://github.com/microsoft/vscode",
       "https://github.com/clauderic/dnd-kit",
-      "https://github.com/airbnb/lottie-web",
+      "https://github.com/bvaughn/react-virtualized",
       "https://github.com/clauderic/react-sortable-hoc",
-      "https://github.com/CassetteRocks/react-infinite-scroller"
+      "https://github.com/CassetteRocks/react-infinite-scroller",
+      "https://github.com/stipsan/scroll-into-view-if-needed",
+      "https://github.com/airbnb/lottie-web",
+      "https://github.com/microsoft/vscode",
+      "https://github.com/yiminghe/async-validator"
     ],
     "npm": [
       "https://npmjs.com/package/reset-css"
@@ -64,9 +64,9 @@
     "last_pushed": "2025-11-12T09:26:27Z"
   },
   "npm_meta": {
-    "latest_version": "2.104.0",
-    "last_published": "2026-10-09T09:07:15.221Z",
-    "weekly_downloads": 233
+    "latest_version": "2.105.2",
+    "last_published": "2026-11-24T03:58:08.591Z",
+    "weekly_downloads": 2373
   },
   "indexed_pages": [
     {

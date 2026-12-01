@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-11-30T15:01:42+00:00",
+  "generated_at": "2026-12-01T22:51:27+00:00",
   "id": "siemens-ix",
   "organization": null,
   "design_system": "Siemens iX",
@@ -9,72 +9,56 @@
     "https://ix.siemens.io/"
   ],
   "detail_url": "/systems/siemens-ix",
-  "pages_indexed": 273,
-  "coverage_status": "full",
-  "hit_max_pages": false,
+  "pages_indexed": 293,
+  "coverage_status": "partial",
+  "hit_max_pages": true,
   "likely_spa": false,
-  "last_checked": "2026-11-04T12:40:53+00:00",
-  "last_modified": "Fri, 30 Oct 2026 09:52:38 GMT",
+  "last_checked": "2026-12-01T22:06:43+00:00",
+  "last_modified": "Wed, 25 Nov 2026 11:27:13 GMT",
   "sitemap_last_modified": null,
   "resources": {
     "github": [
-      "https://github.com/siemens/ix",
       "https://github.com/siemens/ix-icons",
-      "https://github.com/yagizhanNY/siemens-ix-blazor"
+      "https://github.com/siemens/ix"
     ],
     "figma": [
+      "https://figma.com/design/KbgPxj7qLgngXkJfnDM4Ty/SDL-AI-UX-Guidelines",
       "https://figma.com/design/lqjt9c5IzzwQ4eJ4nqG7Kv/AI-Terminology",
-      "https://figma.com/design/KbgPxj7qLgngXkJfnDM4Ty/SDL-AI-UX-Guidelines"
-    ],
-    "markdown_docs": [
-      "https://github.com/siemens/ix/blob/main/CONTRIBUTING.md"
+      "https://figma.com/design/7QfrdFpMmjDSDFDhTXwhZs/Product-illustrations",
+      "https://figma.com/design/r2nqdNNXXZtPmWuVjIlM1Q/iX-Components"
     ],
     "mcp": [
-      "https://ix.siemens.io/docs/home/mcp-server.md",
-      "https://ix.siemens.io/docs/home/mcp-server",
-      "https://ix.siemens.io//docs/home/mcp-server"
+      "https://ix.siemens.io/docs/home/mcp-server"
+    ],
+    "skills": [
+      "https://ix.siemens.io/docs/home/agent-skill.md"
     ],
     "icons": [
-      "https://brandville.siemens.com/en/design-elements/icons/ui-icons",
-      "https://ix.siemens.io/docs/icons/developing-with-icons.md",
-      "https://ix.siemens.io/docs/icons/design-new-icons.md",
-      "https://ix.siemens.io/docs/icons/design-new-icons",
-      "https://ix.siemens.io/docs/icons/icon-library.md",
-      "https://ix.siemens.io//docs/icons/icon-library",
-      "https://ix.siemens.io//docs/icons/design-new-icons",
-      "https://ix.siemens.io//docs/icons/icon-usage",
-      "https://ix.siemens.io/docs/icons/developing-with-icons",
-      "https://ix.siemens.io/docs/icons/icon-library",
-      "https://ix.siemens.io/docs/icons/icon-usage.md",
-      "https://ix.siemens.io/docs/icons/icon-usage",
-      "https://ix.siemens.io//docs/icons/developing-with-icons"
+      "https://ix.siemens.io/docs/icon-library/icons",
+      "https://ix.siemens.io/docs/icons/icon-library"
     ],
     "agent_instructions": [
       "https://ix.siemens.io/llms.txt",
       "https://ix.siemens.io/llms-full.txt"
     ]
   },
-  "unverified_resources": {
-    "github": [
-      "https://github.com/Rich-Harris/degit"
-    ],
-    "npm": [
-      "https://npmjs.com/package/@axe-core/playwright"
-    ]
-  },
+  "unverified_resources": {},
   "content_signals": {
+    "figma_code_connect": true,
+    "exemplars": true,
     "dark_mode": true,
+    "prohibition": true,
     "frameworks": [
-      "Angular",
       "React",
       "Vue",
+      "Angular",
       "Web Components"
     ]
   },
   "github_meta": {
     "license": "MIT",
-    "stars": 389,
-    "last_pushed": "2026-11-04T12:20:15Z"
+    "stars": 52,
+    "last_pushed": "2026-11-24T14:17:16Z"
   },
   "npm_meta": null,
   "indexed_pages": [
@@ -101,6 +85,10 @@
     {
       "url": "https://ix.siemens.io/docs/guidelines/language/formatting/addresses",
       "title": "Addresses | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/home/agent-skill",
+      "title": "Agent skill | Siemens Industrial Experience"
     },
     {
       "url": "https://ix.siemens.io/docs/guidelines/language/support-and-resources/AI-and-UX-writing",
@@ -203,6 +191,10 @@
       "title": "Button - Code | Siemens Industrial Experience"
     },
     {
+      "url": "https://ix.siemens.io/docs/components/button/language",
+      "title": "Button - Language | Siemens Industrial Experience"
+    },
+    {
       "url": "https://ix.siemens.io/docs/components/button/guide",
       "title": "Button - Usage | Siemens Industrial Experience"
     },
@@ -295,6 +287,10 @@
       "title": "Color palette | Siemens Industrial Experience"
     },
     {
+      "url": "https://ix.siemens.io/docs/home/releases/compatibility",
+      "title": "Compatibility matrix | Siemens Industrial Experience"
+    },
+    {
       "url": "https://ix.siemens.io/docs/home/releases/compatibility-v5",
       "title": "Compatibility matrix | Siemens Industrial Experience"
     },
@@ -353,6 +349,10 @@
     {
       "url": "https://ix.siemens.io/docs/components/date-dropdown/code",
       "title": "Date dropdown - Code | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/components/date-dropdown/guide",
+      "title": "Date dropdown - Usage | Siemens Industrial Experience"
     },
     {
       "url": "https://ix.siemens.io/docs/components/input-date/code",
@@ -627,6 +627,18 @@
       "title": "Inclusive language | Siemens Industrial Experience"
     },
     {
+      "url": "https://ix.siemens.io/docs/components/info-page/code",
+      "title": "Info page - Code | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/components/info-page/guide",
+      "title": "Info page - Usage | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/components/info-page/language",
+      "title": "Info pages - Writing | Siemens Industrial Experience"
+    },
+    {
       "url": "https://ix.siemens.io/docs/guidelines/language/messaging/infotips",
       "title": "Infotips | Siemens Industrial Experience"
     },
@@ -679,12 +691,24 @@
       "title": "Link button - Code | Siemens Industrial Experience"
     },
     {
+      "url": "https://ix.siemens.io/docs/components/link-button/language",
+      "title": "Link button - Language | Siemens Industrial Experience"
+    },
+    {
       "url": "https://ix.siemens.io/docs/components/link-button/guide",
       "title": "Link button - Usage | Siemens Industrial Experience"
     },
     {
       "url": "https://ix.siemens.io/docs/guidelines/conversational-design/resources/links",
       "title": "Links | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/components/list/code",
+      "title": "List - Code | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/components/list/guide",
+      "title": "List - Usage | Siemens Industrial Experience"
     },
     {
       "url": "https://ix.siemens.io/docs/components/loading-modal/code",
@@ -729,6 +753,10 @@
     {
       "url": "https://ix.siemens.io/docs/home/migration/uxt",
       "title": "Migration from UXT 2.7.0 | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/home/migration/migration-overview",
+      "title": "Migration overview | Siemens Industrial Experience"
     },
     {
       "url": "https://ix.siemens.io/docs/guidelines/mobile/mobile-app-dev",
@@ -923,6 +951,10 @@
       "title": "Siemens iX — llms.txt"
     },
     {
+      "url": "https://ix.siemens.io/docs/styles/sizing",
+      "title": "Sizing | Siemens Industrial Experience"
+    },
+    {
       "url": "https://ix.siemens.io/docs/components/slider/code",
       "title": "Slider - Code | Siemens Industrial Experience"
     },
@@ -949,6 +981,14 @@
     {
       "url": "https://ix.siemens.io/docs/home/getting-started/starter-app",
       "title": "Starter apps | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/styles/overview/code",
+      "title": "Styles - Code | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/styles/overview/guide",
+      "title": "Styles - Overview | Siemens Industrial Experience"
     },
     {
       "url": "https://ix.siemens.io/docs/guidelines/conversational-design/essentials/system-presonas",
@@ -1015,6 +1055,10 @@
       "title": "Toast messages | Siemens Industrial Experience"
     },
     {
+      "url": "https://ix.siemens.io/docs/components/toggle/code",
+      "title": "Toggle - Code | Siemens Industrial Experience"
+    },
+    {
       "url": "https://ix.siemens.io/docs/components/toggle/guide",
       "title": "Toggle - Usage | Siemens Industrial Experience"
     },
@@ -1061,6 +1105,26 @@
     {
       "url": "https://ix.siemens.io/docs/guidelines/language/menu-functions-and-ui-labels/ui-terminology",
       "title": "UI terminology | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/home/migration/2_0_0",
+      "title": "Upgrade to V2 | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/home/migration/3_0_0",
+      "title": "Upgrade to V3 | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/home/migration/4_0_0",
+      "title": "Upgrade to V4 | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/home/migration/5_0_0",
+      "title": "Upgrade to V5 | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/home/migration/6_0_0",
+      "title": "Upgrade to V6 | Siemens Industrial Experience"
     },
     {
       "url": "https://ix.siemens.io/docs/components/upload/code",

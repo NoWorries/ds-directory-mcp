@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-11-30T15:01:42+00:00",
+  "generated_at": "2026-12-01T22:51:27+00:00",
   "id": "nhs-uk-service-manual",
   "organization": "NHS.UK",
   "design_system": "Service Manual",
@@ -9,32 +9,32 @@
     "https://service-manual.nhs.uk/"
   ],
   "detail_url": "/systems/nhs-uk-service-manual",
-  "pages_indexed": 221,
-  "coverage_status": "full",
-  "hit_max_pages": false,
+  "pages_indexed": 223,
+  "coverage_status": "partial",
+  "hit_max_pages": true,
   "likely_spa": false,
-  "last_checked": "2026-11-04T12:35:47+00:00",
+  "last_checked": "2026-12-01T21:46:20+00:00",
   "last_modified": null,
   "sitemap_last_modified": null,
   "resources": {
     "github": [
-      "https://github.com/NHSDigital/nhsuk-react-components",
-      "https://github.com/nhsuk/nhsuk-service-manual-backlog",
+      "https://github.com/NHSDigital/nhsuk-frontend-jinja",
       "https://github.com/nhsuk/nhsuk-frontend",
-      "https://github.com/NHSDigital/nhsuk-frontend-jinja"
+      "https://github.com/NHSDigital/nhsuk-react-components",
+      "https://github.com/nhsuk/nhsuk-service-manual-backlog"
     ],
     "figma": [
       "https://figma.com/community/file/1217465175363344449/nhs-figma-design-system"
     ],
     "icons": [
+      "https://service-manual.nhs.uk/design-system/styles/icons",
       "https://service-manual.nhs.uk/design-example/styles/icons/chevron-right-circle",
       "https://service-manual.nhs.uk/design-example/styles/icons/arrows",
-      "https://service-manual.nhs.uk/design-example/styles/icons/user",
       "https://service-manual.nhs.uk/design-example/styles/icons/tick-and-cross",
-      "https://service-manual.nhs.uk/design-system/styles/icons",
-      "https://service-manual.nhs.uk/design-example/styles/icons/sizes",
+      "https://service-manual.nhs.uk/design-example/styles/icons/arrow-right-circle",
       "https://service-manual.nhs.uk/design-example/styles/icons/search",
-      "https://service-manual.nhs.uk/design-example/styles/icons/arrow-right-circle"
+      "https://service-manual.nhs.uk/design-example/styles/icons/sizes",
+      "https://service-manual.nhs.uk/design-example/styles/icons/user"
     ]
   },
   "unverified_resources": {},
@@ -43,9 +43,9 @@
     "governance_model": true
   },
   "github_meta": {
-    "license": "MIT",
-    "stars": 79,
-    "last_pushed": "2026-11-03T11:42:12Z"
+    "license": null,
+    "stars": 5,
+    "last_pushed": "2026-11-25T16:21:18Z"
   },
   "npm_meta": null,
   "indexed_pages": [
@@ -156,6 +156,10 @@
     {
       "url": "https://service-manual.nhs.uk/design-system/components/breadcrumbs",
       "title": "Breadcrumbs – NHS digital service manual"
+    },
+    {
+      "url": "https://service-manual.nhs.uk/content/british-sign-language-bsl-quality-assurance-standard",
+      "title": "British Sign Language (BSL) quality assurance standard – NHS digital service manual"
     },
     {
       "url": "https://service-manual.nhs.uk/content/british-sign-language-BSL-quality-assurance-standard",
@@ -908,6 +912,10 @@
     {
       "url": "https://service-manual.nhs.uk/design-system/components/warning-callout",
       "title": "Warning callout – NHS digital service manual"
+    },
+    {
+      "url": "https://service-manual.nhs.uk/accessibility/what-all-nhs-services-need-to-do",
+      "title": "What all NHS services need to do about accessibility – NHS digital service manual"
     },
     {
       "url": "https://service-manual.nhs.uk/accessibility/what-all-NHS-services-need-to-do",

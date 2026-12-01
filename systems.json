@@ -1,8 +1,8 @@
 {
   "$schema": "./design-system.schema.json",
-  "generated_at": "2026-11-30T15:01:42+00:00",
+  "generated_at": "2026-12-01T22:51:27+00:00",
   "data_as_of": "2026-09-13T22:41:54+00:00",
-  "total_systems": 169,
+  "total_systems": 168,
   "systems": [
     {
       "id": "adeo-mozaic-design-system",
@@ -525,7 +525,7 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:02:11+00:00",
+      "last_checked": "2026-12-01T20:21:56+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
@@ -5367,35 +5367,30 @@
       ],
       "detail_url": "/systems/atlassian-atlassian-design-system",
       "pages_indexed": 306,
-      "coverage_status": "full",
-      "hit_max_pages": false,
+      "coverage_status": "partial",
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-11T12:01:59+00:00",
-      "last_modified": "Wed, 11 Nov 2026 01:58:23 GMT",
+      "last_checked": "2026-12-01T20:30:21+00:00",
+      "last_modified": "Tue, 01 Dec 2026 20:23:11 GMT",
       "sitemap_last_modified": null,
       "resources": {
-        "github": [
-          "https://github.com/atlassian-labs/react-resource-router"
-        ],
         "storybook": [
           "https://atlassian.design/components/storybook-addon-design-system"
         ],
         "icons": [
-          "https://atlassian.design/components/icon",
-          "https://unpkg.com/@atlaskit/icon/dist",
-          "https://atlaskit.atlassian.com/packages/design-system/icon",
-          "https://npmjs.com/package/@atlaskit/icon",
-          "https://atlassian.design/components/icon/icon-tile/examples",
-          "https://atlassian.design/components/icon/icon-tile/code",
-          "https://atlassian.design/components/icon/icon-tile",
-          "https://atlassian.design/components/icon/code",
-          "https://atlassian.design/components/icon/usage",
-          "https://atlassian.design/components/icon/icon-tile/usage",
           "https://atlassian.design/components/icon/icon-explorer",
+          "https://bitbucket.org/atlassian/atlassian-frontend-mirror/src/master/design-system/icon",
           "https://atlassian.design/components/icon/changelog",
-          "https://atlassian.design/components/banner/code/packages/design-system/icon",
+          "https://atlassian.design/components/icon/icon-tile/usage",
           "https://atlassian.design/components/icon/examples",
-          "https://bitbucket.org/atlassian/atlassian-frontend-mirror/src/master/design-system/icon"
+          "https://npmjs.com/package/@atlaskit/icon",
+          "https://atlassian.design/components/icon/animated-icon-trigger",
+          "https://atlassian.design/components/icon/icon-tile",
+          "https://atlassian.design/components/icon",
+          "https://atlassian.design/components/icon/code",
+          "https://unpkg.com/@atlaskit/icon/dist",
+          "https://atlassian.design/components/icon/usage",
+          "https://atlassian.design/components/icon/animated-icon"
         ],
         "agent_instructions": [
           "https://atlassian.design/llms.txt",
@@ -5403,46 +5398,12 @@
         ]
       },
       "unverified_resources": {
-        "github": [
-          "https://github.com/alexreardon/pdnd-react-tailwind",
-          "https://github.com/dotnize/pdnd-solid-tailwind",
-          "https://github.com/alexreardon/bind-event-listener",
-          "https://github.com/alexreardon/pdnd-vanilla-tailwind",
-          "https://github.com/frenicohansen/pdnd-vue",
-          "https://github.com/frenicohansen/pdnd-nuxt"
-        ],
         "npm": [
-          "https://npmjs.com/package/@atlaskit/flag",
-          "https://npmjs.com/package/@atlaskit/heading",
-          "https://npmjs.com/package/@atlaskit/dropdown-menu",
-          "https://npmjs.com/package/@atlaskit/icon",
-          "https://npmjs.com/package/@atlaskit/pragmatic-drag-and-drop-hitbox",
-          "https://npmjs.com/package/@atlaskit/image",
-          "https://npmjs.com/package/@atlaskit/logo",
-          "https://npmjs.com/package/@atlaskit/form",
-          "https://npmjs.com/package/@atlaskit/tokens",
-          "https://npmjs.com/package/@atlaskit/avatar",
-          "https://npmjs.com/package/@atlaskit/modal-dialog",
           "https://npmjs.com/package/@atlaskit/eslint-plugin-design-system",
-          "https://npmjs.com/package/@atlaskit/onboarding",
-          "https://npmjs.com/package/@atlaskit/primitives",
-          "https://npmjs.com/package/@atlaskit/link",
-          "https://npmjs.com/package/@atlaskit/tooltip",
-          "https://npmjs.com/package/@atlaskit/css-reset",
-          "https://npmjs.com/package/@atlaskit/button",
-          "https://npmjs.com/package/@atlaskit/spotlight",
-          "https://npmjs.com/package/@atlaskit/menu",
-          "https://npmjs.com/package/@atlaskit/empty-state",
-          "https://npmjs.com/package/@atlaskit/banner",
-          "https://npmjs.com/package/@atlaskit/stylelint-design-system",
-          "https://npmjs.com/package/@atlaskit/inline-message",
-          "https://npmjs.com/package/@atlaskit/visually-hidden",
-          "https://npmjs.com/package/@atlaskit/section-message",
-          "https://npmjs.com/package/@atlaskit/object",
+          "https://npmjs.com/package/@atlaskit/avatar",
+          "https://npmjs.com/package/@atlaskit/icon",
           "https://npmjs.com/package/@atlaskit/codemod-cli",
-          "https://npmjs.com/package/@atlaskit/app-provider",
-          "https://npmjs.com/package/@atlaskit/tile",
-          "https://npmjs.com/package/@atlaskit/code"
+          "https://npmjs.com/package/@atlaskit/primitives"
         ]
       },
       "content_signals": {
@@ -6698,9 +6659,9 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:05:58+00:00",
+      "last_checked": "2026-12-01T20:26:31+00:00",
       "last_modified": null,
-      "sitemap_last_modified": "2026-11-01T10:35:11+01:00",
+      "sitemap_last_modified": "2026-12-01T20:35:12+01:00",
       "resources": {
         "agent_instructions": [
           "https://www.audi.com/llms.txt"
@@ -6938,7 +6899,7 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:07:57+00:00",
+      "last_checked": "2026-12-01T20:28:09+00:00",
       "last_modified": "Mon, 10 Aug 2026 06:03:16 GMT",
       "sitemap_last_modified": null,
       "resources": {
@@ -8627,7 +8588,7 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:08:58+00:00",
+      "last_checked": "2026-12-01T20:28:55+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
@@ -8659,60 +8620,38 @@
         "https://cloudscape.design/"
       ],
       "detail_url": "/systems/aws-cloudscape-design-system",
-      "pages_indexed": 157,
-      "coverage_status": "full",
-      "hit_max_pages": false,
+      "pages_indexed": 159,
+      "coverage_status": "partial",
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-04T12:08:04+00:00",
-      "last_modified": "Wed, 04 Nov 2026 11:51:38 GMT",
+      "last_checked": "2026-12-01T20:32:50+00:00",
+      "last_modified": "Sat, 21 Nov 2026 00:31:47 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "github": [
-          "https://github.com/cloudscape-design/components",
-          "https://github.com/cloudscape-design/jest-preset"
-        ],
-        "figma": [
-          "https://figma.com/design/fwbGAQCAvHX0rcmxxTTmV8/%5BCDS%5D-Foundations"
+          "https://github.com/cloudscape-design/components"
         ],
         "markdown_docs": [
-          "https://github.com/cloudscape-design/components/blob/main/CONTRIBUTING.md",
-          "https://github.com/cloudscape-design/jest-preset/blob/main/README.md"
-        ],
-        "agent_instructions": [
-          "https://cloudscape.design/llms.txt"
-        ],
-        "npm": [
-          "https://npmjs.com/package/@cloudscape-design/global-styles",
-          "https://npmjs.com/package/@cloudscape-design/collection-hooks"
+          "https://github.com/cloudscape-design/components/blob/main/CONTRIBUTING.md"
         ],
         "icons": [
           "https://cloudscape.design/components/icon"
-        ]
-      },
-      "unverified_resources": {
-        "github": [
-          "https://github.com/NMFR/optimize-css-assets-webpack-plugin",
-          "https://github.com/testing-library/react-testing-library",
-          "https://github.com/modosc/global-jsdom",
-          "https://github.com/webpack-contrib/mini-css-extract-plugin",
-          "https://github.com/csstools/stylelint-use-logical"
         ],
-        "npm": [
-          "https://npmjs.com/package/normalize.css"
+        "agent_instructions": [
+          "https://cloudscape.design/llms.txt"
         ]
       },
+      "unverified_resources": {},
       "content_signals": {
         "dark_mode": true,
-        "tokens_format": "DTCG",
-        "cli_scaffolding": true,
         "frameworks": [
           "React"
         ]
       },
       "github_meta": {
         "license": "Apache-2.0",
-        "stars": 2675,
-        "last_pushed": "2026-11-04T11:38:08Z"
+        "stars": 2692,
+        "last_pushed": "2026-12-01T18:44:38Z"
       },
       "npm_meta": {
         "latest_version": "1.0.72",
@@ -8767,6 +8706,10 @@
         {
           "url": "https://cloudscape.design/gen-ai/patterns/artifact-previews",
           "title": "Artifact previews - Cloudscape Design System"
+        },
+        {
+          "url": "https://cloudscape.design/components/table-atomic-components/examples",
+          "title": "Atomic table examples - Cloudscape Design System"
         },
         {
           "url": "https://cloudscape.design/patterns/resource-management/edit/attribute-editing",
@@ -9253,6 +9196,10 @@
           "title": "Support prompts - Cloudscape Design System"
         },
         {
+          "url": "https://cloudscape.design/components/table-atomic-components",
+          "title": "Table atomic components - Cloudscape Design System"
+        },
+        {
           "url": "https://cloudscape.design/patterns/resource-management/view/table-view",
           "title": "Table view - Cloudscape Design System"
         },
@@ -9422,7 +9369,7 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:13:47+00:00",
+      "last_checked": "2026-12-01T20:34:10+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
@@ -9534,46 +9481,46 @@
       ],
       "detail_url": "/systems/benevity-skyline",
       "pages_indexed": 154,
-      "coverage_status": "full",
-      "hit_max_pages": false,
+      "coverage_status": "partial",
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-04T12:01:45+00:00",
+      "last_checked": "2026-12-01T20:36:54+00:00",
       "last_modified": "Thu, 26 Oct 2023 22:55:47 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "figma": [
-          "https://figma.com/file/36qGJNr3QY1dFI1cvwyj7s/PX-Tool-Kit",
-          "https://figma.com/file/36qGJNr3QY1dFI1cvwyj7s/Presentation-Kit",
+          "https://figma.com/file/kwQnx660zNTXdRKrcnmGqS/Figma-API-Embed---Layout-%26-Spacing",
           "https://figma.com/proto/KO7hp8rwUXq1s7DvAU25Wr/Skyline-A-Z-Product-Glossary",
           "https://figma.com/proto/PkGqofp1FSqPa72hlkgk3dDL/Developer-Tutorial-on-Figma",
-          "https://figma.com/file/kwQnx660zNTXdRKrcnmGqS/Figma-API-Embed---Layout-%26-Spacing",
+          "https://figma.com/file/36qGJNr3QY1dFI1cvwyj7s/Presentation-Kit",
+          "https://figma.com/file/36qGJNr3QY1dFI1cvwyj7s/PX-Tool-Kit",
           "https://figma.com/file/LyqZZbxD6h0O7fOTKDG3TmON/Skyline-UI-Kit"
         ],
         "icons": [
+          "https://stash.benevity.org/projects/WEB/repos/skyline/browse/packages/icons/CHANGELOG.md",
           "https://skyline.benevity.org/components/icons",
-          "https://skyline.benevity.org/components/images-and-icons/icons",
-          "https://stash.benevity.org/projects/WEB/repos/skyline/browse/packages/icons/CHANGELOG.md"
+          "https://skyline.benevity.org/components/images-and-icons/icons"
         ]
       },
       "unverified_resources": {
         "github": [
-          "https://github.com/randyrants/sharpkeys",
-          "https://github.com/csstools/postcss-preset-env",
           "https://github.com/sass-mq/sass-mq",
-          "https://github.com/vuejs/composition-api",
-          "https://github.com/atlassian/changesets"
+          "https://github.com/csstools/postcss-preset-env",
+          "https://github.com/randyrants/sharpkeys",
+          "https://github.com/atlassian/changesets",
+          "https://github.com/vuejs/composition-api"
         ],
         "npm": [
+          "https://npmjs.com/package/vue-svg-loader",
           "https://npmjs.com/package/css-vars-ponyfill",
-          "https://npmjs.com/package/style-resources-loader",
-          "https://npmjs.com/package/vue-svg-loader"
+          "https://npmjs.com/package/style-resources-loader"
         ]
       },
       "content_signals": {
         "tokens_format": "Style Dictionary",
         "frameworks": [
-          "Vue",
-          "React"
+          "React",
+          "Vue"
         ]
       },
       "github_meta": {
@@ -9700,7 +9647,7 @@
           "title": "Checkbox Input | Skyline, Benevity's Design System."
         },
         {
-          "url": "https://skyline.benevity.org/utilities/color",
+          "url": "https://skyline.benevity.org/design/color",
           "title": "Color | Skyline, Benevity's Design System."
         },
         {
@@ -9708,7 +9655,7 @@
           "title": "Color | Skyline, Benevity's Design System."
         },
         {
-          "url": "https://skyline.benevity.org/design/color",
+          "url": "https://skyline.benevity.org/utilities/color",
           "title": "Color | Skyline, Benevity's Design System."
         },
         {
@@ -14845,7 +14792,7 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:17:46+00:00",
+      "last_checked": "2026-12-01T20:37:53+00:00",
       "last_modified": "Mon, 22 Apr 2024 16:35:43 GMT",
       "sitemap_last_modified": null,
       "resources": {
@@ -15186,7 +15133,7 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:21:25+00:00",
+      "last_checked": "2026-12-01T20:40:51+00:00",
       "last_modified": "Mon, 25 Sep 2017 19:39:08 GMT",
       "sitemap_last_modified": null,
       "resources": {},
@@ -15218,8 +15165,8 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:25:31+00:00",
-      "last_modified": "Thu, 29 Oct 2026 20:56:27 GMT",
+      "last_checked": "2026-12-01T20:43:57+00:00",
+      "last_modified": "Tue, 01 Dec 2026 19:28:53 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "github": [
@@ -15241,7 +15188,6 @@
         ]
       },
       "content_signals": {
-        "accessibility_conformance": "WCAG 2.0 AA",
         "frameworks": [
           "React",
           "Web Components"
@@ -15249,8 +15195,8 @@
       },
       "github_meta": {
         "license": "CC0-1.0",
-        "stars": 60,
-        "last_pushed": "2026-10-29T20:55:45Z"
+        "stars": 62,
+        "last_pushed": "2026-12-01T19:28:00Z"
       },
       "npm_meta": null,
       "indexed_pages": [
@@ -16190,7 +16136,7 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:27:07+00:00",
+      "last_checked": "2026-12-01T20:47:32+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
@@ -17317,16 +17263,16 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:30:50+00:00",
+      "last_checked": "2026-12-01T20:52:03+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
         "figma": [
           "https://figma.com/design/A1xWacpiD78gQSVpaXwjLV/%F0%9F%94%B7-Brand---Logos",
-          "https://figma.com/design/n3jbrOBHjKLMKuZ1baDcRb/%F0%9F%94%B7-brand-estonia-%7C-social-media",
           "https://figma.com/design/27fMG3SrUcYhLhyNTmsuV3/%F0%9F%92%8E-DDS-2.0---WIP",
+          "https://figma.com/design/G4alDnApAMevLkdNKPG4fgRu/%F0%9F%94%B7-Brand---Icons",
           "https://figma.com/design/NZMXNJpfAvyw7GkdxaAexw/%F0%9F%94%B7-Brand---Shapes",
-          "https://figma.com/design/G4alDnApAMevLkdNKPG4fgRu/%F0%9F%94%B7-Brand---Icons"
+          "https://figma.com/design/n3jbrOBHjKLMKuZ1baDcRb/%F0%9F%94%B7-brand-estonia-%7C-social-media"
         ]
       },
       "unverified_resources": {},
@@ -17554,7 +17500,7 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:29:16+00:00",
+      "last_checked": "2026-12-01T20:53:18+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
@@ -17586,7 +17532,7 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:30:45+00:00",
+      "last_checked": "2026-12-01T20:54:48+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {},
@@ -20599,7 +20545,7 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:36:28+00:00",
+      "last_checked": "2026-12-01T20:58:44+00:00",
       "last_modified": "Mon, 30 May 2022 18:41:16 GMT",
       "sitemap_last_modified": "2022-05-10T15:04:48+00:00",
       "resources": {},
@@ -20665,8 +20611,8 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:36:54+00:00",
-      "last_modified": "Fri, 30 Oct 2026 17:41:19 GMT",
+      "last_checked": "2026-12-01T21:00:03+00:00",
+      "last_modified": "Tue, 01 Dec 2026 14:02:24 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "agent_instructions": [
@@ -21209,54 +21155,55 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:49:27+00:00",
-      "last_modified": "Sat, 31 Oct 2026 09:34:25 GMT",
-      "sitemap_last_modified": "2026-10-30",
+      "last_checked": "2026-12-01T21:11:26+00:00",
+      "last_modified": "Mon, 30 Nov 2026 20:29:15 GMT",
+      "sitemap_last_modified": "2026-11-30",
       "resources": {
         "github": [
-          "https://github.com/hashicorp/react-components",
-          "https://github.com/hashicorp/design-system"
+          "https://github.com/hashicorp/design-system",
+          "https://github.com/hashicorp/react-components"
         ],
         "figma": [
-          "https://figma.com/design/uX4OEaJQdWfzULADchjAeN/HDS-Foundations-v2.0",
-          "https://figma.com/design/TLnoT5AYQfy3tZ0H68BgOr/HDS-Icons",
-          "https://figma.com/design/vqhh0wWZ8PwnRkvh1jk7jB/Utilities-UI-Kit",
           "https://figma.com/design/EEfM1jjqLfUv59eYLopn5x/HDS-A11Y-Helper-UI-Kit",
-          "https://figma.com/design/5Pv32j4QiOOD8lkFTD1dxC/HDS-Patterns-v2.0",
           "https://figma.com/design/w0ukydeAsbv6sJirLxZMBo/HDS-Wireframes",
+          "https://figma.com/design/5Pv32j4QiOOD8lkFTD1dxC/HDS-Patterns-v2.0",
+          "https://figma.com/design/vqhh0wWZ8PwnRkvh1jk7jB/Utilities-UI-Kit",
+          "https://figma.com/design/uX4OEaJQdWfzULADchjAeN/HDS-Foundations-v2.0",
           "https://figma.com/design/k34tT4poC2p1RBQxVwZhW5/-Alpha--Carbon-Charts-Library-Kit-%E2%80%93-Carbon-Design-System--Copy-",
-          "https://figma.com/design/iweq3r2Pi8xiJfD9e6lOhF/HDS-Components-v2.0"
+          "https://figma.com/design/TLnoT5AYQfy3tZ0H68BgOr/HDS-Icons",
+          "https://figma.com/design/iweq3r2Pi8xiJfD9e6lOhF/HDS-Components-v2.0",
+          "https://figma.com/design/YAnB1jKx0yCUL29j6uSLpg/-v11--Carbon-Design-System"
         ],
         "markdown_docs": [
+          "https://github.com/hashicorp/design-system/blob/main/packages/components/README.md",
           "https://github.com/hashicorp/design-system/blob/main/packages/tokens/CONTRIBUTING.md",
           "https://github.com/hashicorp/design-system/blob/main/packages/components/CONTRIBUTING.md",
-          "https://github.com/hashicorp/design-system/blob/main/packages/tokens/README.md",
-          "https://github.com/hashicorp/design-system/blob/main/packages/components/README.md"
+          "https://github.com/hashicorp/design-system/blob/main/packages/tokens/README.md"
         ],
         "mcp": [
-          "https://helios.hashicorp.design/tooling/mcp-server",
-          "https://modelcontextprotocol.io/"
+          "https://modelcontextprotocol.io/",
+          "https://helios.hashicorp.design/tooling/mcp-server"
         ],
         "npm": [
           "https://npmjs.com/package/@hashicorp/design-system-mcp"
         ],
         "icons": [
+          "https://helios.hashicorp.design/icons/library",
           "https://helios.hashicorp.design/components/icon",
-          "https://carbondesignsystem.com/elements/icons/library",
-          "https://helios.hashicorp.design/icons/library"
+          "https://carbondesignsystem.com/elements/icons/library"
         ]
       },
       "unverified_resources": {
         "github": [
-          "https://github.com/josemarluedke/ember-focus-trap",
           "https://github.com/cibernox/ember-power-select",
-          "https://github.com/NullVoxPopuli/ember-composable-helpers",
           "https://github.com/ember-a11y/ember-a11y-refocus",
-          "https://github.com/ember-a11y/ember-a11y-testing",
-          "https://github.com/ember-template-lint/ember-template-lint",
           "https://github.com/ember-a11y/a11y-announcer",
-          "https://github.com/ember-intl/ember-intl",
           "https://github.com/simplabs/ember-test-selectors",
+          "https://github.com/ember-intl/ember-intl",
+          "https://github.com/josemarluedke/ember-focus-trap",
+          "https://github.com/ember-a11y/ember-a11y-testing",
+          "https://github.com/NullVoxPopuli/ember-composable-helpers",
+          "https://github.com/ember-template-lint/ember-template-lint",
           "https://github.com/ember-cli/ember-page-title"
         ]
       },
@@ -21265,20 +21212,21 @@
         "tokens_format": "Style Dictionary",
         "codemods": true,
         "accessibility_conformance": "WCAG 2.2 AA",
+        "validation_loop": true,
         "frameworks": [
-          "React",
-          "Web Components"
+          "Web Components",
+          "React"
         ]
       },
       "github_meta": {
         "license": "MPL-2.0",
-        "stars": 62,
-        "last_pushed": "2025-12-15T21:50:30Z"
+        "stars": 521,
+        "last_pushed": "2026-12-01T20:58:42Z"
       },
       "npm_meta": {
-        "latest_version": "0.2.2",
-        "last_published": "2026-10-07T11:35:00.606Z",
-        "weekly_downloads": 2071
+        "latest_version": "0.2.3",
+        "last_published": "2026-11-09T21:26:03.658Z",
+        "weekly_downloads": 1899
       },
       "indexed_pages": [
         {
@@ -21639,7 +21587,7 @@
         },
         {
           "url": "https://helios.hashicorp.design/testing/markdown/remove-auto-p-playground",
-          "title": "Remove auto p playground | Helios Design System | Remove auto p playground | Helios Design System"
+          "title": "Remove auto p playground | Helios Design System"
         },
         {
           "url": "https://helios.hashicorp.design/components/reveal",
@@ -21796,8 +21744,8 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:42:30+00:00",
-      "last_modified": "Sat, 31 Oct 2026 00:27:41 GMT",
+      "last_checked": "2026-12-01T21:05:19+00:00",
+      "last_modified": "Tue, 01 Dec 2026 20:46:53 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "figma": [
@@ -21832,7 +21780,7 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:43:20+00:00",
+      "last_checked": "2026-12-01T21:07:07+00:00",
       "last_modified": "Tue, 06 Jun 2023 20:46:14 GMT",
       "sitemap_last_modified": null,
       "resources": {
@@ -21903,7 +21851,7 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:43:32+00:00",
+      "last_checked": "2026-12-01T21:06:29+00:00",
       "last_modified": "Wed, 28 Aug 2024 11:00:01 GMT",
       "sitemap_last_modified": null,
       "resources": {
@@ -23827,8 +23775,8 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:47:29+00:00",
-      "last_modified": "Sun, 01 Nov 2026 03:10:15 GMT",
+      "last_checked": "2026-12-01T21:11:06+00:00",
+      "last_modified": "Tue, 01 Dec 2026 18:04:14 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "agent_instructions": [
@@ -23864,7 +23812,7 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:48:48+00:00",
+      "last_checked": "2026-12-01T21:12:24+00:00",
       "last_modified": null,
       "sitemap_last_modified": "2025-12-04T20:10:41+00:00",
       "resources": {},
@@ -24024,7 +23972,7 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T10:49:46+00:00",
+      "last_checked": "2026-12-01T21:12:54+00:00",
       "last_modified": null,
       "sitemap_last_modified": "2025-12-04T20:10:41+00:00",
       "resources": {},
@@ -24172,773 +24120,6 @@
       ]
     },
     {
-      "id": "italian-public-administration-it-designers-italy",
-      "organization": "Italian Public Administration",
-      "design_system": ".it Designers Italy",
-      "full_name": "Italian Public Administration — .it Designers Italy",
-      "start_urls": [
-        "https://designers.italia.it/"
-      ],
-      "detail_url": "/systems/italian-public-administration-it-designers-italy",
-      "pages_indexed": 176,
-      "coverage_status": "partial",
-      "hit_max_pages": true,
-      "likely_spa": false,
-      "last_checked": "2026-11-01T10:54:44+00:00",
-      "last_modified": "Mon, 05 Oct 2026 15:03:28 GMT",
-      "sitemap_last_modified": null,
-      "resources": {
-        "github": [
-          "https://github.com/italia/dev-kit-italia",
-          "https://github.com/italia/designers.italia.it",
-          "https://github.com/italia/feedback.designers.italia.it",
-          "https://github.com/italia/bootstrap-italia",
-          "https://github.com/italia/design-ui-kit-template",
-          "https://github.com/italia/design-tokens-italia",
-          "https://github.com/italia/design-ui-kit",
-          "https://github.com/italia/design-react-kit",
-          "https://github.com/italia/design-angular-kit"
-        ],
-        "figma": [
-          "https://figma.com/community/file/1105848677422572920/ui-kit-italia",
-          "https://figma.com/proto/1hQobutdZFwlo2Y4mVt9Rl/Musei-civici---Modello-sito",
-          "https://figma.com/proto/wsLgwYpYrd9yS9Tqx0Wkjp/ASL---Modello-sito",
-          "https://figma.com/community/file/1105848677422572920",
-          "https://figma.com/proto/FHlE0r9lhfvDR0SgkDRmVi/Comuni---Modello-sito-e-servizi"
-        ],
-        "markdown_docs": [
-          "https://github.com/italia/bootstrap-italia/blob/main/CONTRIBUTING.md"
-        ]
-      },
-      "unverified_resources": {
-        "github": [
-          "https://github.com/gjtorikian/html-proofer",
-          "https://github.com/sketch-hq/sketch-document",
-          "https://github.com/sketch-hq/fig2sketch",
-          "https://github.com/chialab/titillium_pro"
-        ]
-      },
-      "content_signals": {
-        "frameworks": [
-          "Web Components",
-          "React",
-          "Angular"
-        ]
-      },
-      "github_meta": {
-        "license": "BSD-3-Clause",
-        "stars": 14,
-        "last_pushed": "2026-10-29T17:15:38Z"
-      },
-      "npm_meta": null,
-      "indexed_pages": [
-        {
-          "url": "https://designers.italia.it/normativa/linee-guida-di-design/requisito-4-1",
-          "title": "4.1. Accessibilità - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/accessibilita",
-          "title": "Accessibilità"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/accessibilita",
-          "title": "Accessibilità - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/accordion",
-          "title": "Accordion - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/adozione-modelli",
-          "title": "Adozione modelli - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/affix",
-          "title": "Affix - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/alert",
-          "title": "Alert - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/analisi-del-contesto",
-          "title": "Analisi del contesto - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/comprendere/analisi-del-contesto",
-          "title": "Analisi del contesto - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/progettare/architettura-dell-informazione",
-          "title": "Architettura dell'informazione - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/architettura-informazione",
-          "title": "Architettura informazione - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/progetto/piano-attivita/archivio-storico",
-          "title": "Archivio storico - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti",
-          "title": "Argomenti - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/autocomplete",
-          "title": "Autocomplete - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/avatar",
-          "title": "Avatar - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/modelli/aziende-sanitarie-locali",
-          "title": "Aziende sanitarie locali (ASL) - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/normativa/linee-guida-di-design/requisito-4-1/azione-1",
-          "title": "Azione 1 - Requisito 4.1 - Linee guida di design - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/normativa/linee-guida-di-design/requisito-4-5/azione-1",
-          "title": "Azione 1 - Requisito 4.5 - Interfaccia utente - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/normativa/linee-guida-di-design/requisito-4-5/azione-2",
-          "title": "Azione 2 - Requisito 4.5 - Interfaccia utente - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/back",
-          "title": "Back - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/back-to-top",
-          "title": "Back to top - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/badge",
-          "title": "Badge - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/bordi-e-raggi",
-          "title": "Bordi e raggi"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/bottomnav",
-          "title": "Bottomnav - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/breadcrumbs",
-          "title": "Breadcrumbs - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/buttons",
-          "title": "Buttons - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/callout",
-          "title": "Callout - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/card",
-          "title": "Card - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/carousel",
-          "title": "Carousel - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/checkbox",
-          "title": "Checkbox - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/chips",
-          "title": "Chips - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/progettare/co-progettazione",
-          "title": "Co-progettazione - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/co-progettazione",
-          "title": "Co-progettazione - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/collapse",
-          "title": "Collapse - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/colori",
-          "title": "Colori"
-        },
-        {
-          "url": "https://designers.italia.it/community",
-          "title": "Community"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/community",
-          "title": "Community - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/comprendere",
-          "title": "Comprendere - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/formazione/imparare/comprendere-il-contesto-d-uso-e-lo-stato-dell-arte-per-la-progettazione-di-servizi-digitali",
-          "title": "Comprendere il contesto d'uso e lo stato dell'arte per la progettazione di servizi digitali - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/progetto/contatti",
-          "title": "Contatti - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/contenuti",
-          "title": "Contenuti"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/contenuti-e-linguaggio",
-          "title": "Contenuti e linguaggio - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/progettare/contenuti-e-linguaggio",
-          "title": "Contenuti e linguaggio - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/modelli/contribuisci-ai-modelli",
-          "title": "Contribuisci ai modelli"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/realizzare/costruzione-interfaccia",
-          "title": "Costruzione interfaccia - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/cultura-progettuale",
-          "title": "Cultura progettuale - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/datepicker",
-          "title": "Datepicker - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/design-system",
-          "title": "Design system - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system",
-          "title": "Design system .italia - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/design-tokens",
-          "title": "Design tokens"
-        },
-        {
-          "url": "https://designers.italia.it/",
-          "title": "Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/dimensioni",
-          "title": "Dimensioni"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/dimmer",
-          "title": "Dimmer - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/disseminazione",
-          "title": "Disseminazione - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/progetto/divulgazione-e-disseminazione",
-          "title": "Divulgazione e disseminazione - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/dropdown",
-          "title": "Dropdown - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/esperienza-utente",
-          "title": "Esperienza utente - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/ricerca",
-          "title": "Esplora - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/community/eventi",
-          "title": "Eventi - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/footer",
-          "title": "Footer - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/form",
-          "title": "Form - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/formazione",
-          "title": "Formazione - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/formazione",
-          "title": "Formazione - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/forward",
-          "title": "Forward - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/griglia",
-          "title": "Griglia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/header",
-          "title": "Header - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/hero",
-          "title": "Hero - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/human-centred-design",
-          "title": "Human centred design - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/icone",
-          "title": "Icone"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/identita",
-          "title": "Identità"
-        },
-        {
-          "url": "https://designers.italia.it/formazione/imparare",
-          "title": "Imparare - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/organizzare/impostazione-progetto",
-          "title": "Impostazione progetto - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/input",
-          "title": "Input - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/formazione/insegnare",
-          "title": "Insegnare - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/intelligenza-artificiale",
-          "title": "Intelligenza artificiale - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/interfaccia-utente",
-          "title": "Interfaccia utente - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/formazione/imparare/l-importanza-dei-dati-per-la-pa",
-          "title": "L'importanza dei dati per la PA - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/linee-guida",
-          "title": "Linee guida - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/normativa/linee-guida-accessibilita",
-          "title": "Linee guida accessibilità - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/normativa/linee-guida-di-design",
-          "title": "Linee guida di design - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/linguaggio",
-          "title": "Linguaggio"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/list",
-          "title": "List - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/manuale-operativo",
-          "title": "Manuale operativo - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/normativa/manuale-operativo-di-design",
-          "title": "Manuale operativo di design - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/community/media",
-          "title": "Media - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/megamenu",
-          "title": "Megamenu - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/microtesti",
-          "title": "Microtesti"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/realizzare/migrazione-sito",
-          "title": "Migrazione sito - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/modal",
-          "title": "Modal - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/modelli",
-          "title": "Modelli - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/modelli-di-sito",
-          "title": "Modelli di sito - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/modelli/comuni",
-          "title": "Modello Comuni - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/come-contribuire/modello-di-contribuzione",
-          "title": "Modello di contribuzione"
-        },
-        {
-          "url": "https://designers.italia.it/modelli/scuole",
-          "title": "Modello scuole - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/modelli/musei-civici",
-          "title": "Musei civici - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/navscroll",
-          "title": "Navscroll - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/normativa",
-          "title": "Normativa - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/normativa",
-          "title": "Normativa - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/note-legali",
-          "title": "Note legali"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/notifications",
-          "title": "Notifications - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/community/notizie",
-          "title": "Notizie - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/number-input",
-          "title": "Number input - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/ombre",
-          "title": "Ombre"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/open-source",
-          "title": "Open source - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/organizzare",
-          "title": "Organizzare - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/overlay",
-          "title": "Overlay - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/pagination",
-          "title": "Pagination - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/come-contribuire",
-          "title": "Panoramica come contribuire"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/come-iniziare",
-          "title": "Panoramica come iniziare"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti",
-          "title": "Panoramica componenti"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti",
-          "title": "Panoramica fondamenti"
-        },
-        {
-          "url": "https://designers.italia.it/community/partecipa",
-          "title": "Partecipa - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/partecipazione",
-          "title": "Partecipazione - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/come-iniziare/per-designer",
-          "title": "Per designer"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/come-contribuire/per-il-design",
-          "title": "Per il design"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/come-contribuire/per-la-documentazione",
-          "title": "Per la documentazione"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/come-contribuire/per-lo-sviluppo",
-          "title": "Per lo sviluppo"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/come-iniziare/per-responsabili-progetto",
-          "title": "Per responsabili progetto"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/come-iniziare/per-sviluppatori",
-          "title": "Per sviluppatori"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/pianificazione",
-          "title": "Pianificazione - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/progetto/piano-attivita",
-          "title": "Piano attività - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/popover",
-          "title": "Popover - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/principi-e-intenzioni",
-          "title": "Princìpi e intenzioni"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/progettare/processi-e-servizi",
-          "title": "Processi e servizi - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/progettare",
-          "title": "Progettare - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/formazione/insegnare/progettare-servizi-pubblici-virtuosi",
-          "title": "Progettare servizi pubblici virtuosi"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/progettazione-contenuti",
-          "title": "Progettazione contenuti - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/progettazione-interfaccia",
-          "title": "Progettazione interfaccia - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/progettazione-servizi",
-          "title": "Progettazione servizi - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/progetto",
-          "title": "Progetto - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/progress-indicators",
-          "title": "Progress indicators - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/proporzioni-media",
-          "title": "Proporzioni media"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/progettare/prototipazione",
-          "title": "Prototipazione - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/radio-button",
-          "title": "Radio button - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/rating",
-          "title": "Rating - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/realizzare/costruzione-interfaccia/realizza-un-prototipo-in-alta-fedelta",
-          "title": "Realizza un prototipo in alta fedeltà - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/realizzare",
-          "title": "Realizzare - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/ricerca-utente",
-          "title": "Ricerca utente - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare",
-          "title": "Risorse per progettare - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/sections",
-          "title": "Sections - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/select",
-          "title": "Select - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/progettare/seo",
-          "title": "SEO - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/seo",
-          "title": "SEO - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/formazione/insegnare/service-design-per-il-settore-pubblico",
-          "title": "Service design per il settore pubblico - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/sidebar",
-          "title": "Sidebar - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/skiplinks",
-          "title": "Skiplinks - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/spaziature",
-          "title": "Spaziature"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/comprendere/stato-dell-arte",
-          "title": "Stato dell'arte - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/steppers",
-          "title": "Steppers - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/sticky",
-          "title": "Sticky - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/progetto/storia",
-          "title": "Storia - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/realizzare/sviluppo-interfaccia/sviluppa-l-interfaccia-di-un-servizio-digitale",
-          "title": "Sviluppa l'interfaccia di un servizio digitale - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/sviluppo-interfaccia",
-          "title": "Sviluppo interfaccia - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/realizzare/sviluppo-interfaccia",
-          "title": "Sviluppo interfaccia - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/comprendere/stato-dell-arte/svolgi-l-analisi-benchmark",
-          "title": "Svolgi l'analisi benchmark - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/tables",
-          "title": "Tables - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/tabs",
-          "title": "Tabs - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/test-di-usabilita",
-          "title": "Test di usabilità - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/thumbnav",
-          "title": "Thumbnav - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/timeline",
-          "title": "Timeline - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/timepicker",
-          "title": "Timepicker - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/tipografia",
-          "title": "Tipografia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/toggles",
-          "title": "Toggles - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/tono-di-voce",
-          "title": "Tono di voce"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/toolbar",
-          "title": "Toolbar - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/tooltip",
-          "title": "Tooltip - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/transfer",
-          "title": "Transfer - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/ui-kit",
-          "title": "UI Kit - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/upload",
-          "title": "Upload - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/usabilita",
-          "title": "Usabilità - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/risorse-per-progettare/validare",
-          "title": "Validare - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/fondamenti/versionamento",
-          "title": "Versionamento"
-        },
-        {
-          "url": "https://designers.italia.it/design-system/componenti/video-player",
-          "title": "Video player - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/progetto/visione-e-missione",
-          "title": "Visione e missione - Designers Italia"
-        },
-        {
-          "url": "https://designers.italia.it/formazione/insegnare/visualizzare-dati-della-pa",
-          "title": "Visualizzare dati della PA"
-        },
-        {
-          "url": "https://designers.italia.it/argomenti/visualizzazione-dati",
-          "title": "Visualizzazione dati - Designers Italia"
-        }
-      ]
-    },
-    {
       "id": "jstor-pharos",
       "organization": "JSTOR",
       "design_system": "Pharos",
@@ -24980,83 +24161,43 @@
         "https://pie.design/"
       ],
       "detail_url": "/systems/just-eat-takeaway-pie",
-      "pages_indexed": 270,
-      "coverage_status": "full",
-      "hit_max_pages": false,
+      "pages_indexed": 283,
+      "coverage_status": "partial",
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-04T12:18:43+00:00",
-      "last_modified": "Tue, 03 Nov 2026 16:16:07 GMT",
+      "last_checked": "2026-12-01T21:18:36+00:00",
+      "last_modified": "Tue, 01 Dec 2026 17:56:16 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "github": [
-          "https://github.com/justeattakeaway/pie",
-          "https://github.com/justeat/pie-project",
-          "https://github.com/justeat/pie-design-tokens",
-          "https://github.com/justeattakeaway/fozzie-components"
-        ],
-        "storybook": [
-          "https://storybook.js.org/addons/@storybook/addon-a11y"
+          "https://github.com/justeat/pie-design-tokens"
         ],
         "figma": [
-          "https://figma.com/design/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8--Core--Foundations--PIE-3-",
-          "https://figma.com/design/vU0z8Jgaxm5SRDqnk6xY0j/-Core--Illustrations--PIE-3.0-",
-          "https://figma.com/design/DVKOT2HOucOpWglwIUsVr8/-Core--JET-Brand-Documentation",
-          "https://figma.com/design/XK2nYzvIZ0QCATVuccBJUJ/-BA--Partner-Patterns--PIE-3-",
-          "https://figma.com/design/qVVNVoZgeqkQhlMxsrUhd7/Core-AI-Components",
-          "https://figma.com/file/Rqz8KHogVsGCS4j0nDueNo/[Core]-Patterns-%E2%9A%AA%EF%B8%8F-[PIE-2.0]",
-          "https://figma.com/design/26iAOwvB5lRVsoHJscqRqs/-Core--Accessibility--PIE-3-",
-          "https://figma.com/design/mJiLMfnMfnEYWJh2Njutdq/-Core--Motion--PIE-3-",
-          "https://figma.com/design/0olH9rKFUmtbp3R6KmFqm1/Customer---JET---OA-OW-",
-          "https://figma.com/design/k7gPJ4MZRUj4nlZK2hL0Op",
           "https://figma.com/design/k7gPJ4MZRUj4nlZK2hL0Op/-Core--Icons--PIE-3-",
-          "https://figma.com/design/pPSC73rPin4csb8DiK1CRr",
-          "https://figma.com/design/hvXst0EMuOpwgMcWp6mbib/-BA--Scoober-Logistics-%E2%80%93-Components--PIE-3-",
-          "https://figma.com/design/KAsRXLmSLSQ8a2JLXg6OsS/-BA--Customer-%E2%80%93-Skip--PIE-3-",
-          "https://figma.com/design/3nSkAn3xL6jEOXKt1MePPd/-BA--Logistics-Delco---Components",
-          "https://figma.com/design/WxPDYsTycTVhPac6nCbbgN/-Core--Apps-Component-Documentation--PIE-3-",
-          "https://figma.com/design/vU0z8Jgaxm5SRDqnk6xY0j/-Core--Illustrations--PIE-3-",
           "https://figma.com/design/OOgnT2oNMdGFytj5AanYvt/-Core--Web-Component-Documentation--PIE-3-",
-          "https://figma.com/file/BRwqw7B4dm4mVPdvfVLSNY/Process",
-          "https://figma.com/design/XoCqFBgXafCrQR6hkuFaRj/-BA--Scoober-Logistics-%E2%80%93-Patterns--PIE-3-",
-          "https://figma.com/design/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D",
-          "https://figma.com/design/W4DEzDRBQOBohZ7yZr3LXf/-BA--Partner-Portal-%E2%80%93-Skip--PIE-3-",
+          "https://figma.com/design/k7gPJ4MZRUj4nlZK2hL0Op",
           "https://figma.com/design/DoilInMsO5L6Rrui7IWgl3/%E2%9C%A8--Core--Apps-Components--PIE-3-",
-          "https://figma.com/design/CSxFGnwnBBBNPF6FYeB8qs/-BA--Partner--PIE-3-",
-          "https://figma.com/design/K11XNe5NKsreTkubGEC6z4/-BA--PLO---Skip--%E2%9C%A8-PIE-3.0-",
-          "https://figma.com/design/2c3RYLNtwjPhUdrmKlPg8D/-BA--Logistics-Delco---Patterns",
-          "https://figma.com/design/tGv7rwthRgAOQP0Xx86Bm0/-AI--Foundations--PIE-3-",
-          "https://figma.com/design/x5tFJvtA7GNxSjHIrybQJl/-BA--Documentation--Customer-%E2%80%93-JE---TA--PIE-2.0-",
-          "https://figma.com/design/eAITIXG1I2aIvHgkhyc5ro/3D-devices",
           "https://figma.com/design/DoilInMsO5L6Rrui7IWgl3",
-          "https://figma.com/design/eUOZTTYaTYbmy73i0wpkL9/-Core--Brand-assets--PIE-3-",
-          "https://figma.com/design/r0e4dnGSg9qS8MmdTehw0n/-BA--Internal-Tools-%E2%9A%AA%EF%B8%8F--PIE-3-",
-          "https://figma.com/design/Rqz8KHogVsGCS4j0nDueNo/-Core--Patterns--PIE-3-",
-          "https://figma.com/design/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8--Core--Web-Components--PIE-3-",
-          "https://figma.com/design/2JSAh62IcfXyVffR5yT6Sg/-BA--Fintech--PIE-3-",
-          "https://figma.com/design/7Auqy3S8J787NywZ0gtgZm/-BA--Customer-%E2%80%93-JE---TA--PIE-3-"
+          "https://figma.com/design/pPSC73rPin4csb8DiK1CRr"
+        ],
+        "icons": [
+          "https://pie.design/components/tooltip/icon/motion",
+          "https://pie.design/components/tooltip/icon",
+          "https://pie.design/components/tooltip/icon/web"
         ],
         "agent_instructions": [
           "https://pie.design/llms.txt"
-        ],
-        "npm": [
-          "https://npmjs.com/package/@justeattakeaway/pie-webc",
-          "https://npmjs.com/package/@justeattakeaway/pie-css"
         ]
       },
-      "unverified_resources": {
-        "github": [
-          "https://github.com/google/GTXiLib",
-          "https://github.com/google/Accessibility-Test-Framework-for-Android"
-        ]
-      },
+      "unverified_resources": {},
       "content_signals": {
-        "dark_mode": true,
         "governance_model": true,
+        "dark_mode": true,
         "frameworks": [
           "React",
           "Vue",
           "Web Components",
-          "Jetpack Compose"
+          "SwiftUI"
         ]
       },
       "github_meta": {
@@ -25103,11 +24244,11 @@
           "title": "Blur | PIE Design System"
         },
         {
-          "url": "https://pie.design/foundations/colour/tokens/alias/dark",
+          "url": "https://pie.design/foundations/colour",
           "title": "Colour | PIE Design System"
         },
         {
-          "url": "https://pie.design/foundations/colour",
+          "url": "https://pie.design/foundations/colour/tokens/alias/dark",
           "title": "Colour | PIE Design System"
         },
         {
@@ -25357,6 +24498,14 @@
         {
           "url": "https://pie.design/components/divider/code",
           "title": "Components — Divider | PIE Design System"
+        },
+        {
+          "url": "https://pie.design/components/dropdown/search",
+          "title": "Components — Dropdown Search | PIE Design System"
+        },
+        {
+          "url": "https://pie.design/components/dropdown/search/web",
+          "title": "Components — Dropdown Search | PIE Design System"
         },
         {
           "url": "https://pie.design/components/dropdown",
@@ -25655,6 +24804,14 @@
           "title": "Components — Side Sheet | PIE Design System"
         },
         {
+          "url": "https://pie.design/components/skeleton/web",
+          "title": "Components — Skeleton | PIE Design System"
+        },
+        {
+          "url": "https://pie.design/components/skeleton/motion",
+          "title": "Components — Skeleton | PIE Design System"
+        },
+        {
           "url": "https://pie.design/components/skeleton",
           "title": "Components — Skeleton | PIE Design System"
         },
@@ -25807,6 +24964,26 @@
           "title": "Components — Toast | PIE Design System"
         },
         {
+          "url": "https://pie.design/components/tooltip/icon",
+          "title": "Components — Tooltip - Icon | PIE Design System"
+        },
+        {
+          "url": "https://pie.design/components/tooltip/icon/web",
+          "title": "Components — Tooltip - Icon | PIE Design System"
+        },
+        {
+          "url": "https://pie.design/components/tooltip/icon/motion",
+          "title": "Components — Tooltip - Icon | PIE Design System"
+        },
+        {
+          "url": "https://pie.design/components/tooltip/web",
+          "title": "Components — Tooltip | PIE Design System"
+        },
+        {
+          "url": "https://pie.design/components/tooltip/motion",
+          "title": "Components — Tooltip | PIE Design System"
+        },
+        {
           "url": "https://pie.design/components/tooltip",
           "title": "Components — Tooltip | PIE Design System"
         },
@@ -25875,11 +25052,11 @@
           "title": "Designers — How we support you | PIE Design System"
         },
         {
-          "url": "https://pie.design/foundations/elevation/tokens/alias/dark",
+          "url": "https://pie.design/foundations/elevation",
           "title": "Elevation | PIE Design System"
         },
         {
-          "url": "https://pie.design/foundations/elevation",
+          "url": "https://pie.design/foundations/elevation/tokens/alias/dark",
           "title": "Elevation | PIE Design System"
         },
         {
@@ -25931,11 +25108,11 @@
           "title": "FAQs | PIE Design System"
         },
         {
-          "url": "https://pie.design/foundations/gradients/alias-tokens/dark",
+          "url": "https://pie.design/foundations/gradients",
           "title": "Gradients | PIE Design System"
         },
         {
-          "url": "https://pie.design/foundations/gradients",
+          "url": "https://pie.design/foundations/gradients/alias-tokens/dark",
           "title": "Gradients | PIE Design System"
         },
         {
@@ -25957,6 +25134,22 @@
         {
           "url": "https://pie.design/components/list-item/list-item-interactive",
           "title": "List Item — List Item - Interactive | PIE Design System"
+        },
+        {
+          "url": "https://pie.design/components/list-item",
+          "title": "List Item — List Item | PIE Design System"
+        },
+        {
+          "url": "https://pie.design/components/list-item/web",
+          "title": "List Item — List Item | PIE Design System"
+        },
+        {
+          "url": "https://pie.design/components/list-item/android",
+          "title": "List Item — List Item | PIE Design System"
+        },
+        {
+          "url": "https://pie.design/components/list-item/ios",
+          "title": "List Item — List Item | PIE Design System"
         },
         {
           "url": "https://pie.design/components/list-item/list-item/web",
@@ -26131,11 +25324,11 @@
           "title": "Spacing | PIE Design System"
         },
         {
-          "url": "https://pie.design/foundations/typography/tokens/alias/narrow",
+          "url": "https://pie.design/foundations/typography",
           "title": "Typography | PIE Design System"
         },
         {
-          "url": "https://pie.design/foundations/typography",
+          "url": "https://pie.design/foundations/typography/tokens/alias/narrow",
           "title": "Typography | PIE Design System"
         },
         {
@@ -26225,11 +25418,11 @@
       ],
       "detail_url": "/systems/kolibri-kolibri-public-ui",
       "pages_indexed": 322,
-      "coverage_status": "full",
-      "hit_max_pages": false,
+      "coverage_status": "partial",
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-04T12:24:21+00:00",
-      "last_modified": "Wed, 04 Nov 2026 09:24:54 GMT",
+      "last_checked": "2026-12-01T21:22:04+00:00",
+      "last_modified": "Tue, 01 Dec 2026 09:28:06 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "markdown_docs": [
@@ -26240,11 +25433,7 @@
         ],
         "icons": [
           "https://public-ui.github.io/docs/components/icon",
-          "https://public-ui.github.io/v2/docs/components/icon",
-          "https://public-ui.github.io/v3/docs/components/icon",
-          "https://public-ui.github.io/en/docs/components/icon",
-          "https://public-ui.github.io/v3/docs/tags/icon",
-          "https://public-ui.github.io/v2/docs/tags/icon"
+          "https://public-ui.github.io/en/docs/components/icon"
         ]
       },
       "unverified_resources": {},
@@ -26257,9 +25446,9 @@
       },
       "github_meta": null,
       "npm_meta": {
-        "latest_version": "4.5.0",
-        "last_published": "2026-10-09T11:25:10.943Z",
-        "weekly_downloads": 660
+        "latest_version": "4.6.0",
+        "last_published": "2026-11-18T10:54:21.920Z",
+        "weekly_downloads": 2621
       },
       "indexed_pages": [
         {
@@ -27561,13 +26750,13 @@
         "https://guides.kontur.ru/"
       ],
       "detail_url": "/systems/kontur",
-      "pages_indexed": 85,
+      "pages_indexed": 89,
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:00:37+00:00",
+      "last_checked": "2026-12-01T21:24:16+00:00",
       "last_modified": null,
-      "sitemap_last_modified": "2026-10-30T08:46:22Z",
+      "sitemap_last_modified": "2026-11-30T10:31:58Z",
       "resources": {
         "icons": [
           "https://guides.kontur.ru/re/sources/icons"
@@ -27614,10 +26803,6 @@
           "title": "Бесконечный скролл — Интерактивность — Принципы — Контур.Гайды"
         },
         {
-          "url": "https://guides.kontur.ru/re/sources/library",
-          "title": "Библиотеки — Библиотеки — Ресурсы — Контур.Гайды"
-        },
-        {
           "url": "https://guides.kontur.ru/principles/data/validation",
           "title": "Валидация — Данные — Принципы — Контур.Гайды"
         },
@@ -27626,8 +26811,12 @@
           "title": "Время отклика — Интерактивность — Принципы — Контур.Гайды"
         },
         {
+          "url": "https://guides.kontur.ru/re/sources/library",
+          "title": "Все библиотеки — Библиотеки — Ресурсы — Контур.Гайды"
+        },
+        {
           "url": "https://guides.kontur.ru/principles/user-research/choosingresearch",
-          "title": "Выбор метода ЮТ — Пользовательские исследования — Принципы — Контур.Гайды"
+          "title": "Выбор метода юзабилити-тестирования — Пользовательские исследования — Принципы — Контур.Гайды"
         },
         {
           "url": "https://guides.kontur.ru/principles/uidesigner/layouts",
@@ -27646,6 +26835,10 @@
           "title": "Данные в макетах — Текст — Принципы — Контур.Гайды"
         },
         {
+          "url": "https://guides.kontur.ru/principles/1c/modules",
+          "title": "Дизайн модулей 1С — Модули 1С — Принципы — Контур.Гайды"
+        },
+        {
           "url": "https://guides.kontur.ru/components/navigation/eschekalka",
           "title": "Ещёкалка — Навигация — Компоненты — Контур.Гайды"
         },
@@ -27658,20 +26851,16 @@
           "title": "Залипающие элементы — Интерактивность — Принципы — Контур.Гайды"
         },
         {
+          "url": "https://guides.kontur.ru/re/sources/icons",
+          "title": "Иконки интерфейса: библиотека Kontur Icons — Контур.Гайды"
+        },
+        {
           "url": "https://guides.kontur.ru/re/sources/icons-products",
           "title": "Иконки продуктов — Библиотеки — Ресурсы — Контур.Гайды"
         },
         {
-          "url": "https://guides.kontur.ru/re/sources/illustrations",
-          "title": "Иллюстрации — Библиотеки — Ресурсы — Контур.Гайды"
-        },
-        {
           "url": "https://guides.kontur.ru/principles/data/inline-editing",
           "title": "Инлайн-редактирование — Данные — Принципы — Контур.Гайды"
-        },
-        {
-          "url": "https://guides.kontur.ru/re/sources/icons",
-          "title": "Интерфейсные иконки — Библиотеки — Ресурсы — Контур.Гайды"
         },
         {
           "url": "https://guides.kontur.ru/principles/uidesigner/guides",
@@ -27703,7 +26892,7 @@
         },
         {
           "url": "https://guides.kontur.ru/",
-          "title": "Контур.Гайды"
+          "title": "Контур.Гайды — гайды по дизайну интерфейсов: принципы и компоненты"
         },
         {
           "url": "https://guides.kontur.ru/principles/base/layout",
@@ -27723,11 +26912,19 @@
         },
         {
           "url": "https://guides.kontur.ru/components/popup-elements/modal",
-          "title": "Модальное окно — Попап-элементы — Компоненты — Контур.Гайды"
+          "title": "Модальное окно: когда использовать, правила и примеры — Контур.Гайды"
         },
         {
           "url": "https://guides.kontur.ru/principles/base/grid",
           "title": "Модуль — Базовые — Принципы — Контур.Гайды"
+        },
+        {
+          "url": "https://guides.kontur.ru/principles/ai/ai-designation",
+          "title": "Обозначение в интерфейсе — Искусственный интеллект — Принципы — Контур.Гайды"
+        },
+        {
+          "url": "https://guides.kontur.ru/re/illustrations/object",
+          "title": "Объектные — Иллюстрации — Ресурсы — Контур.Гайды"
         },
         {
           "url": "https://guides.kontur.ru/principles/base/indents",
@@ -27846,6 +27043,14 @@
           "title": "Страницы ошибок — Экраны — Компоненты — Контур.Гайды"
         },
         {
+          "url": "https://guides.kontur.ru/re/illustrations/photo",
+          "title": "Сюжетные фото — Иллюстрации — Ресурсы — Контур.Гайды"
+        },
+        {
+          "url": "https://guides.kontur.ru/re/illustrations/story",
+          "title": "Сюжетные — Иллюстрации — Ресурсы — Контур.Гайды"
+        },
+        {
           "url": "https://guides.kontur.ru/principles/tables/tables",
           "title": "Таблицы — Таблицы — Принципы — Контур.Гайды"
         },
@@ -27871,15 +27076,15 @@
         },
         {
           "url": "https://guides.kontur.ru/components/selection-elements/toggle",
-          "title": "Тогл — Элементы выбора — Компоненты — Контур.Гайды"
+          "title": "Тогл (переключатель): когда использовать и как подписывать — Контур.Гайды"
         },
         {
           "url": "https://guides.kontur.ru/components/popup-elements/toast",
-          "title": "Тост — Попап-элементы — Компоненты — Контур.Гайды"
+          "title": "Тост (всплывающее уведомление): правила и примеры — Контур.Гайды"
         },
         {
           "url": "https://guides.kontur.ru/components/popup-elements/tooltip",
-          "title": "Тултип — Попап-элементы — Компоненты — Контур.Гайды"
+          "title": "Тултип (всплывающая подсказка): правила и примеры — Контур.Гайды"
         },
         {
           "url": "https://guides.kontur.ru/principles/base/dark-theme",
@@ -27911,7 +27116,7 @@
         },
         {
           "url": "https://guides.kontur.ru/components/selection-elements/checkbox",
-          "title": "Чекбокс — Элементы выбора — Компоненты — Контур.Гайды"
+          "title": "Чекбокс: когда использовать, состояния и примеры — Контур.Гайды"
         },
         {
           "url": "https://guides.kontur.ru/re/sources/templates",
@@ -30162,7 +29367,7 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:05:11+00:00",
+      "last_checked": "2026-12-01T21:28:39+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
@@ -30186,8 +29391,8 @@
       },
       "github_meta": {
         "license": "Apache-2.0",
-        "stars": 274,
-        "last_pushed": "2026-10-24T17:13:12Z"
+        "stars": 275,
+        "last_pushed": "2026-11-25T05:03:39Z"
       },
       "npm_meta": null,
       "indexed_pages": [
@@ -30208,7 +29413,7 @@
           "title": "Date & Time"
         },
         {
-          "url": "https://mongodb.design/component/modal/design-docs",
+          "url": "https://mongodb.design/component/date-picker/design-docs",
           "title": "Design docs"
         },
         {
@@ -30220,7 +29425,7 @@
           "title": "Design docs"
         },
         {
-          "url": "https://mongodb.design/component/date-picker/design-docs",
+          "url": "https://mongodb.design/component/modal/design-docs",
           "title": "Design docs"
         },
         {
@@ -30319,16 +29524,16 @@
       ],
       "detail_url": "/systems/mozilla-protocol",
       "pages_indexed": 154,
-      "coverage_status": "full",
-      "hit_max_pages": false,
+      "coverage_status": "partial",
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-04T12:20:26+00:00",
+      "last_checked": "2026-12-01T21:32:38+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
         "github": [
-          "https://github.com/mozilla/protocol",
-          "https://github.com/mozilla/protocol-tokens"
+          "https://github.com/mozilla/protocol-tokens",
+          "https://github.com/mozilla/protocol"
         ],
         "npm": [
           "https://npmjs.com/package/@mozilla-protocol/core",
@@ -30337,13 +29542,13 @@
       },
       "unverified_resources": {
         "github": [
-          "https://help.github.com/articles/cloning-a-repository",
           "https://help.github.com/articles/creating-and-deleting-branches-within-your-repository",
+          "https://help.github.com/articles/editing-files-in-another-users-repository",
           "https://help.github.com/articles/creating-a-pull-request-from-a-fork",
           "https://help.github.com/articles/set-up-git",
+          "https://help.github.com/articles/cloning-a-repository",
           "https://help.github.com/articles/pushing-to-a-remote",
-          "https://help.github.com/articles/fork-a-repo",
-          "https://help.github.com/articles/editing-files-in-another-users-repository"
+          "https://help.github.com/articles/fork-a-repo"
         ]
       },
       "content_signals": {
@@ -30352,13 +29557,13 @@
       },
       "github_meta": {
         "license": "MPL-2.0",
-        "stars": 299,
-        "last_pushed": "2026-10-29T17:39:54Z"
+        "stars": 29,
+        "last_pushed": "2026-04-02T06:45:49Z"
       },
       "npm_meta": {
         "latest_version": "22.0.0",
         "last_published": "2025-10-03T20:39:48.714Z",
-        "weekly_downloads": 2298
+        "weekly_downloads": 1935
       },
       "indexed_pages": [
         {
@@ -31128,7 +30333,7 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:06:41+00:00",
+      "last_checked": "2026-12-01T21:30:11+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
@@ -31338,9 +30543,9 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:07:28+00:00",
+      "last_checked": "2026-12-01T21:31:23+00:00",
       "last_modified": null,
-      "sitemap_last_modified": "2026-11-01T11:07:28Z",
+      "sitemap_last_modified": "2026-12-01T21:31:22Z",
       "resources": {},
       "unverified_resources": {},
       "content_signals": {},
@@ -31506,8 +30711,8 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:09:31+00:00",
-      "last_modified": "Wed, 03 Dec 2025 08:16:31 GMT",
+      "last_checked": "2026-12-01T21:33:01+00:00",
+      "last_modified": "Tue, 24 Nov 2026 23:00:05 GMT",
       "sitemap_last_modified": null,
       "resources": {},
       "unverified_resources": {},
@@ -31782,14 +30987,14 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:10:42+00:00",
+      "last_checked": "2026-12-01T21:34:43+00:00",
       "last_modified": "Thu, 16 Jul 2020 04:29:12 GMT",
       "sitemap_last_modified": null,
       "resources": {},
       "unverified_resources": {
         "github": [
-          "https://github.com/kristoferjoseph/flexboxgrid",
           "https://github.com/GOVTNZ/govtnz-design-system",
+          "https://github.com/kristoferjoseph/flexboxgrid",
           "https://github.com/alphagov/govuk-frontend"
         ]
       },
@@ -31980,11 +31185,11 @@
           "title": "Example: Radio button items with hints | Design System - Alpha | NZ Government"
         },
         {
-          "url": "https://design-system-alpha.digital.govt.nz/components/Radios__example5.html",
+          "url": "https://design-system-alpha.digital.govt.nz/components/Radios__example0.html",
           "title": "Example: Radio buttons | Design System - Alpha | NZ Government"
         },
         {
-          "url": "https://design-system-alpha.digital.govt.nz/components/Radios__example0.html",
+          "url": "https://design-system-alpha.digital.govt.nz/components/Radios__example5.html",
           "title": "Example: Radio buttons | Design System - Alpha | NZ Government"
         },
         {
@@ -32086,17 +31291,17 @@
         "https://designsystem.education.govt.nz/"
       ],
       "detail_url": "/systems/new-zealand-ministry-of-education-design-system",
-      "pages_indexed": 32,
+      "pages_indexed": 60,
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:11:55+00:00",
+      "last_checked": "2026-12-01T21:36:30+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
         "icons": [
-          "https://m3.material.io/styles/icons/designing-icons",
-          "https://m3.material.io/styles/icons/overview"
+          "https://m3.material.io/styles/icons/overview",
+          "https://m3.material.io/styles/icons/designing-icons"
         ]
       },
       "unverified_resources": {},
@@ -32115,7 +31320,15 @@
           "title": "Accordions | Design System"
         },
         {
+          "url": "https://designsystem.education.govt.nz/index.php/components/accordions",
+          "title": "Accordions | Design System"
+        },
+        {
           "url": "https://designsystem.education.govt.nz/components/alerts",
+          "title": "Alert Banner | Design System"
+        },
+        {
+          "url": "https://designsystem.education.govt.nz/index.php/components/alerts",
           "title": "Alert Banner | Design System"
         },
         {
@@ -32123,7 +31336,15 @@
           "title": "Anchor Link Menu | Design System"
         },
         {
+          "url": "https://designsystem.education.govt.nz/index.php/components/anchorlinkmenu",
+          "title": "Anchor Link Menu | Design System"
+        },
+        {
           "url": "https://designsystem.education.govt.nz/components/audio",
+          "title": "Audio player | Design System"
+        },
+        {
+          "url": "https://designsystem.education.govt.nz/index.php/components/audio",
           "title": "Audio player | Design System"
         },
         {
@@ -32131,7 +31352,15 @@
           "title": "Breadcrumb | Design System"
         },
         {
+          "url": "https://designsystem.education.govt.nz/index.php/components/breadcrumb",
+          "title": "Breadcrumb | Design System"
+        },
+        {
           "url": "https://designsystem.education.govt.nz/components/buttonslinks",
+          "title": "Buttons & Links | Design System"
+        },
+        {
+          "url": "https://designsystem.education.govt.nz/index.php/components/buttonslinks",
           "title": "Buttons & Links | Design System"
         },
         {
@@ -32139,7 +31368,15 @@
           "title": "Cards | Design System"
         },
         {
+          "url": "https://designsystem.education.govt.nz/index.php/components/cards",
+          "title": "Cards | Design System"
+        },
+        {
           "url": "https://designsystem.education.govt.nz/components",
+          "title": "Components | Design System"
+        },
+        {
+          "url": "https://designsystem.education.govt.nz/index.php/components",
           "title": "Components | Design System"
         },
         {
@@ -32155,7 +31392,15 @@
           "title": "Design System | Design System"
         },
         {
+          "url": "https://designsystem.education.govt.nz/index.php/home",
+          "title": "Design System | Design System"
+        },
+        {
           "url": "https://designsystem.education.govt.nz/design",
+          "title": "Design | Design System"
+        },
+        {
+          "url": "https://designsystem.education.govt.nz/index.php/design",
           "title": "Design | Design System"
         },
         {
@@ -32163,7 +31408,15 @@
           "title": "Download | Design System"
         },
         {
+          "url": "https://designsystem.education.govt.nz/index.php/components/download",
+          "title": "Download | Design System"
+        },
+        {
           "url": "https://designsystem.education.govt.nz/patterns/filtering",
+          "title": "Filtering | Design System"
+        },
+        {
+          "url": "https://designsystem.education.govt.nz/index.php/patterns/filtering",
           "title": "Filtering | Design System"
         },
         {
@@ -32171,7 +31424,15 @@
           "title": "Footer | Design System"
         },
         {
+          "url": "https://designsystem.education.govt.nz/index.php/components/footer",
+          "title": "Footer | Design System"
+        },
+        {
           "url": "https://designsystem.education.govt.nz/components/header",
+          "title": "Header | Design System"
+        },
+        {
+          "url": "https://designsystem.education.govt.nz/index.php/components/header",
           "title": "Header | Design System"
         },
         {
@@ -32179,7 +31440,15 @@
           "title": "Iconography | Design System"
         },
         {
+          "url": "https://designsystem.education.govt.nz/index.php/design/iconography",
+          "title": "Iconography | Design System"
+        },
+        {
           "url": "https://designsystem.education.govt.nz/components/images",
+          "title": "Images | Design System"
+        },
+        {
+          "url": "https://designsystem.education.govt.nz/index.php/components/images",
           "title": "Images | Design System"
         },
         {
@@ -32187,7 +31456,15 @@
           "title": "Language toggle | Design System"
         },
         {
+          "url": "https://designsystem.education.govt.nz/index.php/components/languagetoggle",
+          "title": "Language toggle | Design System"
+        },
+        {
           "url": "https://designsystem.education.govt.nz/design/layout",
+          "title": "Layout | Design System"
+        },
+        {
+          "url": "https://designsystem.education.govt.nz/index.php/design/layout",
           "title": "Layout | Design System"
         },
         {
@@ -32195,7 +31472,15 @@
           "title": "Navigation Menu | Design System"
         },
         {
+          "url": "https://designsystem.education.govt.nz/index.php/components/nav-menu",
+          "title": "Navigation Menu | Design System"
+        },
+        {
           "url": "https://designsystem.education.govt.nz/design/colours",
+          "title": "Our Colours | Design System"
+        },
+        {
+          "url": "https://designsystem.education.govt.nz/index.php/design/colours",
           "title": "Our Colours | Design System"
         },
         {
@@ -32203,7 +31488,15 @@
           "title": "Our logos | Design System"
         },
         {
+          "url": "https://designsystem.education.govt.nz/index.php/design/logos",
+          "title": "Our logos | Design System"
+        },
+        {
           "url": "https://designsystem.education.govt.nz/patterns",
+          "title": "Patterns | Design System"
+        },
+        {
+          "url": "https://designsystem.education.govt.nz/index.php/patterns",
           "title": "Patterns | Design System"
         },
         {
@@ -32215,7 +31508,15 @@
           "title": "Search | Design System"
         },
         {
+          "url": "https://designsystem.education.govt.nz/index.php/patterns/search",
+          "title": "Search | Design System"
+        },
+        {
           "url": "https://designsystem.education.govt.nz/design/spacing",
+          "title": "Spacing | Design System"
+        },
+        {
+          "url": "https://designsystem.education.govt.nz/index.php/design/spacing",
           "title": "Spacing | Design System"
         },
         {
@@ -32223,7 +31524,15 @@
           "title": "Tabs | Design System"
         },
         {
+          "url": "https://designsystem.education.govt.nz/index.php/components/tabs",
+          "title": "Tabs | Design System"
+        },
+        {
           "url": "https://designsystem.education.govt.nz/components/tooltips",
+          "title": "Tooltips | Design System"
+        },
+        {
+          "url": "https://designsystem.education.govt.nz/index.php/components/tooltips",
           "title": "Tooltips | Design System"
         },
         {
@@ -32231,7 +31540,15 @@
           "title": "Typography | Design System"
         },
         {
+          "url": "https://designsystem.education.govt.nz/index.php/design/typography",
+          "title": "Typography | Design System"
+        },
+        {
           "url": "https://designsystem.education.govt.nz/components/video",
+          "title": "Video player | Design System"
+        },
+        {
+          "url": "https://designsystem.education.govt.nz/index.php/components/video",
           "title": "Video player | Design System"
         }
       ]
@@ -32456,32 +31773,32 @@
         "https://service-manual.nhs.uk/"
       ],
       "detail_url": "/systems/nhs-uk-service-manual",
-      "pages_indexed": 221,
-      "coverage_status": "full",
-      "hit_max_pages": false,
+      "pages_indexed": 223,
+      "coverage_status": "partial",
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-04T12:35:47+00:00",
+      "last_checked": "2026-12-01T21:46:20+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
         "github": [
-          "https://github.com/NHSDigital/nhsuk-react-components",
-          "https://github.com/nhsuk/nhsuk-service-manual-backlog",
+          "https://github.com/NHSDigital/nhsuk-frontend-jinja",
           "https://github.com/nhsuk/nhsuk-frontend",
-          "https://github.com/NHSDigital/nhsuk-frontend-jinja"
+          "https://github.com/NHSDigital/nhsuk-react-components",
+          "https://github.com/nhsuk/nhsuk-service-manual-backlog"
         ],
         "figma": [
           "https://figma.com/community/file/1217465175363344449/nhs-figma-design-system"
         ],
         "icons": [
+          "https://service-manual.nhs.uk/design-system/styles/icons",
           "https://service-manual.nhs.uk/design-example/styles/icons/chevron-right-circle",
           "https://service-manual.nhs.uk/design-example/styles/icons/arrows",
-          "https://service-manual.nhs.uk/design-example/styles/icons/user",
           "https://service-manual.nhs.uk/design-example/styles/icons/tick-and-cross",
-          "https://service-manual.nhs.uk/design-system/styles/icons",
-          "https://service-manual.nhs.uk/design-example/styles/icons/sizes",
+          "https://service-manual.nhs.uk/design-example/styles/icons/arrow-right-circle",
           "https://service-manual.nhs.uk/design-example/styles/icons/search",
-          "https://service-manual.nhs.uk/design-example/styles/icons/arrow-right-circle"
+          "https://service-manual.nhs.uk/design-example/styles/icons/sizes",
+          "https://service-manual.nhs.uk/design-example/styles/icons/user"
         ]
       },
       "unverified_resources": {},
@@ -32490,9 +31807,9 @@
         "governance_model": true
       },
       "github_meta": {
-        "license": "MIT",
-        "stars": 79,
-        "last_pushed": "2026-11-03T11:42:12Z"
+        "license": null,
+        "stars": 5,
+        "last_pushed": "2026-11-25T16:21:18Z"
       },
       "npm_meta": null,
       "indexed_pages": [
@@ -32603,6 +31920,10 @@
         {
           "url": "https://service-manual.nhs.uk/design-system/components/breadcrumbs",
           "title": "Breadcrumbs – NHS digital service manual"
+        },
+        {
+          "url": "https://service-manual.nhs.uk/content/british-sign-language-bsl-quality-assurance-standard",
+          "title": "British Sign Language (BSL) quality assurance standard – NHS digital service manual"
         },
         {
           "url": "https://service-manual.nhs.uk/content/british-sign-language-BSL-quality-assurance-standard",
@@ -33355,6 +32676,10 @@
         {
           "url": "https://service-manual.nhs.uk/design-system/components/warning-callout",
           "title": "Warning callout – NHS digital service manual"
+        },
+        {
+          "url": "https://service-manual.nhs.uk/accessibility/what-all-nhs-services-need-to-do",
+          "title": "What all NHS services need to do about accessibility – NHS digital service manual"
         },
         {
           "url": "https://service-manual.nhs.uk/accessibility/what-all-NHS-services-need-to-do",
@@ -34709,7 +34034,7 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:18:40+00:00",
+      "last_checked": "2026-12-01T21:41:49+00:00",
       "last_modified": "Fri, 04 Nov 2022 15:26:29 GMT",
       "sitemap_last_modified": null,
       "resources": {
@@ -34734,14 +34059,14 @@
       },
       "unverified_resources": {
         "github": [
+          "https://github.com/semantic-release/changelog",
           "https://github.com/features/actions",
-          "https://github.com/semantic-release/release-notes-generator",
           "https://github.com/semantic-release/npm",
+          "https://github.com/semantic-release/release-notes-generator",
           "https://github.com/semantic-release/github",
           "https://github.com/semantic-release/semantic-release",
-          "https://github.com/semantic-release/changelog",
-          "https://github.com/semantic-release/git",
-          "https://github.com/semantic-release/commit-analyzer"
+          "https://github.com/semantic-release/commit-analyzer",
+          "https://github.com/semantic-release/git"
         ]
       },
       "content_signals": {
@@ -39039,7 +38364,7 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:27:59+00:00",
+      "last_checked": "2026-12-01T21:51:32+00:00",
       "last_modified": "Tue, 26 Sep 2023 16:34:30 GMT",
       "sitemap_last_modified": null,
       "resources": {
@@ -39049,14 +38374,14 @@
       },
       "unverified_resources": {
         "github": [
-          "https://github.com/dbushell/Pikaday",
-          "https://github.com/jshjohnson/Choices",
-          "https://github.com/atomiks/tippyjs",
-          "https://github.com/Pikaday/Pikaday",
-          "https://github.com/leongersen/noUiSlider",
           "https://github.com/ganlanyuan/tiny-slider",
+          "https://github.com/atomiks/tippyjs",
+          "https://github.com/leongersen/noUiSlider",
+          "https://github.com/dbushell/Pikaday",
+          "https://github.com/Pikaday/Pikaday",
+          "https://github.com/dixonandmoe/rellax",
           "https://github.com/roadhump/SublimeLinter-eslint",
-          "https://github.com/dixonandmoe/rellax"
+          "https://github.com/jshjohnson/Choices"
         ]
       },
       "content_signals": {
@@ -39162,7 +38487,7 @@
           "title": "Home | Royal Canin Design Language"
         },
         {
-          "url": "https://developer.royalcanin.com/ui_assets/layouts/visual-styles/spacers.html",
+          "url": "https://developer.royalcanin.com/ui-framework/prototypes/hub_product_listing.html",
           "title": "Home | Royal Canin Design Language"
         },
         {
@@ -39170,7 +38495,7 @@
           "title": "Home | Royal Canin Design Language"
         },
         {
-          "url": "https://developer.royalcanin.com/ui-framework/prototypes/hub_product_listing.html",
+          "url": "https://developer.royalcanin.com/ui_assets/layouts/visual-styles/spacers.html",
           "title": "Home | Royal Canin Design Language"
         },
         {
@@ -41197,9 +40522,9 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:30:03+00:00",
+      "last_checked": "2026-12-01T21:53:50+00:00",
       "last_modified": null,
-      "sitemap_last_modified": "2026-10-26",
+      "sitemap_last_modified": "2026-11-27",
       "resources": {},
       "unverified_resources": {},
       "content_signals": {},
@@ -41665,18 +40990,18 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:39:26+00:00",
+      "last_checked": "2026-12-01T22:04:04+00:00",
       "last_modified": null,
-      "sitemap_last_modified": "2026-10-09T09:38:32.779Z",
+      "sitemap_last_modified": "2026-11-23T06:49:47.382Z",
       "resources": {
         "github": [
           "https://github.com/YannLynn/semi-ai-chat-demo"
         ],
         "figma": [
-          "https://figma.com/file/TlLeWouyImYUexTmhdLiIn/D2C-Getting-Start-Demo",
-          "https://figma.com/file/TlLeWouyImYUexTmhdLiIn/D2C-Getting-Start-Demo%EF%BC%88Figma-Community%EF%BC%89",
+          "https://figma.com/community/file/1509783980598707066/semi-design-library",
           "https://figma.com/design/81rCf36kFTcxedsGgAibzd/Semi-Design--Base-",
-          "https://figma.com/community/file/1509783980598707066/semi-design-library"
+          "https://figma.com/file/TlLeWouyImYUexTmhdLiIn/D2C-Getting-Start-Demo%EF%BC%88Figma-Community%EF%BC%89",
+          "https://figma.com/file/TlLeWouyImYUexTmhdLiIn/D2C-Getting-Start-Demo"
         ],
         "mcp": [
           "https://modelcontextprotocol.io/"
@@ -41690,14 +41015,14 @@
       },
       "unverified_resources": {
         "github": [
-          "https://github.com/stipsan/scroll-into-view-if-needed",
-          "https://github.com/bvaughn/react-virtualized",
-          "https://github.com/yiminghe/async-validator",
-          "https://github.com/microsoft/vscode",
           "https://github.com/clauderic/dnd-kit",
-          "https://github.com/airbnb/lottie-web",
+          "https://github.com/bvaughn/react-virtualized",
           "https://github.com/clauderic/react-sortable-hoc",
-          "https://github.com/CassetteRocks/react-infinite-scroller"
+          "https://github.com/CassetteRocks/react-infinite-scroller",
+          "https://github.com/stipsan/scroll-into-view-if-needed",
+          "https://github.com/airbnb/lottie-web",
+          "https://github.com/microsoft/vscode",
+          "https://github.com/yiminghe/async-validator"
         ],
         "npm": [
           "https://npmjs.com/package/reset-css"
@@ -41716,9 +41041,9 @@
         "last_pushed": "2025-11-12T09:26:27Z"
       },
       "npm_meta": {
-        "latest_version": "2.104.0",
-        "last_published": "2026-10-09T09:07:15.221Z",
-        "weekly_downloads": 233
+        "latest_version": "2.105.2",
+        "last_published": "2026-11-24T03:58:08.591Z",
+        "weekly_downloads": 2373
       },
       "indexed_pages": [
         {
@@ -42128,64 +41453,26 @@
         "https://developer.semrush.com/intergalactic/"
       ],
       "detail_url": "/systems/semrush-intergalactic",
-      "pages_indexed": 433,
-      "coverage_status": "full",
-      "hit_max_pages": false,
+      "pages_indexed": 437,
+      "coverage_status": "partial",
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-04T12:37:07+00:00",
-      "last_modified": "Mon, 02 Nov 2026 12:46:24 GMT",
+      "last_checked": "2026-12-01T21:59:00+00:00",
+      "last_modified": "Mon, 30 Nov 2026 14:35:45 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "github": [
           "https://github.com/semrush/intergalactic"
         ],
-        "figma": [
-          "https://figma.com/design/lVX2dKnVFtcSTQV7eSS5j1/%F0%9F%90%8B-Icons",
-          "https://figma.com/design/3oPFz95uakNgr0diY7k5dW/%F0%9F%90%8B-Design-Tokens",
-          "https://figma.com/file/EWdX1ly5KsoNu8sywYJdKk/%F0%9F%92%A0-UX-Patterns",
-          "https://figma.com/design/hwYZpLVEg6TU1AFwpBvYXA/%F0%9F%90%8B-Table-Components",
-          "https://figma.com/design/RLic9ruqNNm6qgARKFk5Ae/%F0%9F%90%8B-Core-Components",
-          "https://figma.com/design/uBxKSTlXSEDiKvFp6txzrr/%F0%9F%93%AE-Product-Email-Library",
-          "https://figma.com/design/EBG44NotS7lmjZnUOkhyrp/%F0%9F%90%8B-Charts-Components",
-          "https://figma.com/design/1zWWz7R5Lt9tt9BM6Bzf6W/%F0%9F%90%8B-Filter-Patterns",
-          "https://figma.com/design/iwWLdt4VZkZBx1XQltLsBL/Libraries-onboarding---playground-%F0%9F%8E%93",
-          "https://figma.com/file/eqedT6ztHYWNoikkTOmiUV/Notes-%E2%80%A2-List%2C-widget%2C-library",
-          "https://figma.com/file/eqmm39DfX895qOSM0KnQGb/Web-performance-schemes",
-          "https://figma.com/design/DjWsMXmFfCMxtiyNtoYjRO/%F0%9F%90%8B-Flags",
-          "https://figma.com/design/t7T1SLzIkERV1IrsjsKugE/%F0%9F%90%8B-UX-Patterns",
-          "https://figma.com/file/ZDRC056k8PbUFi3qoFAWj9/Design-File-Template-Library",
-          "https://figma.com/file/EWdX1ly5KsoNu8sywYJdKk",
-          "https://figma.com/design/EWdX1ly5KsoNu8sywYJdKk/%F0%9F%92%A0-UX-Patterns"
-        ],
-        "markdown_docs": [
-          "https://github.com/semrush/intergalactic/tree/HEAD/tools/process-css-unplugin/README.md",
-          "https://github.com/semrush/intergalactic/blob/HEAD/tools/babel-plugin-react-semcore/README.md"
-        ],
         "icons": [
-          "https://developer.semrush.com/intergalactic/style/icon/icon-code",
           "https://developer.semrush.com/intergalactic/style/icon/icon",
-          "https://developer.semrush.com/intergalactic/style/icon/icon-api",
-          "https://developer.semrush.com/intergalactic/style/icon/icon-changelog",
-          "https://developer.semrush.com/intergalactic/style/icon/icon-a11y"
+          "https://developer.semrush.com/intergalactic/style/icon/icon-api"
         ],
         "agent_instructions": [
           "https://developer.semrush.com/llms.txt"
         ]
       },
-      "unverified_resources": {
-        "github": [
-          "https://github.com/d3/d3-shape",
-          "https://github.com/d3/d3-scale",
-          "https://github.com/unjs/unplugin",
-          "https://github.com/bvaughn/react-virtualized"
-        ],
-        "npm": [
-          "https://npmjs.com/package/webpack-node-externals",
-          "https://npmjs.com/package/@semcore/stylelint-plugin",
-          "https://npmjs.com/package/update-by-scope",
-          "https://npmjs.com/package/webpack-bundle-analyzer"
-        ]
-      },
+      "unverified_resources": {},
       "content_signals": {
         "exemplars": true,
         "frameworks": [
@@ -42194,8 +41481,8 @@
       },
       "github_meta": {
         "license": "MIT",
-        "stars": 184,
-        "last_pushed": "2026-11-04T12:01:04Z"
+        "stars": 186,
+        "last_pushed": "2026-12-01T21:38:34Z"
       },
       "npm_meta": {
         "latest_version": "1.1.0",
@@ -43551,6 +42838,22 @@
           "title": "Scatterplot chart: Examples | Intergalactic Design System"
         },
         {
+          "url": "https://developer.semrush.com/intergalactic/data-display/score-bar-chart/score-bar-chart",
+          "title": "Score bar chart | Intergalactic Design System"
+        },
+        {
+          "url": "https://developer.semrush.com/intergalactic/data-display/score-bar-chart/score-bar-chart-a11y",
+          "title": "Score bar chart: A11y | Intergalactic Design System"
+        },
+        {
+          "url": "https://developer.semrush.com/intergalactic/data-display/score-bar-chart/score-bar-chart-api",
+          "title": "Score bar chart: API | Intergalactic Design System"
+        },
+        {
+          "url": "https://developer.semrush.com/intergalactic/data-display/score-bar-chart/score-bar-chart-code",
+          "title": "Score bar chart: Examples | Intergalactic Design System"
+        },
+        {
           "url": "https://developer.semrush.com/intergalactic/components/scroll-area/scroll-area",
           "title": "ScrollArea | Intergalactic Design System"
         },
@@ -43945,55 +43248,40 @@
         "https://anvil.servicetitan.com/"
       ],
       "detail_url": "/systems/servicetitan-anvil",
-      "pages_indexed": 371,
-      "coverage_status": "full",
-      "hit_max_pages": false,
+      "pages_indexed": 381,
+      "coverage_status": "partial",
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-04T12:54:02+00:00",
-      "last_modified": "Wed, 04 Nov 2026 04:48:20 GMT",
-      "sitemap_last_modified": "2026-11-04T04:48:02.019Z",
+      "last_checked": "2026-12-01T22:19:14+00:00",
+      "last_modified": "Tue, 01 Dec 2026 21:12:26 GMT",
+      "sitemap_last_modified": "2026-12-01T21:12:15.707Z",
       "resources": {
         "github": [
           "https://github.com/servicetitan/anvil2-ios",
           "https://github.com/servicetitan/hammer"
         ],
         "storybook": [
-          "https://main--64627e95c8a540f70fd17e9e.chromatic.com/",
-          "https://chromatic.com/",
-          "https://storybook.js.org/docs/writing-tests/accessibility-testing",
-          "https://storybook.js.org/"
+          "https://storybook.js.org/docs/writing-tests/accessibility-testing"
         ],
         "figma": [
+          "https://figma.com/design/QEIsArLktLeJAaFvcpw3PO/AI-Kit-Web-Component-Library",
+          "https://figma.com/design/mDQWExIArlqrnHQMvOW2O6/Slider",
           "https://figma.com/design/KfMPM2hzHLX6Sr1YGWNXHc/Anvil2",
-          "https://figma.com/design/xaNQsvRKczoxu7pj0M6QT8/Anvil2-v3",
           "https://figma.com/design/gjGWnAOnI1kukfzjsUQ6dP/Mobile-Agentic-Component-Library",
-          "https://figma.com/design/jgymIi7ydk9JE2Q5RM6uLz/%F0%9F%8C%88-Spike--Expanded-Color-Ramps-in-Anvil",
-          "https://figma.com/proto/xDpwL1pomsuEb4vd8X42PT/Anvil-Color-Accessibility-Guide",
-          "https://figma.com/design/QEIsArLktLeJAaFvcpw3PO/AI-Kit-Web-Component-Library"
-        ],
-        "markdown_docs": [
-          "https://github.com/servicetitan/hammer/blob/main/CONTRIBUTING.md",
-          "https://github.com/servicetitan/hammer/blob/main/packages/anvil2/README.md",
-          "https://github.com/servicetitan/hammer/blob/main/README.md"
+          "https://figma.com/design/xaNQsvRKczoxu7pj0M6QT8/Anvil2-v3"
         ],
         "agent_instructions": [
           "https://anvil.servicetitan.com/llms.txt",
           "https://anvil.servicetitan.com/llms-full.txt",
           "https://anvil.servicetitan.com/AGENTS.md"
         ],
-        "npm": [
-          "https://npmjs.com/package/@servicetitan/startup",
-          "https://npmjs.com/package/@servicetitan/anvil2"
-        ],
         "icons": [
           "https://anvil.servicetitan.com/docs/icons/index",
-          "https://anvil.servicetitan.com/docs/components/icon/design",
-          "https://anvil.servicetitan.com/docs/components/icon/web",
-          "https://anvil.servicetitan.com/docs/icons",
-          "https://anvil.servicetitan.com/docs/components/icon/tokens",
-          "https://anvil.servicetitan.com/docs/icons/lucide",
           "https://fonts.google.com/icons",
-          "https://anvil.servicetitan.com/docs/icons/material"
+          "https://anvil.servicetitan.com/docs/icons/lucide",
+          "https://anvil.servicetitan.com/docs/components/icon/web",
+          "https://anvil.servicetitan.com/docs/icons/material",
+          "https://anvil.servicetitan.com/docs/icons"
         ],
         "mcp": [
           "https://anvil.servicetitan.com/.well-known/mcp.json"
@@ -44001,16 +43289,18 @@
       },
       "unverified_resources": {
         "github": [
-          "https://github.com/dequelabs/axe-core",
-          "https://github.com/kentcdodds/match-sorter"
+          "https://github.com/dequelabs/axe-core"
         ]
       },
       "content_signals": {
+        "codemods": true,
+        "accessibility_conformance": "WCAG 2.2 AA",
+        "dark_mode": true,
+        "prohibition": true,
         "frameworks": [
           "React",
           "SwiftUI",
-          "Jetpack Compose",
-          "Web Components"
+          "Jetpack Compose"
         ]
       },
       "github_meta": null,
@@ -44021,11 +43311,11 @@
       },
       "indexed_pages": [
         {
-          "url": "https://anvil.servicetitan.com/docs/data-visualization/accessibility",
+          "url": "https://anvil.servicetitan.com/docs/accessibility",
           "title": "Accessibility - Anvil2"
         },
         {
-          "url": "https://anvil.servicetitan.com/docs/accessibility",
+          "url": "https://anvil.servicetitan.com/docs/data-visualization/accessibility",
           "title": "Accessibility - Anvil2"
         },
         {
@@ -44133,6 +43423,10 @@
           "title": "Anvil2 2.0 to 3.0 - Anvil2"
         },
         {
+          "url": "https://anvil.servicetitan.com/docs/getting-started/anvil2-proto",
+          "title": "Anvil2 Proto - Anvil2"
+        },
+        {
           "url": "https://anvil.servicetitan.com/docs/components/app-header/web",
           "title": "App Header - Web"
         },
@@ -44205,11 +43499,11 @@
           "title": "Badge – Tokens"
         },
         {
-          "url": "https://anvil.servicetitan.com/docs/data-visualization/bar-charts",
+          "url": "https://anvil.servicetitan.com/docs/charts/amcharts/bar-charts",
           "title": "Bar Charts - Anvil2"
         },
         {
-          "url": "https://anvil.servicetitan.com/docs/charts/amcharts/bar-charts",
+          "url": "https://anvil.servicetitan.com/docs/data-visualization/bar-charts",
           "title": "Bar Charts - Anvil2"
         },
         {
@@ -44239,6 +43533,10 @@
         {
           "url": "https://anvil.servicetitan.com/docs/components/bottom-sheet/web",
           "title": "Bottom Sheet - Web"
+        },
+        {
+          "url": "https://anvil.servicetitan.com/docs/building-agentic-experiences/foundations/branding",
+          "title": "Branding - Anvil2"
         },
         {
           "url": "https://anvil.servicetitan.com/docs/components/breadcrumbs/web",
@@ -44357,11 +43655,11 @@
           "title": "Chat History - Web"
         },
         {
-          "url": "https://anvil.servicetitan.com/docs/patterns/ai-chat-layout/web",
+          "url": "https://anvil.servicetitan.com/docs/components/chat-layout/web",
           "title": "Chat Layout - Web"
         },
         {
-          "url": "https://anvil.servicetitan.com/docs/components/chat-layout/web",
+          "url": "https://anvil.servicetitan.com/docs/patterns/ai-chat-layout/web",
           "title": "Chat Layout - Web"
         },
         {
@@ -44397,11 +43695,11 @@
           "title": "Citation - Web"
         },
         {
-          "url": "https://anvil.servicetitan.com/docs/foundations/colors",
+          "url": "https://anvil.servicetitan.com/docs/building-agentic-experiences/foundations/colors",
           "title": "Colors - Anvil2"
         },
         {
-          "url": "https://anvil.servicetitan.com/docs/building-agentic-experiences/foundations/colors",
+          "url": "https://anvil.servicetitan.com/docs/foundations/colors",
           "title": "Colors - Anvil2"
         },
         {
@@ -44419,6 +43717,10 @@
         {
           "url": "https://anvil.servicetitan.com/docs/charts/react-native/combined",
           "title": "Combined – Charts - React Native"
+        },
+        {
+          "url": "https://anvil.servicetitan.com/docs/data-visualization/combo-charts",
+          "title": "Combo Bar and Line Charts - Anvil2"
         },
         {
           "url": "https://anvil.servicetitan.com/docs/components/combobox/web",
@@ -44481,6 +43783,10 @@
           "title": "Custom Edit Mode - Anvil2"
         },
         {
+          "url": "https://anvil.servicetitan.com/docs/components/filter-bar/beta-changes/custom-filter-options",
+          "title": "Custom Filter Options - Anvil2"
+        },
+        {
           "url": "https://anvil.servicetitan.com/docs/utilities/web/data-attributes",
           "title": "Data Attributes - Anvil2"
         },
@@ -44531,6 +43837,10 @@
         {
           "url": "https://anvil.servicetitan.com/docs/components/decorative-icon/web",
           "title": "Decorative Icon - Web"
+        },
+        {
+          "url": "https://anvil.servicetitan.com/docs/resources/design-platform-mcp",
+          "title": "Design Platform MCP - Anvil2"
         },
         {
           "url": "https://anvil.servicetitan.com/docs/design-tokens",
@@ -44597,11 +43907,11 @@
           "title": "Dnd – Tokens"
         },
         {
-          "url": "https://anvil.servicetitan.com/docs/data-visualization/donut-charts",
+          "url": "https://anvil.servicetitan.com/docs/charts/amcharts/donut-charts",
           "title": "Donut Charts - Anvil2"
         },
         {
-          "url": "https://anvil.servicetitan.com/docs/charts/amcharts/donut-charts",
+          "url": "https://anvil.servicetitan.com/docs/data-visualization/donut-charts",
           "title": "Donut Charts - Anvil2"
         },
         {
@@ -44709,6 +44019,14 @@
           "title": "Foundations - Anvil2"
         },
         {
+          "url": "https://anvil.servicetitan.com/docs/data-visualization/funnel-charts",
+          "title": "Funnel Charts - Anvil2"
+        },
+        {
+          "url": "https://anvil.servicetitan.com/docs/data-visualization/gauge-charts",
+          "title": "Gauge Charts - Anvil2"
+        },
+        {
           "url": "https://anvil.servicetitan.com/docs/getting-started",
           "title": "Getting Started"
         },
@@ -44789,11 +44107,11 @@
           "title": "Icon – Tokens"
         },
         {
-          "url": "https://anvil.servicetitan.com/docs/foundations/iconography",
+          "url": "https://anvil.servicetitan.com/docs/building-agentic-experiences/foundations/iconography",
           "title": "Iconography - Anvil2"
         },
         {
-          "url": "https://anvil.servicetitan.com/docs/building-agentic-experiences/foundations/iconography",
+          "url": "https://anvil.servicetitan.com/docs/foundations/iconography",
           "title": "Iconography - Anvil2"
         },
         {
@@ -44827,6 +44145,14 @@
         {
           "url": "https://anvil.servicetitan.com/docs/illustrations/empty-states",
           "title": "Illustrations – Empty states"
+        },
+        {
+          "url": "https://anvil.servicetitan.com/docs/illustrations/headers",
+          "title": "Illustrations – Headers"
+        },
+        {
+          "url": "https://anvil.servicetitan.com/docs/illustrations/personalization",
+          "title": "Illustrations – Personalization"
         },
         {
           "url": "https://anvil.servicetitan.com/docs/kits/atlas/components/infinite-content/code",
@@ -45217,6 +44543,10 @@
           "title": "Skeleton – Tokens"
         },
         {
+          "url": "https://anvil.servicetitan.com/docs/components/slider/web",
+          "title": "Slider - Web"
+        },
+        {
           "url": "https://anvil.servicetitan.com/docs/kits/atlas/components/messages/small-action/code",
           "title": "Small Action – Code"
         },
@@ -45405,15 +44735,15 @@
           "title": "Typeahead Text Field - Web"
         },
         {
+          "url": "https://anvil.servicetitan.com/docs/building-agentic-experiences/foundations/typography",
+          "title": "Typography - Anvil2"
+        },
+        {
           "url": "https://anvil.servicetitan.com/docs/data-visualization/typography",
           "title": "Typography - Anvil2"
         },
         {
           "url": "https://anvil.servicetitan.com/docs/foundations/typography",
-          "title": "Typography - Anvil2"
-        },
-        {
-          "url": "https://anvil.servicetitan.com/docs/building-agentic-experiences/foundations/typography",
           "title": "Typography - Anvil2"
         },
         {
@@ -45519,7 +44849,7 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:36:25+00:00",
+      "last_checked": "2026-12-01T21:59:48+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
@@ -45589,72 +44919,56 @@
         "https://ix.siemens.io/"
       ],
       "detail_url": "/systems/siemens-ix",
-      "pages_indexed": 273,
-      "coverage_status": "full",
-      "hit_max_pages": false,
+      "pages_indexed": 293,
+      "coverage_status": "partial",
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-04T12:40:53+00:00",
-      "last_modified": "Fri, 30 Oct 2026 09:52:38 GMT",
+      "last_checked": "2026-12-01T22:06:43+00:00",
+      "last_modified": "Wed, 25 Nov 2026 11:27:13 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "github": [
-          "https://github.com/siemens/ix",
           "https://github.com/siemens/ix-icons",
-          "https://github.com/yagizhanNY/siemens-ix-blazor"
+          "https://github.com/siemens/ix"
         ],
         "figma": [
+          "https://figma.com/design/KbgPxj7qLgngXkJfnDM4Ty/SDL-AI-UX-Guidelines",
           "https://figma.com/design/lqjt9c5IzzwQ4eJ4nqG7Kv/AI-Terminology",
-          "https://figma.com/design/KbgPxj7qLgngXkJfnDM4Ty/SDL-AI-UX-Guidelines"
-        ],
-        "markdown_docs": [
-          "https://github.com/siemens/ix/blob/main/CONTRIBUTING.md"
+          "https://figma.com/design/7QfrdFpMmjDSDFDhTXwhZs/Product-illustrations",
+          "https://figma.com/design/r2nqdNNXXZtPmWuVjIlM1Q/iX-Components"
         ],
         "mcp": [
-          "https://ix.siemens.io/docs/home/mcp-server.md",
-          "https://ix.siemens.io/docs/home/mcp-server",
-          "https://ix.siemens.io//docs/home/mcp-server"
+          "https://ix.siemens.io/docs/home/mcp-server"
+        ],
+        "skills": [
+          "https://ix.siemens.io/docs/home/agent-skill.md"
         ],
         "icons": [
-          "https://brandville.siemens.com/en/design-elements/icons/ui-icons",
-          "https://ix.siemens.io/docs/icons/developing-with-icons.md",
-          "https://ix.siemens.io/docs/icons/design-new-icons.md",
-          "https://ix.siemens.io/docs/icons/design-new-icons",
-          "https://ix.siemens.io/docs/icons/icon-library.md",
-          "https://ix.siemens.io//docs/icons/icon-library",
-          "https://ix.siemens.io//docs/icons/design-new-icons",
-          "https://ix.siemens.io//docs/icons/icon-usage",
-          "https://ix.siemens.io/docs/icons/developing-with-icons",
-          "https://ix.siemens.io/docs/icons/icon-library",
-          "https://ix.siemens.io/docs/icons/icon-usage.md",
-          "https://ix.siemens.io/docs/icons/icon-usage",
-          "https://ix.siemens.io//docs/icons/developing-with-icons"
+          "https://ix.siemens.io/docs/icon-library/icons",
+          "https://ix.siemens.io/docs/icons/icon-library"
         ],
         "agent_instructions": [
           "https://ix.siemens.io/llms.txt",
           "https://ix.siemens.io/llms-full.txt"
         ]
       },
-      "unverified_resources": {
-        "github": [
-          "https://github.com/Rich-Harris/degit"
-        ],
-        "npm": [
-          "https://npmjs.com/package/@axe-core/playwright"
-        ]
-      },
+      "unverified_resources": {},
       "content_signals": {
+        "figma_code_connect": true,
+        "exemplars": true,
         "dark_mode": true,
+        "prohibition": true,
         "frameworks": [
-          "Angular",
           "React",
           "Vue",
+          "Angular",
           "Web Components"
         ]
       },
       "github_meta": {
         "license": "MIT",
-        "stars": 389,
-        "last_pushed": "2026-11-04T12:20:15Z"
+        "stars": 52,
+        "last_pushed": "2026-11-24T14:17:16Z"
       },
       "npm_meta": null,
       "indexed_pages": [
@@ -45681,6 +44995,10 @@
         {
           "url": "https://ix.siemens.io/docs/guidelines/language/formatting/addresses",
           "title": "Addresses | Siemens Industrial Experience"
+        },
+        {
+          "url": "https://ix.siemens.io/docs/home/agent-skill",
+          "title": "Agent skill | Siemens Industrial Experience"
         },
         {
           "url": "https://ix.siemens.io/docs/guidelines/language/support-and-resources/AI-and-UX-writing",
@@ -45783,6 +45101,10 @@
           "title": "Button - Code | Siemens Industrial Experience"
         },
         {
+          "url": "https://ix.siemens.io/docs/components/button/language",
+          "title": "Button - Language | Siemens Industrial Experience"
+        },
+        {
           "url": "https://ix.siemens.io/docs/components/button/guide",
           "title": "Button - Usage | Siemens Industrial Experience"
         },
@@ -45875,6 +45197,10 @@
           "title": "Color palette | Siemens Industrial Experience"
         },
         {
+          "url": "https://ix.siemens.io/docs/home/releases/compatibility",
+          "title": "Compatibility matrix | Siemens Industrial Experience"
+        },
+        {
           "url": "https://ix.siemens.io/docs/home/releases/compatibility-v5",
           "title": "Compatibility matrix | Siemens Industrial Experience"
         },
@@ -45933,6 +45259,10 @@
         {
           "url": "https://ix.siemens.io/docs/components/date-dropdown/code",
           "title": "Date dropdown - Code | Siemens Industrial Experience"
+        },
+        {
+          "url": "https://ix.siemens.io/docs/components/date-dropdown/guide",
+          "title": "Date dropdown - Usage | Siemens Industrial Experience"
         },
         {
           "url": "https://ix.siemens.io/docs/components/input-date/code",
@@ -46207,6 +45537,18 @@
           "title": "Inclusive language | Siemens Industrial Experience"
         },
         {
+          "url": "https://ix.siemens.io/docs/components/info-page/code",
+          "title": "Info page - Code | Siemens Industrial Experience"
+        },
+        {
+          "url": "https://ix.siemens.io/docs/components/info-page/guide",
+          "title": "Info page - Usage | Siemens Industrial Experience"
+        },
+        {
+          "url": "https://ix.siemens.io/docs/components/info-page/language",
+          "title": "Info pages - Writing | Siemens Industrial Experience"
+        },
+        {
           "url": "https://ix.siemens.io/docs/guidelines/language/messaging/infotips",
           "title": "Infotips | Siemens Industrial Experience"
         },
@@ -46259,12 +45601,24 @@
           "title": "Link button - Code | Siemens Industrial Experience"
         },
         {
+          "url": "https://ix.siemens.io/docs/components/link-button/language",
+          "title": "Link button - Language | Siemens Industrial Experience"
+        },
+        {
           "url": "https://ix.siemens.io/docs/components/link-button/guide",
           "title": "Link button - Usage | Siemens Industrial Experience"
         },
         {
           "url": "https://ix.siemens.io/docs/guidelines/conversational-design/resources/links",
           "title": "Links | Siemens Industrial Experience"
+        },
+        {
+          "url": "https://ix.siemens.io/docs/components/list/code",
+          "title": "List - Code | Siemens Industrial Experience"
+        },
+        {
+          "url": "https://ix.siemens.io/docs/components/list/guide",
+          "title": "List - Usage | Siemens Industrial Experience"
         },
         {
           "url": "https://ix.siemens.io/docs/components/loading-modal/code",
@@ -46309,6 +45663,10 @@
         {
           "url": "https://ix.siemens.io/docs/home/migration/uxt",
           "title": "Migration from UXT 2.7.0 | Siemens Industrial Experience"
+        },
+        {
+          "url": "https://ix.siemens.io/docs/home/migration/migration-overview",
+          "title": "Migration overview | Siemens Industrial Experience"
         },
         {
           "url": "https://ix.siemens.io/docs/guidelines/mobile/mobile-app-dev",
@@ -46503,6 +45861,10 @@
           "title": "Siemens iX — llms.txt"
         },
         {
+          "url": "https://ix.siemens.io/docs/styles/sizing",
+          "title": "Sizing | Siemens Industrial Experience"
+        },
+        {
           "url": "https://ix.siemens.io/docs/components/slider/code",
           "title": "Slider - Code | Siemens Industrial Experience"
         },
@@ -46529,6 +45891,14 @@
         {
           "url": "https://ix.siemens.io/docs/home/getting-started/starter-app",
           "title": "Starter apps | Siemens Industrial Experience"
+        },
+        {
+          "url": "https://ix.siemens.io/docs/styles/overview/code",
+          "title": "Styles - Code | Siemens Industrial Experience"
+        },
+        {
+          "url": "https://ix.siemens.io/docs/styles/overview/guide",
+          "title": "Styles - Overview | Siemens Industrial Experience"
         },
         {
           "url": "https://ix.siemens.io/docs/guidelines/conversational-design/essentials/system-presonas",
@@ -46595,6 +45965,10 @@
           "title": "Toast messages | Siemens Industrial Experience"
         },
         {
+          "url": "https://ix.siemens.io/docs/components/toggle/code",
+          "title": "Toggle - Code | Siemens Industrial Experience"
+        },
+        {
           "url": "https://ix.siemens.io/docs/components/toggle/guide",
           "title": "Toggle - Usage | Siemens Industrial Experience"
         },
@@ -46641,6 +46015,26 @@
         {
           "url": "https://ix.siemens.io/docs/guidelines/language/menu-functions-and-ui-labels/ui-terminology",
           "title": "UI terminology | Siemens Industrial Experience"
+        },
+        {
+          "url": "https://ix.siemens.io/docs/home/migration/2_0_0",
+          "title": "Upgrade to V2 | Siemens Industrial Experience"
+        },
+        {
+          "url": "https://ix.siemens.io/docs/home/migration/3_0_0",
+          "title": "Upgrade to V3 | Siemens Industrial Experience"
+        },
+        {
+          "url": "https://ix.siemens.io/docs/home/migration/4_0_0",
+          "title": "Upgrade to V4 | Siemens Industrial Experience"
+        },
+        {
+          "url": "https://ix.siemens.io/docs/home/migration/5_0_0",
+          "title": "Upgrade to V5 | Siemens Industrial Experience"
+        },
+        {
+          "url": "https://ix.siemens.io/docs/home/migration/6_0_0",
+          "title": "Upgrade to V6 | Siemens Industrial Experience"
         },
         {
           "url": "https://ix.siemens.io/docs/components/upload/code",
@@ -46761,18 +46155,18 @@
         "https://www.designsystem.tech.gov.sg/"
       ],
       "detail_url": "/systems/singapore-government-design-system",
-      "pages_indexed": 146,
-      "coverage_status": "full",
-      "hit_max_pages": false,
+      "pages_indexed": 147,
+      "coverage_status": "partial",
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-04T12:39:41+00:00",
-      "last_modified": "Mon, 05 Oct 2026 09:22:01 GMT",
+      "last_checked": "2026-12-01T22:05:16+00:00",
+      "last_modified": "Thu, 26 Nov 2026 09:21:45 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "mcp": [
           "https://developers.figma.com/docs/figma-mcp-server/remote-server-installation",
-          "https://designsystem.tech.gov.sg/ai/mcp-server",
-          "https://designsystem.tech.gov.sg/ai/mcp-server-setup"
+          "https://designsystem.tech.gov.sg/ai/mcp-server-setup",
+          "https://designsystem.tech.gov.sg/ai/mcp-server"
         ],
         "icons": [
           "https://designsystem.tech.gov.sg/components/icon"
@@ -46789,9 +46183,9 @@
         "prohibition": true,
         "frameworks": [
           "React",
+          "Web Components",
           "Vue",
-          "Angular",
-          "Web Components"
+          "Angular"
         ]
       },
       "github_meta": null,
@@ -46904,6 +46298,10 @@
         {
           "url": "https://designsystem.tech.gov.sg/components/close-button",
           "title": "Close button – Singapore Government Design System"
+        },
+        {
+          "url": "https://designsystem.tech.gov.sg/stories/how-sgds-achieved-zero-layout-shift-with-ssr",
+          "title": "CLS 0: bringing Declarative Shadow DOM to Next.js – Singapore Government Design System"
         },
         {
           "url": "https://designsystem.tech.gov.sg/components/combo-box",
@@ -47428,11 +46826,11 @@
       ],
       "detail_url": "/systems/sis-gov-uk-intelligence-community-design-system",
       "pages_indexed": 97,
-      "coverage_status": "full",
-      "hit_max_pages": false,
+      "coverage_status": "partial",
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-04T12:45:13+00:00",
-      "last_modified": "Mon, 24 Aug 2026 14:51:53 GMT",
+      "last_checked": "2026-12-01T22:09:55+00:00",
+      "last_modified": "Mon, 24 Aug 2026 14:51:52 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "figma": [
@@ -47956,8 +47354,8 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:45:20+00:00",
-      "last_modified": "Sat, 31 Oct 2026 21:08:11 GMT",
+      "last_checked": "2026-12-01T22:08:07+00:00",
+      "last_modified": "Tue, 01 Dec 2026 21:11:08 GMT",
       "sitemap_last_modified": null,
       "resources": {},
       "unverified_resources": {},
@@ -47984,7 +47382,7 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:45:32+00:00",
+      "last_checked": "2026-12-01T22:09:06+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
@@ -48054,8 +47452,8 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:46:34+00:00",
-      "last_modified": "Sat, 31 Oct 2026 13:22:03 GMT",
+      "last_checked": "2026-12-01T22:11:14+00:00",
+      "last_modified": "Tue, 01 Dec 2026 20:55:36 GMT",
       "sitemap_last_modified": "2026-09-17T15:06:47+10:00",
       "resources": {
         "github": [
@@ -48190,10 +47588,10 @@
       "detail_url": "/systems/totvs-portinari-ui",
       "pages_indexed": 1,
       "coverage_status": "partial",
-      "hit_max_pages": false,
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-04T12:49:23+00:00",
-      "last_modified": "Tue, 03 Nov 2026 19:39:54 GMT",
+      "last_checked": "2026-12-01T22:18:31+00:00",
+      "last_modified": "Mon, 30 Nov 2026 21:09:48 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "agent_instructions": [
@@ -48427,8 +47825,8 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:54:26+00:00",
-      "last_modified": "Fri, 30 Oct 2026 01:57:06 GMT",
+      "last_checked": "2026-12-01T22:19:28+00:00",
+      "last_modified": "Tue, 01 Dec 2026 20:23:11 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "agent_instructions": [
@@ -48836,8 +48234,8 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T11:58:16+00:00",
-      "last_modified": "Wed, 21 Oct 2026 13:17:18 GMT",
+      "last_checked": "2026-12-01T22:23:47+00:00",
+      "last_modified": "Wed, 11 Nov 2026 18:24:12 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "github": [
@@ -50886,7 +50284,7 @@
       "coverage_status": "partial",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T12:03:09+00:00",
+      "last_checked": "2026-12-01T22:28:29+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {},
@@ -51595,10 +50993,10 @@
       ],
       "detail_url": "/systems/chakra-team-ark-ui",
       "pages_indexed": 105,
-      "coverage_status": "full",
-      "hit_max_pages": false,
+      "coverage_status": "partial",
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-04T12:51:30+00:00",
+      "last_checked": "2026-12-01T22:37:21+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
@@ -51606,15 +51004,15 @@
           "https://github.com/chakra-ui/ark"
         ],
         "mcp": [
-          "https://ark-ui.com/docs/ai/mcp-server",
-          "https://ark-ui.com/docs/ai/mcp-server.mdx",
           "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
-          "https://ark-ui.com/react/docs/ai/mcp-server",
-          "https://modelcontextprotocol.io/introduction"
+          "https://ark-ui.com/docs/ai/mcp-server.mdx",
+          "https://ark-ui.com/docs/ai/mcp-server",
+          "https://modelcontextprotocol.io/introduction",
+          "https://ark-ui.com/react/docs/ai/mcp-server"
         ],
         "agent_instructions": [
-          "https://ark-ui.com/docs/ai/llms.txt",
           "https://ark-ui.com/llms.txt",
+          "https://ark-ui.com/docs/ai/llms.txt",
           "https://ark-ui.com/llms-full.txt"
         ]
       },
@@ -51632,8 +51030,8 @@
       },
       "github_meta": {
         "license": "MIT",
-        "stars": 5452,
-        "last_pushed": "2026-11-03T07:21:33Z"
+        "stars": 5492,
+        "last_pushed": "2026-12-01T02:47:27Z"
       },
       "npm_meta": null,
       "indexed_pages": [
@@ -54536,8 +53934,8 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T12:15:05+00:00",
-      "last_modified": "Fri, 30 Oct 2026 21:55:07 GMT",
+      "last_checked": "2026-12-01T22:40:59+00:00",
+      "last_modified": "Mon, 23 Nov 2026 01:30:47 GMT",
       "sitemap_last_modified": null,
       "resources": {
         "github": [
@@ -54553,7 +53951,7 @@
       },
       "github_meta": {
         "license": "MIT",
-        "stars": 28805,
+        "stars": 28855,
         "last_pushed": "2026-04-13T16:12:31Z"
       },
       "npm_meta": null,
@@ -54818,57 +54216,57 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T12:17:32+00:00",
-      "last_modified": "Sat, 31 Oct 2026 15:15:04 GMT",
-      "sitemap_last_modified": "2026-10-29T17:10:18+01:00",
+      "last_checked": "2026-12-01T22:40:31+00:00",
+      "last_modified": "Tue, 01 Dec 2026 15:14:35 GMT",
+      "sitemap_last_modified": "2026-11-29T21:14:17-07:00",
       "resources": {
         "markdown_docs": [
           "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/README.md"
         ],
         "icons": [
-          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/application.md",
-          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/places.md",
-          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/action.md",
-          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/places.md",
-          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/status.md",
-          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/mimetype.md",
-          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/_index.md",
-          "https://develop.kde.org/hig/icons/monochrome/emblem",
-          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/category_preferences.md",
-          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/localization/index.md",
-          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/places.md",
-          "https://develop.kde.org/hig/icons/action",
-          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/_index.md",
-          "https://develop.kde.org/hig/icons/colorful/mimetype",
-          "https://develop.kde.org/hig/icons/monochrome/action",
-          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/_index.md",
-          "https://develop.kde.org/hig/icons/mimetype",
-          "https://develop.kde.org/hig/icons/monochrome/places",
-          "https://develop.kde.org/hig/icons/colorful/places",
-          "https://develop.kde.org/hig/icons/colorful/application",
-          "https://develop.kde.org/hig/icons/localization",
-          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/mimetype.md",
-          "https://develop.kde.org/hig/icons/places",
-          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/mimetype.md",
-          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/status.md",
-          "https://develop.kde.org/hig/icons",
-          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/mimetype.md",
-          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/localization/index.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/_index.md",
           "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/action.md",
-          "https://develop.kde.org/hig/icons/colorful/category_preferences",
-          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/application.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/action.md",
           "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/category_preferences.md",
-          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/emblem.md",
           "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/_index.md",
-          "https://develop.kde.org/hig/icons/monochrome/status",
-          "https://develop.kde.org/hig/icons/monochrome",
-          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/emblem.md",
-          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/_index.md",
+          "https://develop.kde.org/hig/icons/action",
+          "https://develop.kde.org/hig/icons",
+          "https://develop.kde.org/hig/icons/mimetype",
+          "https://develop.kde.org/hig/icons/colorful/application",
+          "https://develop.kde.org/hig/icons/monochrome/action",
+          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/status.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/status.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/_index.md",
+          "https://develop.kde.org/hig/icons/colorful/category_preferences",
+          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/places.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/places.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/category_preferences.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/mimetype.md",
+          "https://develop.kde.org/hig/icons/monochrome/places",
+          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/_index.md",
           "https://develop.kde.org/icons",
-          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/places.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/_index.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/localization/index.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/mimetype.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/application.md",
+          "https://develop.kde.org/hig/icons/colorful/mimetype",
+          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/_index.md",
+          "https://develop.kde.org/hig/icons/places",
+          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/mimetype.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/mimetype.md",
+          "https://develop.kde.org/hig/icons/colorful/places",
+          "https://develop.kde.org/hig/icons/monochrome/status",
+          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/emblem.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/application.md",
           "https://develop.kde.org/hig/icons/monochrome/mimetype",
+          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/places.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/emblem.md",
+          "https://develop.kde.org/hig/icons/localization",
+          "https://develop.kde.org/hig/icons/monochrome",
           "https://develop.kde.org/hig/icons/colorful",
-          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/_index.md"
+          "https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/places.md",
+          "https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/localization/index.md",
+          "https://develop.kde.org/hig/icons/monochrome/emblem"
         ]
       },
       "unverified_resources": {},
@@ -54929,11 +54327,11 @@
           "title": "Layout and navigation | Developer"
         },
         {
-          "url": "https://develop.kde.org/hig/icons/colorful/mimetype",
+          "url": "https://develop.kde.org/hig/icons/monochrome/mimetype",
           "title": "MIME Type Icons | Developer"
         },
         {
-          "url": "https://develop.kde.org/hig/icons/monochrome/mimetype",
+          "url": "https://develop.kde.org/hig/icons/colorful/mimetype",
           "title": "MIME Type Icons | Developer"
         },
         {
@@ -54941,11 +54339,11 @@
           "title": "Monochromatic Icons | Developer"
         },
         {
-          "url": "https://develop.kde.org/hig/icons/monochrome/places",
+          "url": "https://develop.kde.org/hig/icons/colorful/places",
           "title": "Places Icons | Developer"
         },
         {
-          "url": "https://develop.kde.org/hig/icons/colorful/places",
+          "url": "https://develop.kde.org/hig/icons/monochrome/places",
           "title": "Places Icons | Developer"
         },
         {
@@ -55067,35 +54465,63 @@
         "https://radianui.com/"
       ],
       "detail_url": "/systems/radianui",
-      "pages_indexed": 501,
-      "coverage_status": "full",
-      "hit_max_pages": false,
+      "pages_indexed": 650,
+      "coverage_status": "partial",
+      "hit_max_pages": true,
       "likely_spa": false,
-      "last_checked": "2026-11-04T13:07:29+00:00",
+      "last_checked": "2026-12-01T22:46:20+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {
         "github": [
           "https://github.com/Radian-os/radianui"
         ],
+        "storybook": [
+          "https://radianui.com/resources/brand-logos/storybook"
+        ],
         "figma": [
-          "https://figma.com/design/ZB8gTZwafZOYY7rdJjSRz6/%E2%9D%96-Preview-%E2%9D%96-Radian-Design-System-%E2%9D%96-Version-0.3"
+          "https://figma.com/community/file/1601125934366184350/radian-design-system-version-0-1-2",
+          "https://figma.com/community/file/1601125934366184350",
+          "https://figma.com/design/ZB8gTZwafZOYY7rdJjSRz6/%E2%9D%96-Preview-%E2%9D%96-Radian-Design-System-%E2%9D%96-Version-0.3",
+          "https://figma.com/design/qYQGVpM2Ax7a1Tfj8Gxyga/Documentation"
         ],
         "agent_instructions": [
           "https://radianui.com/llms.txt"
         ]
       },
-      "unverified_resources": {},
+      "unverified_resources": {
+        "github": [
+          "https://github.com/pacocoursey/next-themes",
+          "https://github.com/muan/unicode-emoji-json",
+          "https://github.com/malekpour/noto-color-emoji-flags",
+          "https://github.com/missive/emoji-mart"
+        ],
+        "npm": [
+          "https://npmjs.com/package/react-resizable-panels",
+          "https://npmjs.com/package/react-currency-input-field",
+          "https://npmjs.com/package/@emoji-mart/react",
+          "https://npmjs.com/package/cmdk",
+          "https://npmjs.com/package/@emoji-mart/data",
+          "https://npmjs.com/package/unicode-emoji-json",
+          "https://npmjs.com/package/frimousse",
+          "https://npmjs.com/package/react-international-phone",
+          "https://npmjs.com/package/@tanstack/react-virtual",
+          "https://npmjs.com/package/noto-color-emoji-flags"
+        ]
+      },
       "content_signals": {
-        "exemplars": true,
+        "dark_mode": true,
         "frameworks": [
-          "React"
+          "React",
+          "Vue",
+          "Angular",
+          "Svelte"
         ]
       },
       "github_meta": {
         "license": "MIT",
-        "stars": 65,
-        "last_pushed": "2026-11-03T07:27:57Z"
+        "stars": 67,
+        "last_pushed": "2026-12-01T08:22:04Z"
       },
       "npm_meta": {
         "latest_version": "1.0.0",
@@ -55103,6 +54529,318 @@
         "weekly_downloads": 243
       },
       "indexed_pages": [
+        {
+          "url": "https://radianui.com/resources/emoji/1st_place_medal",
+          "title": "1st Place Medal Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/2nd_place_medal",
+          "title": "2nd Place Medal Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/3rd_place_medal",
+          "title": "3rd Place Medal Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/a_button",
+          "title": "A Button (Blood Type) Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/ab_button",
+          "title": "AB Button (Blood Type) Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/abacus",
+          "title": "Abacus Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/accordion",
+          "title": "Accordion Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/adhesive_bandage",
+          "title": "Adhesive Bandage Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/admission_tickets",
+          "title": "Admission Tickets Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/aerial_tramway",
+          "title": "Aerial Tramway Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/airplane_arrival",
+          "title": "Airplane Arrival Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/airplane_departure",
+          "title": "Airplane Departure Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/airplane",
+          "title": "Airplane Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/alarm_clock",
+          "title": "Alarm Clock Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/alembic",
+          "title": "Alembic Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/alien",
+          "title": "Alien Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/alien_monster",
+          "title": "Alien Monster Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/ambulance",
+          "title": "Ambulance Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/american_football",
+          "title": "American Football Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/amphora",
+          "title": "Amphora Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/anatomical_heart",
+          "title": "Anatomical Heart Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/anchor",
+          "title": "Anchor Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/anger_symbol",
+          "title": "Anger Symbol Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/angry_face",
+          "title": "Angry Face Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/angry_face_with_horns",
+          "title": "Angry Face With Horns Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/anguished_face",
+          "title": "Anguished Face Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/ant",
+          "title": "Ant Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/antenna_bars",
+          "title": "Antenna Bars Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/anxious_face_with_sweat",
+          "title": "Anxious Face With Sweat Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/aquarius",
+          "title": "Aquarius Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/aries",
+          "title": "Aries Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/articulated_lorry",
+          "title": "Articulated Lorry Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/artist",
+          "title": "Artist Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/artist_palette",
+          "title": "Artist Palette Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/astonished_face",
+          "title": "Astonished Face Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/astronaut",
+          "title": "Astronaut Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/atm_sign",
+          "title": "ATM Sign Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/atom_symbol",
+          "title": "Atom Symbol Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/auto_rickshaw",
+          "title": "Auto Rickshaw Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/automobile",
+          "title": "Automobile Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/avocado",
+          "title": "Avocado Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/axe",
+          "title": "Axe Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/b_button",
+          "title": "B Button (Blood Type) Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/baby_angel",
+          "title": "Baby Angel Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/baby_bottle",
+          "title": "Baby Bottle Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/baby_chick",
+          "title": "Baby Chick Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/baby",
+          "title": "Baby Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/baby_symbol",
+          "title": "Baby Symbol Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/back_arrow",
+          "title": "BACK Arrow Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/backhand_index_pointing_down",
+          "title": "Backhand Index Pointing Down Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/backhand_index_pointing_left",
+          "title": "Backhand Index Pointing Left Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/backhand_index_pointing_right",
+          "title": "Backhand Index Pointing Right Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/backhand_index_pointing_up",
+          "title": "Backhand Index Pointing Up Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/backpack",
+          "title": "Backpack Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/bacon",
+          "title": "Bacon Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/badger",
+          "title": "Badger Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/badminton",
+          "title": "Badminton Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/bagel",
+          "title": "Bagel Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/baggage_claim",
+          "title": "Baggage Claim Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/baguette_bread",
+          "title": "Baguette Bread Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/balance_scale",
+          "title": "Balance Scale Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/ballet_dancer",
+          "title": "Ballet Dancer Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/ballet_shoes",
+          "title": "Ballet Shoes Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/balloon",
+          "title": "Balloon Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/ballot_box_with_ballot",
+          "title": "Ballot Box With Ballot Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/banana",
+          "title": "Banana Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/banjo",
+          "title": "Banjo Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/bank",
+          "title": "Bank Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/bar_chart",
+          "title": "Bar Chart Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/barber_pole",
+          "title": "Barber Pole Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/baseball",
+          "title": "Baseball Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/basket",
+          "title": "Basket Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/basketball",
+          "title": "Basketball Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/bat",
+          "title": "Bat Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/bathtub",
+          "title": "Bathtub Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/battery",
+          "title": "Battery Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji/beach_with_umbrella",
+          "title": "Beach With Umbrella Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/brand-logos",
+          "title": "Brand Logos & Tech Company Logos | SVG, PNG & CDN"
+        },
         {
           "url": "https://radianui.com/resources/emoji/bubble_tea",
           "title": "Bubble Tea Emoji — Meaning, Copy & Paste, Unicode"
@@ -55488,6 +55226,10 @@
           "title": "Collision Emoji — Meaning, Copy & Paste, Unicode"
         },
         {
+          "url": "https://radianui.com/docs/fundamentals/colors",
+          "title": "Colors — Radian UI Design System | Radian UI"
+        },
+        {
           "url": "https://radianui.com/resources/emoji/comet",
           "title": "Comet Emoji — Meaning, Copy & Paste, Unicode"
         },
@@ -55550,6 +55292,10 @@
         {
           "url": "https://radianui.com/resources/emoji/cool_button",
           "title": "COOL Button Emoji — Meaning, Copy & Paste, Unicode"
+        },
+        {
+          "url": "https://radianui.com/resources/emoji",
+          "title": "Copy and Paste Emojis, PNG & SVG Downloads | Radian UI"
         },
         {
           "url": "https://radianui.com/resources/emoji/copyright",
@@ -57100,12 +56846,288 @@
           "title": "Flag ÅLand Islands Emoji — Meaning, Copy & Paste, Unicode"
         },
         {
+          "url": "https://radianui.com/resources/avatar",
+          "title": "Free Open Source Avatar Library for UI design"
+        },
+        {
+          "url": "https://radianui.com/docs/fundamentals/iconography",
+          "title": "Iconography — Radian UI Design System | Radian UI"
+        },
+        {
+          "url": "https://radianui.com/docs/installation/next",
+          "title": "Install Radian UI in Next.js | Radian UI"
+        },
+        {
+          "url": "https://radianui.com/docs/installation/vite",
+          "title": "Install Radian UI in Vite | Radian UI"
+        },
+        {
+          "url": "https://radianui.com/docs/getting-started/installation",
+          "title": "Install Radian UI — React/Tailwind Setup Guide | Radian UI"
+        },
+        {
+          "url": "https://radianui.com/docs/getting-started/introduction",
+          "title": "Introduction to Radian UI — React/Tailwind Component Library"
+        },
+        {
+          "url": "https://radianui.com/docs/installation/manual",
+          "title": "Manual Installation — Radian UI Without CLI | Radian UI"
+        },
+        {
+          "url": "https://radianui.com/docs/fundamentals/theme/nextjs",
+          "title": "Next.js Theme Integration — Radian UI Design System | Radian UI"
+        },
+        {
           "url": "https://radianui.com/",
           "title": "Radian UI - Open Source React Components and Figma Design System"
         },
         {
+          "url": "https://radianui.com/docs/components/accordion",
+          "title": "Radian UI Accordion – Free Open Source React Tailwind Accordion"
+        },
+        {
+          "url": "https://radianui.com/docs/components/alert-dialog",
+          "title": "Radian UI Alert Dialog – Free Open Source React Tailwind Alert Dialog"
+        },
+        {
+          "url": "https://radianui.com/docs/components/alert",
+          "title": "Radian UI Alert – Free Open Source React Tailwind Alert"
+        },
+        {
+          "url": "https://radianui.com/docs/components/aspect-ratio",
+          "title": "Radian UI Aspect Ratio – Free Open Source React Tailwind Aspect Ratio"
+        },
+        {
+          "url": "https://radianui.com/docs/components/avatar",
+          "title": "Radian UI Avatar – Free Open Source React Tailwind Avatar"
+        },
+        {
+          "url": "https://radianui.com/docs/components/badge",
+          "title": "Radian UI Badge – Free Open Source React Tailwind Badge"
+        },
+        {
+          "url": "https://radianui.com/docs/components/banner",
+          "title": "Radian UI Banner – Free Open Source React Tailwind Banner"
+        },
+        {
+          "url": "https://radianui.com/docs/components/breadcrumb",
+          "title": "Radian UI Breadcrumb – Free Open Source React Tailwind Breadcrumb"
+        },
+        {
+          "url": "https://radianui.com/docs/components/button",
+          "title": "Radian UI Button – Free Open Source React Tailwind Button"
+        },
+        {
+          "url": "https://radianui.com/docs/components/calendar",
+          "title": "Radian UI Calendar – Free Open Source React Tailwind Calendar"
+        },
+        {
+          "url": "https://radianui.com/docs/components/card",
+          "title": "Radian UI Card – Free Open Source React Tailwind Card"
+        },
+        {
+          "url": "https://radianui.com/docs/components/carousel",
+          "title": "Radian UI Carousel – Free Open Source React Tailwind Carousel"
+        },
+        {
+          "url": "https://radianui.com/docs/components/checkbox",
+          "title": "Radian UI Checkbox – Free Open Source React Tailwind Checkbox"
+        },
+        {
+          "url": "https://radianui.com/docs/getting-started/cli",
+          "title": "Radian UI CLI — Install Components via Command Line | Radian UI"
+        },
+        {
+          "url": "https://radianui.com/docs/components/code-area",
+          "title": "Radian UI Code Area – Free Open Source React Tailwind Code Area"
+        },
+        {
+          "url": "https://radianui.com/docs/components/collapsible",
+          "title": "Radian UI Collapsible – Free Open Source React Tailwind Collapsible"
+        },
+        {
+          "url": "https://radianui.com/docs/components/combobox",
+          "title": "Radian UI Combobox – Free Open Source React Tailwind Combobox"
+        },
+        {
+          "url": "https://radianui.com/docs/components/command",
+          "title": "Radian UI Command – Free Open Source React Tailwind Command"
+        },
+        {
+          "url": "https://radianui.com/docs/components/context-menu",
+          "title": "Radian UI Context Menu – Free Open Source React Tailwind Context Menu"
+        },
+        {
+          "url": "https://radianui.com/docs/components/currency-input",
+          "title": "Radian UI Currency Input – Free Open Source React Tailwind Currency Input"
+        },
+        {
+          "url": "https://radianui.com/docs/components/date-picker",
+          "title": "Radian UI Date Picker – Free Open Source React Tailwind Date Picker"
+        },
+        {
+          "url": "https://radianui.com/docs/components/dialog",
+          "title": "Radian UI Dialog – Free Open Source React Tailwind Dialog"
+        },
+        {
+          "url": "https://radianui.com/docs/components/divider",
+          "title": "Radian UI Divider – Free Open Source React Tailwind Divider"
+        },
+        {
+          "url": "https://radianui.com/docs/components/drawer",
+          "title": "Radian UI Drawer – Free Open Source React Tailwind Drawer"
+        },
+        {
+          "url": "https://radianui.com/docs/components/dropdown-menu",
+          "title": "Radian UI Dropdown Menu – Free Open Source React Tailwind Dropdown Menu"
+        },
+        {
+          "url": "https://radianui.com/docs/components/empty",
+          "title": "Radian UI Empty Component – Free Open Source React Tailwind Empty Component"
+        },
+        {
+          "url": "https://radianui.com/docs/getting-started/figma",
+          "title": "Radian UI Figma Kit — Design System File | Radian UI"
+        },
+        {
+          "url": "https://radianui.com/docs/components/file-upload",
+          "title": "Radian UI File Upload – Free Open Source React Tailwind File Upload"
+        },
+        {
+          "url": "https://radianui.com/docs/components/form",
+          "title": "Radian UI Form – Free Open Source React Tailwind Form"
+        },
+        {
+          "url": "https://radianui.com/docs/components/hover-card",
+          "title": "Radian UI Hover Card – Free Open Source React Tailwind Hover Card"
+        },
+        {
+          "url": "https://radianui.com/docs/components/input",
+          "title": "Radian UI Input – Free Open Source React Tailwind Input"
+        },
+        {
+          "url": "https://radianui.com/docs/components/label",
+          "title": "Radian UI Label – Free Open Source React Tailwind Label"
+        },
+        {
+          "url": "https://radianui.com/docs/components/menubar",
+          "title": "Radian UI Menubar – Free Open Source React Tailwind Menubar"
+        },
+        {
+          "url": "https://radianui.com/docs/components/navigation-menu",
+          "title": "Radian UI Navigation Menu – Free Open Source React Tailwind Navigation Menu"
+        },
+        {
+          "url": "https://radianui.com/docs/components/otp-field",
+          "title": "Radian UI OTP Field – Free Open Source React Tailwind OTP Field"
+        },
+        {
+          "url": "https://radianui.com/docs/components/pagination",
+          "title": "Radian UI Pagination – Free Open Source React Tailwind Pagination"
+        },
+        {
+          "url": "https://radianui.com/docs/components/phone-input",
+          "title": "Radian UI Phone Input – Free Open Source React Tailwind Phone Input"
+        },
+        {
+          "url": "https://radianui.com/docs/components/popover",
+          "title": "Radian UI Popover – Free Open Source React Tailwind Popover"
+        },
+        {
+          "url": "https://radianui.com/docs/components/progress",
+          "title": "Radian UI Progress – Free Open Source React Tailwind Progress"
+        },
+        {
+          "url": "https://radianui.com/docs/components/radio-group",
+          "title": "Radian UI Radio Group – Free Open Source React Tailwind Radio Group"
+        },
+        {
+          "url": "https://radianui.com/docs/components/resizable",
+          "title": "Radian UI Resizable – Free Open Source React Tailwind Resizable"
+        },
+        {
+          "url": "https://radianui.com/docs/components/scroll-area",
+          "title": "Radian UI Scroll Area – Free Open Source React Tailwind Scroll Area"
+        },
+        {
+          "url": "https://radianui.com/docs/components/select",
+          "title": "Radian UI Select – Free Open Source React Tailwind Select"
+        },
+        {
+          "url": "https://radianui.com/docs/components/sidebar",
+          "title": "Radian UI Sidebar – Free Open Source React Tailwind Sidebar"
+        },
+        {
+          "url": "https://radianui.com/docs/components/skeleton",
+          "title": "Radian UI Skeleton – Free Open Source React Tailwind Skeleton"
+        },
+        {
+          "url": "https://radianui.com/docs/components/slider",
+          "title": "Radian UI Slider – Free Open Source React Tailwind Slider"
+        },
+        {
+          "url": "https://radianui.com/docs/components/sonner",
+          "title": "Radian UI Sonner – Free Open Source React Tailwind Sonner"
+        },
+        {
+          "url": "https://radianui.com/docs/components/spinner",
+          "title": "Radian UI Spinner – Free Open Source React Tailwind Spinner"
+        },
+        {
+          "url": "https://radianui.com/docs/components/stepper",
+          "title": "Radian UI Stepper – Free Open Source React Tailwind Stepper"
+        },
+        {
+          "url": "https://radianui.com/docs/components/switch",
+          "title": "Radian UI Switch – Free Open Source React Tailwind Switch"
+        },
+        {
+          "url": "https://radianui.com/docs/components/table",
+          "title": "Radian UI Table – Free Open Source React Tailwind Table"
+        },
+        {
+          "url": "https://radianui.com/docs/components/tabs",
+          "title": "Radian UI Tabs – Free Open Source React Tailwind Tabs"
+        },
+        {
+          "url": "https://radianui.com/docs/components/text-area",
+          "title": "Radian UI Text Area – Free Open Source React Tailwind Text Area"
+        },
+        {
+          "url": "https://radianui.com/docs/components/toggle-group",
+          "title": "Radian UI Toggle Group – Free Open Source React Tailwind Toggle Group"
+        },
+        {
+          "url": "https://radianui.com/docs/components/toggle",
+          "title": "Radian UI Toggle – Free Open Source React Tailwind Toggle"
+        },
+        {
+          "url": "https://radianui.com/docs/components/tooltip",
+          "title": "Radian UI Tooltip – Free Open Source React Tailwind Tooltip"
+        },
+        {
           "url": "https://radianui.com/llms.txt",
           "title": "RadianUI — llms.txt"
+        },
+        {
+          "url": "https://radianui.com/docs/getting-started/resources",
+          "title": "Resources — Getting Started Guide | Radian UI"
+        },
+        {
+          "url": "https://radianui.com/docs/getting-started/skills",
+          "title": "Skills — Getting Started Guide | Radian UI"
+        },
+        {
+          "url": "https://radianui.com/docs/fundamentals/theme",
+          "title": "Theme — Radian UI Design System | Radian UI"
+        },
+        {
+          "url": "https://radianui.com/docs/fundamentals/typography",
+          "title": "Typography — Radian UI Design System | Radian UI"
+        },
+        {
+          "url": "https://radianui.com/docs/fundamentals/theme/vite",
+          "title": "Vite Theme Integration — Radian UI Design System | Radian UI"
         }
       ]
     },
@@ -57122,7 +57144,7 @@
       "coverage_status": "full",
       "hit_max_pages": false,
       "likely_spa": false,
-      "last_checked": "2026-11-01T12:19:44+00:00",
+      "last_checked": "2026-12-01T22:42:16+00:00",
       "last_modified": null,
       "sitemap_last_modified": null,
       "resources": {

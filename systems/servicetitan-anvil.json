@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-11-30T15:01:42+00:00",
+  "generated_at": "2026-12-01T22:51:27+00:00",
   "id": "servicetitan-anvil",
   "organization": "ServiceTitan",
   "design_system": "Anvil",
@@ -9,55 +9,40 @@
     "https://anvil.servicetitan.com/"
   ],
   "detail_url": "/systems/servicetitan-anvil",
-  "pages_indexed": 371,
-  "coverage_status": "full",
-  "hit_max_pages": false,
+  "pages_indexed": 381,
+  "coverage_status": "partial",
+  "hit_max_pages": true,
   "likely_spa": false,
-  "last_checked": "2026-11-04T12:54:02+00:00",
-  "last_modified": "Wed, 04 Nov 2026 04:48:20 GMT",
-  "sitemap_last_modified": "2026-11-04T04:48:02.019Z",
+  "last_checked": "2026-12-01T22:19:14+00:00",
+  "last_modified": "Tue, 01 Dec 2026 21:12:26 GMT",
+  "sitemap_last_modified": "2026-12-01T21:12:15.707Z",
   "resources": {
     "github": [
       "https://github.com/servicetitan/anvil2-ios",
       "https://github.com/servicetitan/hammer"
     ],
     "storybook": [
-      "https://main--64627e95c8a540f70fd17e9e.chromatic.com/",
-      "https://chromatic.com/",
-      "https://storybook.js.org/docs/writing-tests/accessibility-testing",
-      "https://storybook.js.org/"
+      "https://storybook.js.org/docs/writing-tests/accessibility-testing"
     ],
     "figma": [
+      "https://figma.com/design/QEIsArLktLeJAaFvcpw3PO/AI-Kit-Web-Component-Library",
+      "https://figma.com/design/mDQWExIArlqrnHQMvOW2O6/Slider",
       "https://figma.com/design/KfMPM2hzHLX6Sr1YGWNXHc/Anvil2",
-      "https://figma.com/design/xaNQsvRKczoxu7pj0M6QT8/Anvil2-v3",
       "https://figma.com/design/gjGWnAOnI1kukfzjsUQ6dP/Mobile-Agentic-Component-Library",
-      "https://figma.com/design/jgymIi7ydk9JE2Q5RM6uLz/%F0%9F%8C%88-Spike--Expanded-Color-Ramps-in-Anvil",
-      "https://figma.com/proto/xDpwL1pomsuEb4vd8X42PT/Anvil-Color-Accessibility-Guide",
-      "https://figma.com/design/QEIsArLktLeJAaFvcpw3PO/AI-Kit-Web-Component-Library"
-    ],
-    "markdown_docs": [
-      "https://github.com/servicetitan/hammer/blob/main/CONTRIBUTING.md",
-      "https://github.com/servicetitan/hammer/blob/main/packages/anvil2/README.md",
-      "https://github.com/servicetitan/hammer/blob/main/README.md"
+      "https://figma.com/design/xaNQsvRKczoxu7pj0M6QT8/Anvil2-v3"
     ],
     "agent_instructions": [
       "https://anvil.servicetitan.com/llms.txt",
       "https://anvil.servicetitan.com/llms-full.txt",
       "https://anvil.servicetitan.com/AGENTS.md"
     ],
-    "npm": [
-      "https://npmjs.com/package/@servicetitan/startup",
-      "https://npmjs.com/package/@servicetitan/anvil2"
-    ],
     "icons": [
       "https://anvil.servicetitan.com/docs/icons/index",
-      "https://anvil.servicetitan.com/docs/components/icon/design",
-      "https://anvil.servicetitan.com/docs/components/icon/web",
-      "https://anvil.servicetitan.com/docs/icons",
-      "https://anvil.servicetitan.com/docs/components/icon/tokens",
-      "https://anvil.servicetitan.com/docs/icons/lucide",
       "https://fonts.google.com/icons",
-      "https://anvil.servicetitan.com/docs/icons/material"
+      "https://anvil.servicetitan.com/docs/icons/lucide",
+      "https://anvil.servicetitan.com/docs/components/icon/web",
+      "https://anvil.servicetitan.com/docs/icons/material",
+      "https://anvil.servicetitan.com/docs/icons"
     ],
     "mcp": [
       "https://anvil.servicetitan.com/.well-known/mcp.json"
@@ -65,16 +50,18 @@
   },
   "unverified_resources": {
     "github": [
-      "https://github.com/dequelabs/axe-core",
-      "https://github.com/kentcdodds/match-sorter"
+      "https://github.com/dequelabs/axe-core"
     ]
   },
   "content_signals": {
+    "codemods": true,
+    "accessibility_conformance": "WCAG 2.2 AA",
+    "dark_mode": true,
+    "prohibition": true,
     "frameworks": [
       "React",
       "SwiftUI",
-      "Jetpack Compose",
-      "Web Components"
+      "Jetpack Compose"
     ]
   },
   "github_meta": null,
@@ -85,11 +72,11 @@
   },
   "indexed_pages": [
     {
-      "url": "https://anvil.servicetitan.com/docs/data-visualization/accessibility",
+      "url": "https://anvil.servicetitan.com/docs/accessibility",
       "title": "Accessibility - Anvil2"
     },
     {
-      "url": "https://anvil.servicetitan.com/docs/accessibility",
+      "url": "https://anvil.servicetitan.com/docs/data-visualization/accessibility",
       "title": "Accessibility - Anvil2"
     },
     {
@@ -197,6 +184,10 @@
       "title": "Anvil2 2.0 to 3.0 - Anvil2"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/getting-started/anvil2-proto",
+      "title": "Anvil2 Proto - Anvil2"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/app-header/web",
       "title": "App Header - Web"
     },
@@ -269,11 +260,11 @@
       "title": "Badge – Tokens"
     },
     {
-      "url": "https://anvil.servicetitan.com/docs/data-visualization/bar-charts",
+      "url": "https://anvil.servicetitan.com/docs/charts/amcharts/bar-charts",
       "title": "Bar Charts - Anvil2"
     },
     {
-      "url": "https://anvil.servicetitan.com/docs/charts/amcharts/bar-charts",
+      "url": "https://anvil.servicetitan.com/docs/data-visualization/bar-charts",
       "title": "Bar Charts - Anvil2"
     },
     {
@@ -303,6 +294,10 @@
     {
       "url": "https://anvil.servicetitan.com/docs/components/bottom-sheet/web",
       "title": "Bottom Sheet - Web"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/building-agentic-experiences/foundations/branding",
+      "title": "Branding - Anvil2"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/breadcrumbs/web",
@@ -421,11 +416,11 @@
       "title": "Chat History - Web"
     },
     {
-      "url": "https://anvil.servicetitan.com/docs/patterns/ai-chat-layout/web",
+      "url": "https://anvil.servicetitan.com/docs/components/chat-layout/web",
       "title": "Chat Layout - Web"
     },
     {
-      "url": "https://anvil.servicetitan.com/docs/components/chat-layout/web",
+      "url": "https://anvil.servicetitan.com/docs/patterns/ai-chat-layout/web",
       "title": "Chat Layout - Web"
     },
     {
@@ -461,11 +456,11 @@
       "title": "Citation - Web"
     },
     {
-      "url": "https://anvil.servicetitan.com/docs/foundations/colors",
+      "url": "https://anvil.servicetitan.com/docs/building-agentic-experiences/foundations/colors",
       "title": "Colors - Anvil2"
     },
     {
-      "url": "https://anvil.servicetitan.com/docs/building-agentic-experiences/foundations/colors",
+      "url": "https://anvil.servicetitan.com/docs/foundations/colors",
       "title": "Colors - Anvil2"
     },
     {
@@ -483,6 +478,10 @@
     {
       "url": "https://anvil.servicetitan.com/docs/charts/react-native/combined",
       "title": "Combined – Charts - React Native"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/data-visualization/combo-charts",
+      "title": "Combo Bar and Line Charts - Anvil2"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/combobox/web",
@@ -545,6 +544,10 @@
       "title": "Custom Edit Mode - Anvil2"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/filter-bar/beta-changes/custom-filter-options",
+      "title": "Custom Filter Options - Anvil2"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/utilities/web/data-attributes",
       "title": "Data Attributes - Anvil2"
     },
@@ -595,6 +598,10 @@
     {
       "url": "https://anvil.servicetitan.com/docs/components/decorative-icon/web",
       "title": "Decorative Icon - Web"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/resources/design-platform-mcp",
+      "title": "Design Platform MCP - Anvil2"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/design-tokens",
@@ -661,11 +668,11 @@
       "title": "Dnd – Tokens"
     },
     {
-      "url": "https://anvil.servicetitan.com/docs/data-visualization/donut-charts",
+      "url": "https://anvil.servicetitan.com/docs/charts/amcharts/donut-charts",
       "title": "Donut Charts - Anvil2"
     },
     {
-      "url": "https://anvil.servicetitan.com/docs/charts/amcharts/donut-charts",
+      "url": "https://anvil.servicetitan.com/docs/data-visualization/donut-charts",
       "title": "Donut Charts - Anvil2"
     },
     {
@@ -773,6 +780,14 @@
       "title": "Foundations - Anvil2"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/data-visualization/funnel-charts",
+      "title": "Funnel Charts - Anvil2"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/data-visualization/gauge-charts",
+      "title": "Gauge Charts - Anvil2"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/getting-started",
       "title": "Getting Started"
     },
@@ -853,11 +868,11 @@
       "title": "Icon – Tokens"
     },
     {
-      "url": "https://anvil.servicetitan.com/docs/foundations/iconography",
+      "url": "https://anvil.servicetitan.com/docs/building-agentic-experiences/foundations/iconography",
       "title": "Iconography - Anvil2"
     },
     {
-      "url": "https://anvil.servicetitan.com/docs/building-agentic-experiences/foundations/iconography",
+      "url": "https://anvil.servicetitan.com/docs/foundations/iconography",
       "title": "Iconography - Anvil2"
     },
     {
@@ -891,6 +906,14 @@
     {
       "url": "https://anvil.servicetitan.com/docs/illustrations/empty-states",
       "title": "Illustrations – Empty states"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/illustrations/headers",
+      "title": "Illustrations – Headers"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/illustrations/personalization",
+      "title": "Illustrations – Personalization"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/kits/atlas/components/infinite-content/code",
@@ -1281,6 +1304,10 @@
       "title": "Skeleton – Tokens"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/slider/web",
+      "title": "Slider - Web"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/kits/atlas/components/messages/small-action/code",
       "title": "Small Action – Code"
     },
@@ -1469,15 +1496,15 @@
       "title": "Typeahead Text Field - Web"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/building-agentic-experiences/foundations/typography",
+      "title": "Typography - Anvil2"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/data-visualization/typography",
       "title": "Typography - Anvil2"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/foundations/typography",
-      "title": "Typography - Anvil2"
-    },
-    {
-      "url": "https://anvil.servicetitan.com/docs/building-agentic-experiences/foundations/typography",
       "title": "Typography - Anvil2"
     },
     {
