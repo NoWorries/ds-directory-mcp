@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-01T22:51:27+00:00",
+  "generated_at": "2026-12-03T04:35:05+00:00",
   "id": "chakra-team-ark-ui",
   "organization": "Chakra team",
   "design_system": "Ark UI",
@@ -10,10 +10,10 @@
   ],
   "detail_url": "/systems/chakra-team-ark-ui",
   "pages_indexed": 105,
-  "coverage_status": "partial",
-  "hit_max_pages": true,
+  "coverage_status": "full",
+  "hit_max_pages": false,
   "likely_spa": false,
-  "last_checked": "2026-12-01T22:37:21+00:00",
+  "last_checked": "2026-12-03T04:28:07+00:00",
   "last_modified": null,
   "sitemap_last_modified": null,
   "resources": {
@@ -21,10 +21,10 @@
       "https://github.com/chakra-ui/ark"
     ],
     "mcp": [
-      "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
+      "https://modelcontextprotocol.io/introduction",
       "https://ark-ui.com/docs/ai/mcp-server.mdx",
       "https://ark-ui.com/docs/ai/mcp-server",
-      "https://modelcontextprotocol.io/introduction",
+      "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
       "https://ark-ui.com/react/docs/ai/mcp-server"
     ],
     "agent_instructions": [
@@ -47,8 +47,8 @@
   },
   "github_meta": {
     "license": "MIT",
-    "stars": 5492,
-    "last_pushed": "2026-12-01T02:47:27Z"
+    "stars": 5493,
+    "last_pushed": "2026-12-03T02:30:47Z"
   },
   "npm_meta": null,
   "indexed_pages": [

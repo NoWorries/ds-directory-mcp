@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-01T22:51:27+00:00",
+  "generated_at": "2026-12-03T04:35:05+00:00",
   "id": "siemens-ix",
   "organization": null,
   "design_system": "Siemens iX",
@@ -9,56 +9,76 @@
     "https://ix.siemens.io/"
   ],
   "detail_url": "/systems/siemens-ix",
-  "pages_indexed": 293,
-  "coverage_status": "partial",
-  "hit_max_pages": true,
+  "pages_indexed": 287,
+  "coverage_status": "full",
+  "hit_max_pages": false,
   "likely_spa": false,
-  "last_checked": "2026-12-01T22:06:43+00:00",
+  "last_checked": "2026-12-03T04:17:49+00:00",
   "last_modified": "Wed, 25 Nov 2026 11:27:13 GMT",
   "sitemap_last_modified": null,
   "resources": {
     "github": [
-      "https://github.com/siemens/ix-icons",
-      "https://github.com/siemens/ix"
+      "https://github.com/siemens/ix",
+      "https://github.com/yagizhanNY/siemens-ix-blazor",
+      "https://github.com/siemens/ix-icons"
     ],
     "figma": [
       "https://figma.com/design/KbgPxj7qLgngXkJfnDM4Ty/SDL-AI-UX-Guidelines",
-      "https://figma.com/design/lqjt9c5IzzwQ4eJ4nqG7Kv/AI-Terminology",
       "https://figma.com/design/7QfrdFpMmjDSDFDhTXwhZs/Product-illustrations",
-      "https://figma.com/design/r2nqdNNXXZtPmWuVjIlM1Q/iX-Components"
+      "https://figma.com/design/lqjt9c5IzzwQ4eJ4nqG7Kv/AI-Terminology"
+    ],
+    "markdown_docs": [
+      "https://github.com/siemens/ix/blob/main/CONTRIBUTING.md"
     ],
     "mcp": [
-      "https://ix.siemens.io/docs/home/mcp-server"
+      "https://ix.siemens.io/docs/home/mcp-server.md",
+      "https://ix.siemens.io/docs/home/mcp-server",
+      "https://ix.siemens.io//docs/home/mcp-server"
     ],
     "skills": [
       "https://ix.siemens.io/docs/home/agent-skill.md"
     ],
     "icons": [
+      "https://ix.siemens.io/docs/icons/developing-with-icons.md",
+      "https://ix.siemens.io//docs/icons/developing-with-icons",
+      "https://ix.siemens.io/docs/icons/developing-with-icons",
+      "https://ix.siemens.io//docs/icons/icon-library",
       "https://ix.siemens.io/docs/icon-library/icons",
-      "https://ix.siemens.io/docs/icons/icon-library"
+      "https://brandville.siemens.com/en/design-elements/icons/ui-icons",
+      "https://ix.siemens.io/docs/icons/icon-usage.md",
+      "https://ix.siemens.io/docs/icons/icon-library",
+      "https://ix.siemens.io//docs/icons/design-new-icons",
+      "https://ix.siemens.io/docs/icons/design-new-icons.md",
+      "https://ix.siemens.io/docs/icons/icon-usage",
+      "https://ix.siemens.io/docs/icons/icon-library.md",
+      "https://ix.siemens.io//docs/icons/icon-usage",
+      "https://ix.siemens.io/docs/icons/design-new-icons"
     ],
     "agent_instructions": [
       "https://ix.siemens.io/llms.txt",
       "https://ix.siemens.io/llms-full.txt"
     ]
   },
-  "unverified_resources": {},
+  "unverified_resources": {
+    "github": [
+      "https://github.com/Rich-Harris/degit"
+    ],
+    "npm": [
+      "https://npmjs.com/package/@axe-core/playwright"
+    ]
+  },
   "content_signals": {
-    "figma_code_connect": true,
-    "exemplars": true,
     "dark_mode": true,
-    "prohibition": true,
     "frameworks": [
-      "React",
-      "Vue",
       "Angular",
-      "Web Components"
+      "React",
+      "Vue"
     ]
   },
   "github_meta": {
     "license": "MIT",
-    "stars": 52,
-    "last_pushed": "2026-11-24T14:17:16Z"
+    "stars": 400,
+    "last_pushed": "2026-12-02T20:42:18Z"
   },
   "npm_meta": null,
   "indexed_pages": [
@@ -87,6 +107,14 @@
       "title": "Addresses | Siemens Industrial Experience"
     },
     {
+      "url": "https://ix.siemens.io/docs/components/grid/code",
+      "title": "AG Grid - Code | Siemens Industrial Experience"
+    },
+    {
+      "url": "https://ix.siemens.io/docs/components/grid/guide",
+      "title": "AG Grid - Usage | Siemens Industrial Experience"
+    },
+    {
       "url": "https://ix.siemens.io/docs/home/agent-skill",
       "title": "Agent skill | Siemens Industrial Experience"
     },
@@ -101,10 +129,6 @@
     {
       "url": "https://ix.siemens.io/docs/components/ai-message/guide",
       "title": "AI message - Usage | Siemens Industrial Experience"
-    },
-    {
-      "url": "https://ix.siemens.io/docs/components/grid/code",
-      "title": "Angular data grid - Code | Siemens Industrial Experience"
     },
     {
       "url": "https://ix.siemens.io/docs/home/installation/angular",
@@ -291,10 +315,6 @@
       "title": "Compatibility matrix | Siemens Industrial Experience"
     },
     {
-      "url": "https://ix.siemens.io/docs/home/releases/compatibility-v5",
-      "title": "Compatibility matrix | Siemens Industrial Experience"
-    },
-    {
       "url": "https://ix.siemens.io/docs/components/overview",
       "title": "Components overview | Siemens Industrial Experience"
     },
@@ -341,10 +361,6 @@
     {
       "url": "https://ix.siemens.io/docs/components/modal/guide",
       "title": "Custom modal - Usage | Siemens Industrial Experience"
-    },
-    {
-      "url": "https://ix.siemens.io/docs/components/grid/guide",
-      "title": "Data Grid (AG Grid) - Usage | Siemens Industrial Experience"
     },
     {
       "url": "https://ix.siemens.io/docs/components/date-dropdown/code",
@@ -1105,26 +1121,6 @@
     {
       "url": "https://ix.siemens.io/docs/guidelines/language/menu-functions-and-ui-labels/ui-terminology",
       "title": "UI terminology | Siemens Industrial Experience"
-    },
-    {
-      "url": "https://ix.siemens.io/docs/home/migration/2_0_0",
-      "title": "Upgrade to V2 | Siemens Industrial Experience"
-    },
-    {
-      "url": "https://ix.siemens.io/docs/home/migration/3_0_0",
-      "title": "Upgrade to V3 | Siemens Industrial Experience"
-    },
-    {
-      "url": "https://ix.siemens.io/docs/home/migration/4_0_0",
-      "title": "Upgrade to V4 | Siemens Industrial Experience"
-    },
-    {
-      "url": "https://ix.siemens.io/docs/home/migration/5_0_0",
-      "title": "Upgrade to V5 | Siemens Industrial Experience"
-    },
-    {
-      "url": "https://ix.siemens.io/docs/home/migration/6_0_0",
-      "title": "Upgrade to V6 | Siemens Industrial Experience"
     },
     {
       "url": "https://ix.siemens.io/docs/components/upload/code",

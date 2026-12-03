@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-01T22:51:27+00:00",
+  "generated_at": "2026-12-03T04:35:05+00:00",
   "id": "atlassian-atlassian-design-system",
   "organization": "Atlassian",
   "design_system": "Atlassian Design System",
@@ -9,31 +9,38 @@
     "https://atlassian.design/"
   ],
   "detail_url": "/systems/atlassian-atlassian-design-system",
-  "pages_indexed": 306,
-  "coverage_status": "partial",
-  "hit_max_pages": true,
+  "pages_indexed": 307,
+  "coverage_status": "full",
+  "hit_max_pages": false,
   "likely_spa": false,
-  "last_checked": "2026-12-01T20:30:21+00:00",
-  "last_modified": "Tue, 01 Dec 2026 20:23:11 GMT",
+  "last_checked": "2026-12-03T03:52:07+00:00",
+  "last_modified": "Thu, 03 Dec 2026 02:07:17 GMT",
   "sitemap_last_modified": null,
   "resources": {
+    "github": [
+      "https://github.com/atlassian-labs/react-resource-router"
+    ],
     "storybook": [
       "https://atlassian.design/components/storybook-addon-design-system"
     ],
     "icons": [
-      "https://atlassian.design/components/icon/icon-explorer",
-      "https://bitbucket.org/atlassian/atlassian-frontend-mirror/src/master/design-system/icon",
-      "https://atlassian.design/components/icon/changelog",
-      "https://atlassian.design/components/icon/icon-tile/usage",
+      "https://atlassian.design/components/icon/icon-tile/code",
       "https://atlassian.design/components/icon/examples",
+      "https://atlassian.design/components/icon/animated-icon",
       "https://npmjs.com/package/@atlaskit/icon",
-      "https://atlassian.design/components/icon/animated-icon-trigger",
-      "https://atlassian.design/components/icon/icon-tile",
+      "https://atlassian.design/components/banner/code/packages/design-system/icon",
       "https://atlassian.design/components/icon",
-      "https://atlassian.design/components/icon/code",
+      "https://bitbucket.org/atlassian/atlassian-frontend-mirror/src/master/design-system/icon",
+      "https://atlaskit.atlassian.com/packages/design-system/icon",
+      "https://atlassian.design/components/icon/animated-icon-trigger",
       "https://unpkg.com/@atlaskit/icon/dist",
+      "https://atlassian.design/components/icon/changelog",
+      "https://atlassian.design/components/icon/icon-explorer",
+      "https://atlassian.design/components/icon/code",
       "https://atlassian.design/components/icon/usage",
-      "https://atlassian.design/components/icon/animated-icon"
+      "https://atlassian.design/components/icon/icon-tile/examples",
+      "https://atlassian.design/components/icon/icon-tile/usage",
+      "https://atlassian.design/components/icon/icon-tile"
     ],
     "agent_instructions": [
       "https://atlassian.design/llms.txt",
@@ -41,12 +48,44 @@
     ]
   },
   "unverified_resources": {
+    "github": [
+      "https://github.com/alexreardon/pdnd-vanilla-tailwind",
+      "https://github.com/alexreardon/bind-event-listener",
+      "https://github.com/frenicohansen/pdnd-vue",
+      "https://github.com/dotnize/pdnd-solid-tailwind",
+      "https://github.com/frenicohansen/pdnd-nuxt",
+      "https://github.com/alexreardon/pdnd-react-tailwind"
+    ],
     "npm": [
+      "https://npmjs.com/package/@atlaskit/empty-state",
+      "https://npmjs.com/package/@atlaskit/logo",
+      "https://npmjs.com/package/@atlaskit/heading",
+      "https://npmjs.com/package/@atlaskit/icon",
+      "https://npmjs.com/package/@atlaskit/image",
+      "https://npmjs.com/package/@atlaskit/tokens",
+      "https://npmjs.com/package/@atlaskit/form",
+      "https://npmjs.com/package/@atlaskit/app-provider",
+      "https://npmjs.com/package/@atlaskit/button",
+      "https://npmjs.com/package/@atlaskit/inline-message",
+      "https://npmjs.com/package/@atlaskit/stylelint-design-system",
+      "https://npmjs.com/package/@atlaskit/code",
+      "https://npmjs.com/package/@atlaskit/link",
+      "https://npmjs.com/package/@atlaskit/pragmatic-drag-and-drop-hitbox",
+      "https://npmjs.com/package/@atlaskit/spotlight",
+      "https://npmjs.com/package/@atlaskit/css-reset",
+      "https://npmjs.com/package/@atlaskit/tooltip",
+      "https://npmjs.com/package/@atlaskit/primitives",
+      "https://npmjs.com/package/@atlaskit/banner",
+      "https://npmjs.com/package/@atlaskit/codemod-cli",
+      "https://npmjs.com/package/@atlaskit/modal-dialog",
+      "https://npmjs.com/package/@atlaskit/menu",
+      "https://npmjs.com/package/@atlaskit/flag",
       "https://npmjs.com/package/@atlaskit/eslint-plugin-design-system",
       "https://npmjs.com/package/@atlaskit/avatar",
-      "https://npmjs.com/package/@atlaskit/icon",
-      "https://npmjs.com/package/@atlaskit/codemod-cli",
-      "https://npmjs.com/package/@atlaskit/primitives"
+      "https://npmjs.com/package/@atlaskit/onboarding",
+      "https://npmjs.com/package/@atlaskit/visually-hidden",
+      "https://npmjs.com/package/@atlaskit/section-message",
+      "https://npmjs.com/package/@atlaskit/tile"
     ]
   },
   "content_signals": {
@@ -264,18 +303,6 @@
       "title": "Drop targets - index - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/dropdown-menu/code",
-      "title": "Dropdown menu - Code - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/dropdown-menu/examples",
-      "title": "Dropdown menu - Examples - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/dropdown-menu/usage",
-      "title": "Dropdown menu - Usage - Components - Atlassian Design"
-    },
-    {
       "url": "https://atlassian.design/components/pragmatic-drag-and-drop/core-package/adapters/element/about",
       "title": "Element adapter - About - Components - Atlassian Design"
     },
@@ -304,27 +331,11 @@
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-select/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/staggered-entrance-children/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-nested-styles/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-modal-title/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-datetime-picker-calendar-button/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-heading-level-in-spotlight-card/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/consistent-css-prop-usage/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-field-message-wrapper/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
@@ -332,51 +343,11 @@
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-css-tagged-template-expression/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-anchor/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-button/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
       "url": "https://atlassian.design/components/eslint-plugin-design-system/no-unsafe-design-token-usage/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-href-in-link-item/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-margin/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-unused-css-map/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/ensure-design-token-usage-preview/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-empty-styled-expression/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/icon-label/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-deprecated-apis/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-dark-theme-vr-tests/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-emotion-primitives/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
@@ -388,7 +359,7 @@
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-modal-label/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-href-in-link-item/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
@@ -396,15 +367,7 @@
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/ensure-design-token-usage/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-tokens-typography/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-spotlight-package/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-cx-function-in-xcss/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
@@ -412,35 +375,15 @@
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-button/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-deprecated-design-token-usage/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-cx-function-in-xcss/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-unused-css-map/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-image/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-button-group-label/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-field-message-wrapper/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-icon-spacing-prop/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-latest-xcss-syntax-typography/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-pressable-motion/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-unsupported-drag-and-drop-libraries/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
@@ -448,27 +391,7 @@
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-popup-label/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-banned-imports/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-range/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-styled-tagged-template-expression/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-placeholder/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/prefer-primitives/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-primitives-text/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
@@ -476,19 +399,31 @@
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-button-group-label/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-physical-properties/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-empty-styled-expression/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-css-tagged-template-expression/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-empty-icon-button-label/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-third-party-layering/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
       "url": "https://atlassian.design/components/eslint-plugin-design-system/use-tokens-motion/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-css-map-scoped/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-to-match-snapshot/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-global-z-index/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
@@ -496,7 +431,123 @@
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-empty-icon-button-label/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/expand-motion-shorthand/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-image/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-banned-imports/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-popup-label/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-direct-use-of-web-platform-drag-and-drop/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-exiting-persistence/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/prefer-primitives/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-latest-xcss-syntax-typography/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-menu-section-title/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-tag-group-label/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-global-z-index/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-layout-property-animation/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-simple-field/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/ensure-design-token-usage/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-exported-keyframes/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-heading/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-spotlight-transition/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-character-counter-field/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-modal-title/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/icon-label/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-dark-theme-vr-tests/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-emotion-primitives/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-spotlight-package/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-separator-with-list-elements/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/ensure-avatar-tag-avatar-props/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-native-popover-or-dialog/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-nested-styles/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-correct-field/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-simple-form/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-pressable-motion/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
@@ -508,91 +559,11 @@
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-simple-form/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-should-render-to-parent/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-third-party-layering/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-heading/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-simple-field/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-direct-use-of-web-platform-drag-and-drop/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-separator-with-list-elements/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-tokens-shape/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/expand-motion-shorthand/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-physical-properties/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-checkbox/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-correct-field/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-tag-group-label/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-keyframes-tagged-template-expression/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-exported-keyframes/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-unsafe-inline-snapshot/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-deprecated-design-token-usage/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-menu-section-title/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/ensure-avatar-tag-avatar-props/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-invalid-css-map/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-character-counter-field/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-readonly-or-disabled-inputs/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-code/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-select/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
@@ -600,23 +571,19 @@
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-native-popover-or-dialog/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-placeholder/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/ensure-proper-xcss-usage/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-icon-spacing-prop/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-unsupported-drag-and-drop-libraries/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-modal-label/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-should-render-to-parent/usage",
-      "title": "ESLint plugin - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-textarea/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-anchor/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
@@ -624,15 +591,27 @@
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-heading-level-in-section-message/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/consistent-css-prop-usage/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-heading/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-unsafe-inline-snapshot/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/enforce-inline-styles-in-select/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-code/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-keyframes-tagged-template-expression/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-css-map-scoped/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-third-party-motion/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
@@ -640,11 +619,91 @@
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-primitives-text/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-textfield-autocomplete/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-textfield-autocomplete/usage",
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-range/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/ensure-proper-xcss-usage/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-tokens-shape/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/require-reduced-motion/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-readonly-or-disabled-inputs/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-invalid-css-map/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-to-match-snapshot/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-heading/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-styled-tagged-template-expression/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-conditional-motion/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-datetime-picker-calendar-button/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-textarea/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-tokens-typography/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/enforce-inline-styles-in-select/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-deprecated-apis/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-heading-level-in-spotlight-card/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/ensure-design-token-usage-preview/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-margin/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-legacy-motion-components/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/use-heading-level-in-section-message/usage",
+      "title": "ESLint plugin - Usage - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/eslint-plugin-design-system/no-html-checkbox/usage",
       "title": "ESLint plugin - Usage - Components - Atlassian Design"
     },
     {
@@ -872,10 +931,6 @@
       "title": "Monitors - index - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/object/code",
-      "title": "Object - Code - Components - Atlassian Design"
-    },
-    {
       "url": "https://atlassian.design/components/object/examples",
       "title": "Object - Examples - Components - Atlassian Design"
     },
@@ -884,24 +939,8 @@
       "title": "Object - Object explorer - Components - Atlassian Design"
     },
     {
-      "url": "https://atlassian.design/components/object/usage",
-      "title": "Object - Usage - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/object/object-tile/code",
-      "title": "Object tile - Code - Components - Atlassian Design"
-    },
-    {
       "url": "https://atlassian.design/components/object/object-tile/examples",
       "title": "Object tile - Examples - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/object/object-tile/object-tile-explorer",
-      "title": "Object tile - Object tile explorer - Components - Atlassian Design"
-    },
-    {
-      "url": "https://atlassian.design/components/object/object-tile/usage",
-      "title": "Object tile - Usage - Components - Atlassian Design"
     },
     {
       "url": "https://atlassian.design/components/onboarding/code",
@@ -1226,6 +1265,10 @@
     {
       "url": "https://atlassian.design/components/tile/examples",
       "title": "Tile - Examples - Components - Atlassian Design"
+    },
+    {
+      "url": "https://atlassian.design/components/tile/overview",
+      "title": "Tile - Overview - Components - Atlassian Design"
     },
     {
       "url": "https://atlassian.design/components/tile/usage",

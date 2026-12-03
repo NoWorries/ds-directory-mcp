@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-01T22:51:27+00:00",
+  "generated_at": "2026-12-03T04:35:05+00:00",
   "id": "servicetitan-anvil",
   "organization": "ServiceTitan",
   "design_system": "Anvil",
@@ -9,40 +9,55 @@
     "https://anvil.servicetitan.com/"
   ],
   "detail_url": "/systems/servicetitan-anvil",
-  "pages_indexed": 381,
-  "coverage_status": "partial",
-  "hit_max_pages": true,
+  "pages_indexed": 380,
+  "coverage_status": "full",
+  "hit_max_pages": false,
   "likely_spa": false,
-  "last_checked": "2026-12-01T22:19:14+00:00",
-  "last_modified": "Tue, 01 Dec 2026 21:12:26 GMT",
-  "sitemap_last_modified": "2026-12-01T21:12:15.707Z",
+  "last_checked": "2026-12-03T04:26:40+00:00",
+  "last_modified": "Thu, 03 Dec 2026 03:58:33 GMT",
+  "sitemap_last_modified": "2026-12-02T21:53:14.323Z",
   "resources": {
     "github": [
-      "https://github.com/servicetitan/anvil2-ios",
-      "https://github.com/servicetitan/hammer"
+      "https://github.com/servicetitan/hammer",
+      "https://github.com/servicetitan/anvil2-ios"
     ],
     "storybook": [
-      "https://storybook.js.org/docs/writing-tests/accessibility-testing"
+      "https://storybook.js.org/docs/writing-tests/accessibility-testing",
+      "https://storybook.js.org/",
+      "https://main--64627e95c8a540f70fd17e9e.chromatic.com/",
+      "https://chromatic.com/"
     ],
     "figma": [
       "https://figma.com/design/QEIsArLktLeJAaFvcpw3PO/AI-Kit-Web-Component-Library",
-      "https://figma.com/design/mDQWExIArlqrnHQMvOW2O6/Slider",
-      "https://figma.com/design/KfMPM2hzHLX6Sr1YGWNXHc/Anvil2",
       "https://figma.com/design/gjGWnAOnI1kukfzjsUQ6dP/Mobile-Agentic-Component-Library",
-      "https://figma.com/design/xaNQsvRKczoxu7pj0M6QT8/Anvil2-v3"
+      "https://figma.com/design/mDQWExIArlqrnHQMvOW2O6/Slider",
+      "https://figma.com/design/xaNQsvRKczoxu7pj0M6QT8/Anvil2-v3",
+      "https://figma.com/design/KfMPM2hzHLX6Sr1YGWNXHc/Anvil2",
+      "https://figma.com/proto/xDpwL1pomsuEb4vd8X42PT/Anvil-Color-Accessibility-Guide",
+      "https://figma.com/design/jgymIi7ydk9JE2Q5RM6uLz/%F0%9F%8C%88-Spike--Expanded-Color-Ramps-in-Anvil"
+    ],
+    "markdown_docs": [
+      "https://github.com/servicetitan/hammer/blob/main/packages/anvil2/README.md",
+      "https://github.com/servicetitan/hammer/blob/main/README.md",
+      "https://github.com/servicetitan/hammer/blob/main/CONTRIBUTING.md"
     ],
     "agent_instructions": [
       "https://anvil.servicetitan.com/llms.txt",
       "https://anvil.servicetitan.com/llms-full.txt",
       "https://anvil.servicetitan.com/AGENTS.md"
     ],
+    "npm": [
+      "https://npmjs.com/package/@servicetitan/startup",
+      "https://npmjs.com/package/@servicetitan/anvil2"
+    ],
     "icons": [
       "https://anvil.servicetitan.com/docs/icons/index",
-      "https://fonts.google.com/icons",
-      "https://anvil.servicetitan.com/docs/icons/lucide",
-      "https://anvil.servicetitan.com/docs/components/icon/web",
       "https://anvil.servicetitan.com/docs/icons/material",
-      "https://anvil.servicetitan.com/docs/icons"
+      "https://anvil.servicetitan.com/docs/icons",
+      "https://anvil.servicetitan.com/docs/icons/lucide",
+      "https://fonts.google.com/icons",
+      "https://anvil.servicetitan.com/docs/components/icon/tokens",
+      "https://anvil.servicetitan.com/docs/components/icon/web"
     ],
     "mcp": [
       "https://anvil.servicetitan.com/.well-known/mcp.json"
@@ -50,11 +65,11 @@
   },
   "unverified_resources": {
     "github": [
-      "https://github.com/dequelabs/axe-core"
+      "https://github.com/dequelabs/axe-core",
+      "https://github.com/kentcdodds/match-sorter"
     ]
   },
   "content_signals": {
-    "codemods": true,
     "accessibility_conformance": "WCAG 2.2 AA",
     "dark_mode": true,
     "prohibition": true,
@@ -66,9 +81,9 @@
   },
   "github_meta": null,
   "npm_meta": {
-    "latest_version": "40.2.2",
-    "last_published": "2026-10-16T21:15:36.883Z",
-    "weekly_downloads": 21889
+    "latest_version": "41.0.0",
+    "last_published": "2026-12-01T19:58:07.095Z",
+    "weekly_downloads": 25674
   },
   "indexed_pages": [
     {
@@ -462,10 +477,6 @@
     {
       "url": "https://anvil.servicetitan.com/docs/foundations/colors",
       "title": "Colors - Anvil2"
-    },
-    {
-      "url": "https://anvil.servicetitan.com/docs/blocks/column-editor",
-      "title": "Column Editor - Anvil2"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/data-table/beta-changes/column-types",

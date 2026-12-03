@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-01T22:51:27+00:00",
+  "generated_at": "2026-12-03T04:35:05+00:00",
   "id": "just-eat-takeaway-pie",
   "organization": "Just Eat Takeaway",
   "design_system": "PIE",
@@ -9,35 +9,73 @@
     "https://pie.design/"
   ],
   "detail_url": "/systems/just-eat-takeaway-pie",
-  "pages_indexed": 283,
-  "coverage_status": "partial",
-  "hit_max_pages": true,
+  "pages_indexed": 278,
+  "coverage_status": "full",
+  "hit_max_pages": false,
   "likely_spa": false,
-  "last_checked": "2026-12-01T21:18:36+00:00",
-  "last_modified": "Tue, 01 Dec 2026 17:56:16 GMT",
+  "last_checked": "2026-12-03T03:54:58+00:00",
+  "last_modified": "Wed, 02 Dec 2026 15:43:50 GMT",
   "sitemap_last_modified": null,
   "resources": {
     "github": [
+      "https://github.com/justeattakeaway/pie",
+      "https://github.com/justeattakeaway/fozzie-components",
+      "https://github.com/justeat/pie-project",
       "https://github.com/justeat/pie-design-tokens"
     ],
-    "figma": [
-      "https://figma.com/design/k7gPJ4MZRUj4nlZK2hL0Op/-Core--Icons--PIE-3-",
-      "https://figma.com/design/OOgnT2oNMdGFytj5AanYvt/-Core--Web-Component-Documentation--PIE-3-",
-      "https://figma.com/design/k7gPJ4MZRUj4nlZK2hL0Op",
-      "https://figma.com/design/DoilInMsO5L6Rrui7IWgl3/%E2%9C%A8--Core--Apps-Components--PIE-3-",
-      "https://figma.com/design/DoilInMsO5L6Rrui7IWgl3",
-      "https://figma.com/design/pPSC73rPin4csb8DiK1CRr"
+    "storybook": [
+      "https://storybook.js.org/addons/@storybook/addon-a11y"
     ],
-    "icons": [
-      "https://pie.design/components/tooltip/icon/motion",
-      "https://pie.design/components/tooltip/icon",
-      "https://pie.design/components/tooltip/icon/web"
+    "figma": [
+      "https://figma.com/file/BRwqw7B4dm4mVPdvfVLSNY/Process",
+      "https://figma.com/design/k7gPJ4MZRUj4nlZK2hL0Op/-Core--Icons--PIE-3-",
+      "https://figma.com/design/2c3RYLNtwjPhUdrmKlPg8D/-BA--Logistics-Delco---Patterns",
+      "https://figma.com/design/XoCqFBgXafCrQR6hkuFaRj/-BA--Scoober-Logistics-%E2%80%93-Patterns--PIE-3-",
+      "https://figma.com/design/DoilInMsO5L6Rrui7IWgl3",
+      "https://figma.com/design/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8--Core--Foundations--PIE-3-",
+      "https://figma.com/design/CSxFGnwnBBBNPF6FYeB8qs/-BA--Partner--PIE-3-",
+      "https://figma.com/design/XK2nYzvIZ0QCATVuccBJUJ/-BA--Partner-Patterns--PIE-3-",
+      "https://figma.com/design/KAsRXLmSLSQ8a2JLXg6OsS/-BA--Customer-%E2%80%93-Skip--PIE-3-",
+      "https://figma.com/design/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8--Core--Web-Components--PIE-3-",
+      "https://figma.com/design/0olH9rKFUmtbp3R6KmFqm1/Customer---JET---OA-OW-",
+      "https://figma.com/design/vU0z8Jgaxm5SRDqnk6xY0j/-Core--Illustrations--PIE-3-",
+      "https://figma.com/design/uaJffo34Bxyo3Xq67Okhvw/-BA--Skip-%E2%80%93-PLO--PIE-3-",
+      "https://figma.com/design/k7gPJ4MZRUj4nlZK2hL0Op",
+      "https://figma.com/design/3nSkAn3xL6jEOXKt1MePPd/-BA--Logistics-Delco---Components",
+      "https://figma.com/design/vU0z8Jgaxm5SRDqnk6xY0j/-Core--Illustrations--PIE-3.0-",
+      "https://figma.com/design/W4DEzDRBQOBohZ7yZr3LXf/-BA--Partner-Portal-%E2%80%93-Skip--PIE-3-",
+      "https://figma.com/design/qVVNVoZgeqkQhlMxsrUhd7/Core-AI-Components",
+      "https://figma.com/design/7Auqy3S8J787NywZ0gtgZm/-BA--Customer-%E2%80%93-JE---TA--PIE-3-",
+      "https://figma.com/design/eUOZTTYaTYbmy73i0wpkL9/-Core--Brand-assets--PIE-3-",
+      "https://figma.com/design/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D",
+      "https://figma.com/design/pPSC73rPin4csb8DiK1CRr",
+      "https://figma.com/design/hvXst0EMuOpwgMcWp6mbib/-BA--Scoober-Logistics-%E2%80%93-Components--PIE-3-",
+      "https://figma.com/design/DoilInMsO5L6Rrui7IWgl3/%E2%9C%A8--Core--Apps-Components--PIE-3-",
+      "https://figma.com/design/OOgnT2oNMdGFytj5AanYvt/-Core--Web-Component-Documentation--PIE-3-",
+      "https://figma.com/design/2JSAh62IcfXyVffR5yT6Sg/-BA--Fintech--PIE-3-",
+      "https://figma.com/design/mJiLMfnMfnEYWJh2Njutdq/-Core--Motion--PIE-3-",
+      "https://figma.com/file/Rqz8KHogVsGCS4j0nDueNo/[Core]-Patterns-%E2%9A%AA%EF%B8%8F-[PIE-2.0]",
+      "https://figma.com/design/eAITIXG1I2aIvHgkhyc5ro/3D-devices"
     ],
     "agent_instructions": [
       "https://pie.design/llms.txt"
+    ],
+    "npm": [
+      "https://npmjs.com/package/@justeattakeaway/pie-webc",
+      "https://npmjs.com/package/@justeattakeaway/pie-css"
+    ],
+    "icons": [
+      "https://pie.design/components/tooltip/icon/web",
+      "https://pie.design/components/tooltip/icon/motion",
+      "https://pie.design/components/tooltip/icon"
     ]
   },
-  "unverified_resources": {},
+  "unverified_resources": {
+    "github": [
+      "https://github.com/google/Accessibility-Test-Framework-for-Android",
+      "https://github.com/google/GTXiLib"
+    ]
+  },
   "content_signals": {
     "governance_model": true,
     "dark_mode": true,
@@ -45,18 +83,18 @@
       "React",
       "Vue",
       "Web Components",
-      "SwiftUI"
+      "Jetpack Compose"
     ]
   },
   "github_meta": {
     "license": "Apache-2.0",
     "stars": 42,
-    "last_pushed": "2026-11-04T10:49:43Z"
+    "last_pushed": "2026-12-02T18:49:27Z"
   },
   "npm_meta": {
-    "latest_version": "1.0.0",
-    "last_published": "2026-10-27T17:54:15.473Z",
-    "weekly_downloads": 3411
+    "latest_version": "1.1.5",
+    "last_published": "2026-12-02T15:45:55.073Z",
+    "weekly_downloads": 4215
   },
   "indexed_pages": [
     {
@@ -652,15 +690,15 @@
       "title": "Components — Side Sheet | PIE Design System"
     },
     {
+      "url": "https://pie.design/components/skeleton",
+      "title": "Components — Skeleton | PIE Design System"
+    },
+    {
       "url": "https://pie.design/components/skeleton/web",
       "title": "Components — Skeleton | PIE Design System"
     },
     {
       "url": "https://pie.design/components/skeleton/motion",
-      "title": "Components — Skeleton | PIE Design System"
-    },
-    {
-      "url": "https://pie.design/components/skeleton",
       "title": "Components — Skeleton | PIE Design System"
     },
     {
@@ -824,15 +862,11 @@
       "title": "Components — Tooltip - Icon | PIE Design System"
     },
     {
-      "url": "https://pie.design/components/tooltip/web",
-      "title": "Components — Tooltip | PIE Design System"
-    },
-    {
-      "url": "https://pie.design/components/tooltip/motion",
-      "title": "Components — Tooltip | PIE Design System"
-    },
-    {
       "url": "https://pie.design/components/tooltip",
+      "title": "Components — Tooltip | PIE Design System"
+    },
+    {
+      "url": "https://pie.design/components/tooltip/web",
       "title": "Components — Tooltip | PIE Design System"
     },
     {
@@ -841,6 +875,10 @@
     },
     {
       "url": "https://pie.design/components/tooltip/ios",
+      "title": "Components — Tooltip | PIE Design System"
+    },
+    {
+      "url": "https://pie.design/components/tooltip/motion",
       "title": "Components — Tooltip | PIE Design System"
     },
     {
@@ -980,10 +1018,6 @@
       "title": "Just Eat Takeaway — PIE — llms.txt"
     },
     {
-      "url": "https://pie.design/components/list-item/list-item-interactive",
-      "title": "List Item — List Item - Interactive | PIE Design System"
-    },
-    {
       "url": "https://pie.design/components/list-item",
       "title": "List Item — List Item | PIE Design System"
     },
@@ -997,22 +1031,6 @@
     },
     {
       "url": "https://pie.design/components/list-item/ios",
-      "title": "List Item — List Item | PIE Design System"
-    },
-    {
-      "url": "https://pie.design/components/list-item/list-item/web",
-      "title": "List Item — List Item | PIE Design System"
-    },
-    {
-      "url": "https://pie.design/components/list-item/list-item",
-      "title": "List Item — List Item | PIE Design System"
-    },
-    {
-      "url": "https://pie.design/components/list-item/list-item/android",
-      "title": "List Item — List Item | PIE Design System"
-    },
-    {
-      "url": "https://pie.design/components/list-item/list-item/ios",
       "title": "List Item — List Item | PIE Design System"
     },
     {

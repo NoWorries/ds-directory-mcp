@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-01T22:51:27+00:00",
+  "generated_at": "2026-12-03T04:35:05+00:00",
   "id": "singapore-government-design-system",
   "organization": null,
   "design_system": "Singapore Government Design System",
@@ -10,10 +10,10 @@
   ],
   "detail_url": "/systems/singapore-government-design-system",
   "pages_indexed": 147,
-  "coverage_status": "partial",
-  "hit_max_pages": true,
+  "coverage_status": "full",
+  "hit_max_pages": false,
   "likely_spa": false,
-  "last_checked": "2026-12-01T22:05:16+00:00",
+  "last_checked": "2026-12-03T04:10:23+00:00",
   "last_modified": "Thu, 26 Nov 2026 09:21:45 GMT",
   "sitemap_last_modified": null,
   "resources": {
@@ -37,9 +37,9 @@
     "prohibition": true,
     "frameworks": [
       "React",
-      "Web Components",
       "Vue",
-      "Angular"
+      "Angular",
+      "Web Components"
     ]
   },
   "github_meta": null,
