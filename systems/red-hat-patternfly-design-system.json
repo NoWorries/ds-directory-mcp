@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-14T20:33:23+00:00",
+  "generated_at": "2026-12-16T04:46:31+00:00",
   "id": "red-hat-patternfly-design-system",
   "organization": "Red Hat",
   "design_system": "Patternfly Design System",
@@ -9,11 +9,11 @@
     "https://www.patternfly.org/"
   ],
   "detail_url": "/systems/red-hat-patternfly-design-system",
-  "pages_indexed": 499,
+  "pages_indexed": 565,
   "coverage_status": "partial",
   "hit_max_pages": true,
   "likely_spa": false,
-  "last_checked": "2026-11-15T15:35:31+00:00",
+  "last_checked": "2026-12-16T03:31:28+00:00",
   "last_modified": "Thu, 22 Oct 2026 19:58:38 GMT",
   "sitemap_last_modified": null,
   "resources": {
@@ -104,9 +104,7 @@
   },
   "unverified_resources": {
     "github": [
-      "https://github.com/d3/d3-force",
-      "https://github.com/dagrejs/dagre",
-      "https://github.com/tgdwyer/WebCola"
+      "https://github.com/dropbox/zxcvbn"
     ],
     "npm": [
       "https://npmjs.com/package/rehype-unwrap-images",
@@ -129,9 +127,9 @@
     "last_pushed": "2026-07-01T18:35:53Z"
   },
   "npm_meta": {
-    "latest_version": "6.5.0",
-    "last_published": "2026-07-01T19:47:06.100Z",
-    "weekly_downloads": 19521
+    "latest_version": "8.7.0",
+    "last_published": "2026-10-15T19:09:03.153Z",
+    "weekly_downloads": 68194
   },
   "indexed_pages": [
     {
@@ -188,6 +186,22 @@
     },
     {
       "url": "https://patternfly.org/components/accordion",
+      "title": "PatternFly • Accordion"
+    },
+    {
+      "url": "https://patternfly.org/components/accordion/design-guidelines",
+      "title": "PatternFly • Accordion"
+    },
+    {
+      "url": "https://patternfly.org/components/accordion/accessibility",
+      "title": "PatternFly • Accordion"
+    },
+    {
+      "url": "https://patternfly.org/components/accordion/html",
+      "title": "PatternFly • Accordion"
+    },
+    {
+      "url": "https://patternfly.org/components/accordion/css-variables",
       "title": "PatternFly • Accordion"
     },
     {
@@ -259,6 +273,10 @@
       "title": "PatternFly • Anchors"
     },
     {
+      "url": "https://patternfly.org/components/backdrop/html-demos/animated",
+      "title": "PatternFly • Animated"
+    },
+    {
       "url": "https://patternfly.org/ai/guidelines/animation",
       "title": "PatternFly • Animation"
     },
@@ -319,7 +337,43 @@
       "title": "PatternFly • Back to top"
     },
     {
+      "url": "https://patternfly.org/components/back-to-top/html",
+      "title": "PatternFly • Back to top"
+    },
+    {
+      "url": "https://patternfly.org/components/back-to-top/react-demos",
+      "title": "PatternFly • Back to top"
+    },
+    {
+      "url": "https://patternfly.org/components/back-to-top/design-guidelines",
+      "title": "PatternFly • Back to top"
+    },
+    {
+      "url": "https://patternfly.org/components/back-to-top/html-demos",
+      "title": "PatternFly • Back to top"
+    },
+    {
+      "url": "https://patternfly.org/components/back-to-top/css-variables",
+      "title": "PatternFly • Back to top"
+    },
+    {
       "url": "https://patternfly.org/components/backdrop",
+      "title": "PatternFly • Backdrop"
+    },
+    {
+      "url": "https://patternfly.org/components/backdrop/html",
+      "title": "PatternFly • Backdrop"
+    },
+    {
+      "url": "https://patternfly.org/components/backdrop/accessibility",
+      "title": "PatternFly • Backdrop"
+    },
+    {
+      "url": "https://patternfly.org/components/backdrop/css-variables",
+      "title": "PatternFly • Backdrop"
+    },
+    {
+      "url": "https://patternfly.org/components/backdrop/html-demos",
       "title": "PatternFly • Backdrop"
     },
     {
@@ -375,6 +429,30 @@
       "title": "PatternFly • Based on max characters"
     },
     {
+      "url": "https://patternfly.org/components/code-block/react/basic",
+      "title": "PatternFly • Basic"
+    },
+    {
+      "url": "https://patternfly.org/components/code-block/html/basic",
+      "title": "PatternFly • Basic"
+    },
+    {
+      "url": "https://patternfly.org/components/backdrop/html-demos/basic",
+      "title": "PatternFly • Basic"
+    },
+    {
+      "url": "https://patternfly.org/components/back-to-top/html-demos/basic",
+      "title": "PatternFly • Basic"
+    },
+    {
+      "url": "https://patternfly.org/foundations-and-styles/utility-classes/float/html/basic",
+      "title": "PatternFly • Basic"
+    },
+    {
+      "url": "https://patternfly.org/components/drag-and-drop/react-deprecated/basic",
+      "title": "PatternFly • Basic"
+    },
+    {
       "url": "https://patternfly.org/components/notification-drawer/react-demos/basic",
       "title": "PatternFly • Basic"
     },
@@ -401,6 +479,14 @@
     {
       "url": "https://patternfly.org/components/content/react/body",
       "title": "PatternFly • Body"
+    },
+    {
+      "url": "https://patternfly.org/components/accordion/react/bordered",
+      "title": "PatternFly • Bordered"
+    },
+    {
+      "url": "https://patternfly.org/components/accordion/html/bordered",
+      "title": "PatternFly • Bordered"
     },
     {
       "url": "https://patternfly.org/components/charts/box-plot-chart",
@@ -539,6 +625,14 @@
       "title": "PatternFly • Chip"
     },
     {
+      "url": "https://patternfly.org/components/chip/design-guidelines",
+      "title": "PatternFly • Chip"
+    },
+    {
+      "url": "https://patternfly.org/components/chip/css-variables",
+      "title": "PatternFly • Chip"
+    },
+    {
       "url": "https://patternfly.org/components/clipboard-copy",
       "title": "PatternFly • Clipboard copy"
     },
@@ -548,6 +642,18 @@
     },
     {
       "url": "https://patternfly.org/components/code-block",
+      "title": "PatternFly • Code block"
+    },
+    {
+      "url": "https://patternfly.org/components/code-block/html",
+      "title": "PatternFly • Code block"
+    },
+    {
+      "url": "https://patternfly.org/components/code-block/design-guidelines",
+      "title": "PatternFly • Code block"
+    },
+    {
+      "url": "https://patternfly.org/components/code-block/css-variables",
       "title": "PatternFly • Code block"
     },
     {
@@ -568,6 +674,10 @@
     },
     {
       "url": "https://patternfly.org/components/charts/colors-for-charts",
+      "title": "PatternFly • Colors for charts"
+    },
+    {
+      "url": "https://patternfly.org/components/charts/colors-for-charts/design-guidelines",
       "title": "PatternFly • Colors for charts"
     },
     {
@@ -707,6 +817,10 @@
       "title": "PatternFly • Dashboard"
     },
     {
+      "url": "https://patternfly.org/components/drag-and-drop/react-demos/data-list",
+      "title": "PatternFly • Data list"
+    },
+    {
       "url": "https://patternfly.org/components/data-list",
       "title": "PatternFly • Data list"
     },
@@ -737,6 +851,14 @@
     {
       "url": "https://patternfly.org/extensions/component-groups/deck/react-demos",
       "title": "PatternFly • Deck"
+    },
+    {
+      "url": "https://patternfly.org/components/accordion/react/definition-list",
+      "title": "PatternFly • Definition list"
+    },
+    {
+      "url": "https://patternfly.org/components/accordion/html/definition-list",
+      "title": "PatternFly • Definition list"
     },
     {
       "url": "https://patternfly.org/components/description-list",
@@ -791,12 +913,56 @@
       "title": "PatternFly • Donut utilization chart"
     },
     {
+      "url": "https://patternfly.org/components/charts/donut-utilization-chart/design-guidelines",
+      "title": "PatternFly • Donut utilization chart"
+    },
+    {
+      "url": "https://patternfly.org/components/drag-and-drop/react-demos",
+      "title": "PatternFly • Drag and drop"
+    },
+    {
+      "url": "https://patternfly.org/components/drag-and-drop/react-deprecated",
+      "title": "PatternFly • Drag and drop"
+    },
+    {
+      "url": "https://patternfly.org/components/drag-and-drop/design-guidelines",
+      "title": "PatternFly • Drag and drop"
+    },
+    {
+      "url": "https://patternfly.org/components/drag-and-drop/html",
+      "title": "PatternFly • Drag and drop"
+    },
+    {
+      "url": "https://patternfly.org/components/drag-and-drop/css-variables",
+      "title": "PatternFly • Drag and drop"
+    },
+    {
       "url": "https://patternfly.org/components/drag-and-drop",
       "title": "PatternFly • Drag and drop"
     },
     {
       "url": "https://patternfly.org/extensions/topology/drag-and-drop",
       "title": "PatternFly • Drag and drop"
+    },
+    {
+      "url": "https://patternfly.org/components/drag-and-drop/react-demos/drag-and-drop-sortable-data-list",
+      "title": "PatternFly • Drag and drop sortable data list"
+    },
+    {
+      "url": "https://patternfly.org/components/drag-and-drop/react-demos/drag-and-drop-sortable-dual-list-selector",
+      "title": "PatternFly • Drag and drop sortable dual list selector"
+    },
+    {
+      "url": "https://patternfly.org/components/dual-list-selector/react/draggable",
+      "title": "PatternFly • Draggable"
+    },
+    {
+      "url": "https://patternfly.org/components/dual-list-selector/html/draggable",
+      "title": "PatternFly • Draggable"
+    },
+    {
+      "url": "https://patternfly.org/components/dual-list-selector/react/draggable-with-multiple-drop-zones",
+      "title": "PatternFly • Draggable with multiple drop zones"
     },
     {
       "url": "https://patternfly.org/components/drawer",
@@ -808,6 +974,26 @@
     },
     {
       "url": "https://patternfly.org/components/dual-list-selector",
+      "title": "PatternFly • Dual list selector"
+    },
+    {
+      "url": "https://patternfly.org/components/dual-list-selector/react-deprecated",
+      "title": "PatternFly • Dual list selector"
+    },
+    {
+      "url": "https://patternfly.org/components/dual-list-selector/design-guidelines",
+      "title": "PatternFly • Dual list selector"
+    },
+    {
+      "url": "https://patternfly.org/components/dual-list-selector/css-variables",
+      "title": "PatternFly • Dual list selector"
+    },
+    {
+      "url": "https://patternfly.org/components/dual-list-selector/html",
+      "title": "PatternFly • Dual list selector"
+    },
+    {
+      "url": "https://patternfly.org/components/drag-and-drop/react-demos/dual-list-selector",
       "title": "PatternFly • Dual list selector"
     },
     {
@@ -855,8 +1041,20 @@
       "title": "PatternFly • Error state"
     },
     {
+      "url": "https://patternfly.org/components/code-block/react/expandable",
+      "title": "PatternFly • Expandable"
+    },
+    {
+      "url": "https://patternfly.org/components/code-block/html/expandable",
+      "title": "PatternFly • Expandable"
+    },
+    {
       "url": "https://patternfly.org/components/alert/html/expandable",
       "title": "PatternFly • Expandable"
+    },
+    {
+      "url": "https://patternfly.org/components/code-block/html/expandable-expanded",
+      "title": "PatternFly • Expandable expanded"
     },
     {
       "url": "https://patternfly.org/extensions/component-groups/skeleton-table/react/expandable-rows",
@@ -923,6 +1121,14 @@
       "title": "PatternFly • Filters expanded"
     },
     {
+      "url": "https://patternfly.org/components/accordion/html/fixed",
+      "title": "PatternFly • Fixed"
+    },
+    {
+      "url": "https://patternfly.org/components/accordion/react/fixed-with-multiple-expand-behavior",
+      "title": "PatternFly • Fixed with multiple expand behavior"
+    },
+    {
       "url": "https://patternfly.org/foundations-and-styles/utility-classes/flex",
       "title": "PatternFly • Flex"
     },
@@ -933,6 +1139,10 @@
     {
       "url": "https://patternfly.org/foundations-and-styles/utility-classes/float",
       "title": "PatternFly • Float"
+    },
+    {
+      "url": "https://patternfly.org/components/accordion/html/fluid",
+      "title": "PatternFly • Fluid"
     },
     {
       "url": "https://patternfly.org/components/forms/form/design-guidelines",
@@ -1127,6 +1337,10 @@
       "title": "PatternFly • Label"
     },
     {
+      "url": "https://patternfly.org/components/accordion/html/large-bordered",
+      "title": "PatternFly • Large bordered"
+    },
+    {
       "url": "https://patternfly.org/extensions/topology/layouts",
       "title": "PatternFly • Layouts"
     },
@@ -1140,6 +1354,18 @@
     },
     {
       "url": "https://patternfly.org/foundations-and-styles/layouts/level",
+      "title": "PatternFly • Level"
+    },
+    {
+      "url": "https://patternfly.org/foundations-and-styles/layouts/level/css-variables",
+      "title": "PatternFly • Level"
+    },
+    {
+      "url": "https://patternfly.org/foundations-and-styles/layouts/level/design-guidelines",
+      "title": "PatternFly • Level"
+    },
+    {
+      "url": "https://patternfly.org/foundations-and-styles/layouts/level/html",
       "title": "PatternFly • Level"
     },
     {
@@ -1295,6 +1521,10 @@
       "title": "PatternFly • Multiple file upload"
     },
     {
+      "url": "https://patternfly.org/components/drag-and-drop/react-deprecated/multiple-lists",
+      "title": "PatternFly • Multiple lists"
+    },
+    {
       "url": "https://patternfly.org/components/navigation",
       "title": "PatternFly • Navigation"
     },
@@ -1435,12 +1665,16 @@
       "title": "PatternFly • Panel"
     },
     {
+      "url": "https://patternfly.org/components/password-generator",
+      "title": "PatternFly • Password generator"
+    },
+    {
       "url": "https://patternfly.org/patterns/password-generator",
       "title": "PatternFly • Password generator"
     },
     {
-      "url": "https://patternfly.org/components/password-generator",
-      "title": "PatternFly • Password generator"
+      "url": "https://patternfly.org/patterns/password-strength",
+      "title": "PatternFly • Password strength"
     },
     {
       "url": "https://patternfly.org/components/password-strength",
@@ -1448,10 +1682,6 @@
     },
     {
       "url": "https://patternfly.org/components/password-strength/design-guidelines",
-      "title": "PatternFly • Password strength"
-    },
-    {
-      "url": "https://patternfly.org/patterns/password-strength",
       "title": "PatternFly • Password strength"
     },
     {
@@ -1709,6 +1939,10 @@
     {
       "url": "https://patternfly.org/components/simple-list/html/simple-list-with-links",
       "title": "PatternFly • Simple list with links"
+    },
+    {
+      "url": "https://patternfly.org/components/accordion/react/single-expand-behavior",
+      "title": "PatternFly • Single expand behavior"
     },
     {
       "url": "https://patternfly.org/foundations-and-styles/utility-classes/sizing",
@@ -1971,6 +2205,14 @@
       "title": "PatternFly • Toggle group"
     },
     {
+      "url": "https://patternfly.org/components/accordion/react/toggle-icon-at-start",
+      "title": "PatternFly • Toggle icon at start"
+    },
+    {
+      "url": "https://patternfly.org/components/accordion/html/toggle-icon-at-start",
+      "title": "PatternFly • Toggle icon at start"
+    },
+    {
       "url": "https://patternfly.org/extensions/topology/toolbar",
       "title": "PatternFly • Toolbar"
     },
@@ -2015,8 +2257,20 @@
       "title": "PatternFly • Transparency notices"
     },
     {
+      "url": "https://patternfly.org/components/dual-list-selector/html/tree-view",
+      "title": "PatternFly • Tree view"
+    },
+    {
       "url": "https://patternfly.org/components/tree-view",
       "title": "PatternFly • Tree view"
+    },
+    {
+      "url": "https://patternfly.org/components/dual-list-selector/html/tree-view-animated",
+      "title": "PatternFly • Tree view animated"
+    },
+    {
+      "url": "https://patternfly.org/components/dual-list-selector/html/tree-view-with-chosen-and-disabled-options",
+      "title": "PatternFly • Tree view with chosen and disabled options"
     },
     {
       "url": "https://patternfly.org/extensions/chatbot/tree-shaking",
@@ -2083,6 +2337,10 @@
       "title": "PatternFly • User feedback"
     },
     {
+      "url": "https://patternfly.org/components/back-to-top/react-demos/using-name-selector",
+      "title": "PatternFly • Using name selector"
+    },
+    {
       "url": "https://patternfly.org/foundations-and-styles/utility-classes/overview",
       "title": "PatternFly • Utility classes overview"
     },
@@ -2121,6 +2379,10 @@
     {
       "url": "https://patternfly.org/components/truncate/react/with-links",
       "title": "PatternFly • With links"
+    },
+    {
+      "url": "https://patternfly.org/components/dual-list-selector/react/with-tree",
+      "title": "PatternFly • With tree"
     },
     {
       "url": "https://patternfly.org/components/wizard",

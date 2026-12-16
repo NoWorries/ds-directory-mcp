@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-14T20:33:23+00:00",
+  "generated_at": "2026-12-16T04:46:31+00:00",
   "id": "vmware-clarity-design-system",
   "organization": "VMware",
   "design_system": "Clarity Design System",
@@ -9,11 +9,11 @@
     "https://clarity.design/"
   ],
   "detail_url": "/systems/vmware-clarity-design-system",
-  "pages_indexed": 377,
+  "pages_indexed": 378,
   "coverage_status": "partial",
   "hit_max_pages": true,
   "likely_spa": false,
-  "last_checked": "2026-11-15T16:17:46+00:00",
+  "last_checked": "2026-12-16T04:09:05+00:00",
   "last_modified": null,
   "sitemap_last_modified": null,
   "resources": {
@@ -91,6 +91,7 @@
   },
   "unverified_resources": {
     "github": [
+      "https://github.com/ngx-translate/core",
       "https://github.com/dw5/Metropolis"
     ]
   },
@@ -105,15 +106,11 @@
   },
   "github_meta": {
     "license": "NOASSERTION",
-    "stars": 435,
-    "last_pushed": "2026-11-13T16:17:36Z"
+    "stars": 437,
+    "last_pushed": "2026-12-15T16:45:45Z"
   },
   "npm_meta": null,
   "indexed_pages": [
-    {
-      "url": "https://clarity.design/documentation/a11y",
-      "title": "Accessibility - Clarity Design System"
-    },
     {
       "url": "https://clarity.design/pages/accessibility",
       "title": "Accessibility - Clarity Design System"
@@ -127,12 +124,12 @@
       "title": "Accessibility - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/a11y/ai",
+      "url": "https://clarity.design/documentation/a11y",
       "title": "Accessibility Utilities - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/accordion/ai",
-      "title": "Accordion - Clarity Design System"
+      "url": "https://clarity.design/documentation/a11y/ai",
+      "title": "Accessibility Utilities - Clarity Design System"
     },
     {
       "url": "https://clarity.design/documentation/accordion",
@@ -140,6 +137,10 @@
     },
     {
       "url": "https://clarity.design/documentation/accordion/api",
+      "title": "Accordion - Clarity Design System"
+    },
+    {
+      "url": "https://clarity.design/documentation/accordion/ai",
       "title": "Accordion - Clarity Design System"
     },
     {
@@ -151,11 +152,11 @@
       "title": "Addons - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/advanced-datagrid/ai",
+      "url": "https://clarity.design/documentation/advanced-datagrid",
       "title": "Advanced Datagrid - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/advanced-datagrid",
+      "url": "https://clarity.design/documentation/advanced-datagrid/ai",
       "title": "Advanced Datagrid - Clarity Design System"
     },
     {
@@ -235,11 +236,7 @@
       "title": "Advanced Wizard - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/wizard-addon/ai",
-      "title": "Advanced Wizard - Clarity Design System"
-    },
-    {
-      "url": "https://clarity.design/documentation/advanced-wizard/code",
+      "url": "https://clarity.design/documentation/advanced-wizard/api",
       "title": "Advanced Wizard - Clarity Design System"
     },
     {
@@ -247,7 +244,11 @@
       "title": "Advanced Wizard - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/advanced-wizard/api",
+      "url": "https://clarity.design/documentation/advanced-wizard/code",
+      "title": "Advanced Wizard - Clarity Design System"
+    },
+    {
+      "url": "https://clarity.design/documentation/wizard-addon/ai",
       "title": "Advanced Wizard - Clarity Design System"
     },
     {
@@ -267,15 +268,7 @@
       "title": "AI Agents - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/alert/ai",
-      "title": "Alert - Clarity Design System"
-    },
-    {
       "url": "https://clarity.design/documentation/alert",
-      "title": "Alert - Clarity Design System"
-    },
-    {
-      "url": "https://clarity.design/documentation/alert/code",
       "title": "Alert - Clarity Design System"
     },
     {
@@ -283,8 +276,12 @@
       "title": "Alert - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/badge/ai",
-      "title": "Badge - Clarity Design System"
+      "url": "https://clarity.design/documentation/alert/ai",
+      "title": "Alert - Clarity Design System"
+    },
+    {
+      "url": "https://clarity.design/documentation/alert/code",
+      "title": "Alert - Clarity Design System"
     },
     {
       "url": "https://clarity.design/documentation/badge",
@@ -295,15 +292,19 @@
       "title": "Badge - Clarity Design System"
     },
     {
+      "url": "https://clarity.design/documentation/badge/ai",
+      "title": "Badge - Clarity Design System"
+    },
+    {
       "url": "https://clarity.design/documentation/badge/api",
       "title": "Badge - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/breadcrumbs/ai",
+      "url": "https://clarity.design/documentation/breadcrumbs",
       "title": "Breadcrumbs - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/breadcrumbs",
+      "url": "https://clarity.design/documentation/breadcrumbs/ai",
       "title": "Breadcrumbs - Clarity Design System"
     },
     {
@@ -331,11 +332,11 @@
       "title": "Breadcrumbs - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/button/ai",
+      "url": "https://clarity.design/documentation/button",
       "title": "Button - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/button",
+      "url": "https://clarity.design/documentation/button/ai",
       "title": "Button - Clarity Design System"
     },
     {
@@ -345,10 +346,6 @@
     {
       "url": "https://clarity.design/documentation/button/api",
       "title": "Button - Clarity Design System"
-    },
-    {
-      "url": "https://clarity.design/documentation/button-group/ai",
-      "title": "Button Group - Clarity Design System"
     },
     {
       "url": "https://clarity.design/documentation/button-group",
@@ -363,11 +360,15 @@
       "title": "Button Group - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/card/ai",
-      "title": "Card - Clarity Design System"
+      "url": "https://clarity.design/documentation/button-group/ai",
+      "title": "Button Group - Clarity Design System"
     },
     {
       "url": "https://clarity.design/documentation/card",
+      "title": "Card - Clarity Design System"
+    },
+    {
+      "url": "https://clarity.design/documentation/card/ai",
       "title": "Card - Clarity Design System"
     },
     {
@@ -379,11 +380,11 @@
       "title": "Card - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/card-container/ai",
+      "url": "https://clarity.design/documentation/card-container",
       "title": "Card Container - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/card-container",
+      "url": "https://clarity.design/documentation/card-container/ai",
       "title": "Card Container - Clarity Design System"
     },
     {
@@ -395,11 +396,11 @@
       "title": "Card Container - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/certificate-viewer/ai",
+      "url": "https://clarity.design/documentation/certificate-viewer",
       "title": "Certificate Viewer - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/certificate-viewer",
+      "url": "https://clarity.design/documentation/certificate-viewer/ai",
       "title": "Certificate Viewer - Clarity Design System"
     },
     {
@@ -415,11 +416,11 @@
       "title": "Charts - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/charts/colors",
+      "url": "https://clarity.design/documentation/charts/accessibility",
       "title": "Charts - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/charts/accessibility",
+      "url": "https://clarity.design/documentation/charts/colors",
       "title": "Charts - Clarity Design System"
     },
     {
@@ -447,11 +448,11 @@
       "title": "Color - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/combobox/ai",
+      "url": "https://clarity.design/documentation/combobox",
       "title": "Combobox - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/combobox",
+      "url": "https://clarity.design/documentation/combobox/ai",
       "title": "Combobox - Clarity Design System"
     },
     {
@@ -463,10 +464,6 @@
       "title": "Combobox - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/datagrid/ai",
-      "title": "Datagrid - Clarity Design System"
-    },
-    {
       "url": "https://clarity.design/documentation/datagrid",
       "title": "Datagrid - Clarity Design System"
     },
@@ -475,11 +472,19 @@
       "title": "Datagrid - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/datagrid/code/column-actions",
+      "url": "https://clarity.design/documentation/datagrid/code/tree-data",
       "title": "Datagrid - Clarity Design System"
     },
     {
       "url": "https://clarity.design/documentation/datagrid/api",
+      "title": "Datagrid - Clarity Design System"
+    },
+    {
+      "url": "https://clarity.design/documentation/datagrid/ai",
+      "title": "Datagrid - Clarity Design System"
+    },
+    {
+      "url": "https://clarity.design/documentation/datagrid/code/column-actions",
       "title": "Datagrid - Clarity Design System"
     },
     {
@@ -595,11 +600,11 @@
       "title": "Datalist - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/datepicker/ai",
+      "url": "https://clarity.design/documentation/datepicker",
       "title": "Date Picker - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/datepicker",
+      "url": "https://clarity.design/documentation/datepicker/ai",
       "title": "Date Picker - Clarity Design System"
     },
     {
@@ -639,11 +644,11 @@
       "title": "Developing - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/drag-and-drop/ai",
+      "url": "https://clarity.design/documentation/drag-and-drop",
       "title": "Drag and Drop - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/drag-and-drop",
+      "url": "https://clarity.design/documentation/drag-and-drop/ai",
       "title": "Drag and Drop - Clarity Design System"
     },
     {
@@ -651,15 +656,15 @@
       "title": "Drag and Drop - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/dropdown/ai",
-      "title": "Dropdown - Clarity Design System"
-    },
-    {
       "url": "https://clarity.design/documentation/dropdown",
       "title": "Dropdown - Clarity Design System"
     },
     {
       "url": "https://clarity.design/documentation/dropdown/code",
+      "title": "Dropdown - Clarity Design System"
+    },
+    {
+      "url": "https://clarity.design/documentation/dropdown/ai",
       "title": "Dropdown - Clarity Design System"
     },
     {
@@ -679,11 +684,11 @@
       "title": "File Picker - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/forms/ai",
+      "url": "https://clarity.design/documentation/forms",
       "title": "Forms - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/forms",
+      "url": "https://clarity.design/documentation/forms/ai",
       "title": "Forms - Clarity Design System"
     },
     {
@@ -707,11 +712,11 @@
       "title": "Grid - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/header/ai",
+      "url": "https://clarity.design/documentation/header",
       "title": "Header - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/header",
+      "url": "https://clarity.design/documentation/header/ai",
       "title": "Header - Clarity Design System"
     },
     {
@@ -899,11 +904,11 @@
       "title": "https://clarity.design/ai/skills/clarity-angular/references/clr-wizard.md"
     },
     {
-      "url": "https://clarity.design/documentation/icons/ai",
+      "url": "https://clarity.design/documentation/icons",
       "title": "Icons - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/icons",
+      "url": "https://clarity.design/documentation/icons/ai",
       "title": "Icons - Clarity Design System"
     },
     {
@@ -927,11 +932,11 @@
       "title": "Input - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/input/code",
+      "url": "https://clarity.design/documentation/input/api",
       "title": "Input - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/input/api",
+      "url": "https://clarity.design/documentation/input/code",
       "title": "Input - Clarity Design System"
     },
     {
@@ -943,19 +948,19 @@
       "title": "Introduction - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/label/ai",
-      "title": "Label - Clarity Design System"
-    },
-    {
       "url": "https://clarity.design/documentation/label",
       "title": "Label - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/label/api",
+      "url": "https://clarity.design/documentation/label/ai",
       "title": "Label - Clarity Design System"
     },
     {
       "url": "https://clarity.design/documentation/label/code",
+      "title": "Label - Clarity Design System"
+    },
+    {
+      "url": "https://clarity.design/documentation/label/api",
       "title": "Label - Clarity Design System"
     },
     {
@@ -967,11 +972,11 @@
       "title": "Layout Utilities - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/app-layout/ai",
+      "url": "https://clarity.design/documentation/app-layout",
       "title": "Layouts - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/app-layout",
+      "url": "https://clarity.design/documentation/app-layout/ai",
       "title": "Layouts - Clarity Design System"
     },
     {
@@ -995,11 +1000,11 @@
       "title": "List - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/menu/ai",
+      "url": "https://clarity.design/documentation/menu",
       "title": "Menu - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/menu",
+      "url": "https://clarity.design/documentation/menu/ai",
       "title": "Menu - Clarity Design System"
     },
     {
@@ -1011,11 +1016,11 @@
       "title": "Menu - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/modal/ai",
+      "url": "https://clarity.design/documentation/modal",
       "title": "Modal - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/modal",
+      "url": "https://clarity.design/documentation/modal/ai",
       "title": "Modal - Clarity Design System"
     },
     {
@@ -1027,11 +1032,11 @@
       "title": "Modal - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/dialog/ai",
+      "url": "https://clarity.design/documentation/dialog",
       "title": "Multi-Page Dialog - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/dialog",
+      "url": "https://clarity.design/documentation/dialog/ai",
       "title": "Multi-Page Dialog - Clarity Design System"
     },
     {
@@ -1047,11 +1052,11 @@
       "title": "Multi-Step Workflow - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/navigation/ai",
+      "url": "https://clarity.design/documentation/navigation",
       "title": "Navigation - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/navigation",
+      "url": "https://clarity.design/documentation/navigation/ai",
       "title": "Navigation - Clarity Design System"
     },
     {
@@ -1079,11 +1084,11 @@
       "title": "Password - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/popover/ai",
+      "url": "https://clarity.design/documentation/popover",
       "title": "Popover - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/popover",
+      "url": "https://clarity.design/documentation/popover/ai",
       "title": "Popover - Clarity Design System"
     },
     {
@@ -1095,11 +1100,11 @@
       "title": "Popover - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/progress/ai",
+      "url": "https://clarity.design/documentation/progress",
       "title": "Progress Bar - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/progress",
+      "url": "https://clarity.design/documentation/progress/ai",
       "title": "Progress Bar - Clarity Design System"
     },
     {
@@ -1111,11 +1116,11 @@
       "title": "Progress Bar - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/property-view/ai",
+      "url": "https://clarity.design/documentation/property-view",
       "title": "Property View - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/property-view",
+      "url": "https://clarity.design/documentation/property-view/ai",
       "title": "Property View - Clarity Design System"
     },
     {
@@ -1131,11 +1136,11 @@
       "title": "Radio Button - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/radio/api",
+      "url": "https://clarity.design/documentation/radio/code",
       "title": "Radio Button - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/radio/code",
+      "url": "https://clarity.design/documentation/radio/api",
       "title": "Radio Button - Clarity Design System"
     },
     {
@@ -1143,11 +1148,11 @@
       "title": "Range Input - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/range/api",
+      "url": "https://clarity.design/documentation/range/code",
       "title": "Range Input - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/range/code",
+      "url": "https://clarity.design/documentation/range/api",
       "title": "Range Input - Clarity Design System"
     },
     {
@@ -1163,11 +1168,11 @@
       "title": "Select - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/side-panel/ai",
+      "url": "https://clarity.design/documentation/side-panel",
       "title": "Side Panel - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/side-panel",
+      "url": "https://clarity.design/documentation/side-panel/ai",
       "title": "Side Panel - Clarity Design System"
     },
     {
@@ -1179,11 +1184,11 @@
       "title": "Side Panel - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/signpost/ai",
+      "url": "https://clarity.design/documentation/signpost",
       "title": "Signpost - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/signpost",
+      "url": "https://clarity.design/documentation/signpost/ai",
       "title": "Signpost - Clarity Design System"
     },
     {
@@ -1199,11 +1204,11 @@
       "title": "Spacing - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/spinner/ai",
+      "url": "https://clarity.design/documentation/spinner",
       "title": "Spinner - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/spinner",
+      "url": "https://clarity.design/documentation/spinner/ai",
       "title": "Spinner - Clarity Design System"
     },
     {
@@ -1215,11 +1220,11 @@
       "title": "Spinner - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/stack-view/ai",
+      "url": "https://clarity.design/documentation/stack-view",
       "title": "Stack View - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/stack-view",
+      "url": "https://clarity.design/documentation/stack-view/ai",
       "title": "Stack View - Clarity Design System"
     },
     {
@@ -1231,19 +1236,19 @@
       "title": "Stack View - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/stepper/ai",
-      "title": "Stepper - Clarity Design System"
-    },
-    {
       "url": "https://clarity.design/documentation/stepper",
       "title": "Stepper - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/stepper/code",
+      "url": "https://clarity.design/documentation/stepper/api",
       "title": "Stepper - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/stepper/api",
+      "url": "https://clarity.design/documentation/stepper/ai",
+      "title": "Stepper - Clarity Design System"
+    },
+    {
+      "url": "https://clarity.design/documentation/stepper/code",
       "title": "Stepper - Clarity Design System"
     },
     {
@@ -1263,11 +1268,11 @@
       "title": "Table - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/tabs/ai",
+      "url": "https://clarity.design/documentation/tabs",
       "title": "Tabs - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/tabs",
+      "url": "https://clarity.design/documentation/tabs/api",
       "title": "Tabs - Clarity Design System"
     },
     {
@@ -1275,7 +1280,7 @@
       "title": "Tabs - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/tabs/api",
+      "url": "https://clarity.design/documentation/tabs/ai",
       "title": "Tabs - Clarity Design System"
     },
     {
@@ -1315,11 +1320,11 @@
       "title": "Themes - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/timeline/ai",
+      "url": "https://clarity.design/documentation/timeline",
       "title": "Timeline - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/timeline",
+      "url": "https://clarity.design/documentation/timeline/ai",
       "title": "Timeline - Clarity Design System"
     },
     {
@@ -1355,11 +1360,11 @@
       "title": "Tokens - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/tooltip/ai",
+      "url": "https://clarity.design/documentation/tooltip",
       "title": "Tooltip - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/tooltip",
+      "url": "https://clarity.design/documentation/tooltip/ai",
       "title": "Tooltip - Clarity Design System"
     },
     {
@@ -1371,11 +1376,11 @@
       "title": "Tooltip - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/translate/ai",
+      "url": "https://clarity.design/documentation/translate",
       "title": "Translate - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/translate",
+      "url": "https://clarity.design/documentation/translate/ai",
       "title": "Translate - Clarity Design System"
     },
     {
@@ -1383,11 +1388,11 @@
       "title": "Translate - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/tree-view/ai",
+      "url": "https://clarity.design/documentation/tree-view",
       "title": "Tree View - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/tree-view",
+      "url": "https://clarity.design/documentation/tree-view/ai",
       "title": "Tree View - Clarity Design System"
     },
     {
@@ -1427,11 +1432,11 @@
       "title": "Update v17 to v18 - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/vertical-nav/ai",
+      "url": "https://clarity.design/documentation/vertical-nav",
       "title": "Vertical Nav - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/vertical-nav",
+      "url": "https://clarity.design/documentation/vertical-nav/ai",
       "title": "Vertical Nav - Clarity Design System"
     },
     {
@@ -1603,11 +1608,11 @@
       "title": "Vertical Nav - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/wizard/ai",
+      "url": "https://clarity.design/documentation/wizard",
       "title": "Wizard - Clarity Design System"
     },
     {
-      "url": "https://clarity.design/documentation/wizard",
+      "url": "https://clarity.design/documentation/wizard/ai",
       "title": "Wizard - Clarity Design System"
     },
     {

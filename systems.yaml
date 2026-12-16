@@ -5248,7 +5248,7 @@
   likely_spa: false
   etag: '"a35cd8661d0f2728c9c44c61e9b484aee072903ed9bb8d571918806046e62629"'
   last_modified: Fri, 18 Sep 2026 09:02:06 GMT
-  last_checked: '2026-11-15T15:09:46+00:00'
+  last_checked: '2026-12-16T03:04:52+00:00'
   consecutive_crawl_failures: 0
   unverified_resources: {}
   content_signals:
@@ -5280,7 +5280,7 @@
   content_signals: {}
   etag: W/"5ed7cd79-1f6"
   last_modified: Wed, 03 Jun 2020 16:19:05 GMT
-  last_checked: '2026-11-15T14:54:49+00:00'
+  last_checked: '2026-12-16T02:50:39+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   has_localized_docs: false
@@ -5306,9 +5306,9 @@
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  etag: W/"569661ebf6a6b818d0dcb6c15d9ec3a2"
+  etag: W/"573a03d601889af32553b50cb1e6db82"
   sitemap_url: https://design-system.pluralsight.com/sitemap.xml
-  last_checked: '2026-11-15T15:17:35+00:00'
+  last_checked: '2026-12-16T03:12:00+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   has_localized_docs: false
@@ -5429,9 +5429,9 @@
     license: MIT
     stars: 191
     last_pushed: '2025-01-15T11:41:06Z'
-  etag: W/"67879f81-437"
-  last_modified: Wed, 15 Jan 2025 11:44:01 GMT
-  last_checked: '2026-11-15T15:11:37+00:00'
+  etag: W/"67879f82-437"
+  last_modified: Wed, 15 Jan 2025 11:44:02 GMT
+  last_checked: '2026-12-16T03:06:54+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   has_localized_docs: false
@@ -5452,11 +5452,11 @@
   content_signals: {}
   github_meta:
     license: MIT
-    stars: 191
+    stars: 189
     last_pushed: '2025-01-15T11:41:06Z'
-  etag: W/"67879f82-437"
-  last_modified: Wed, 15 Jan 2025 11:44:02 GMT
-  last_checked: '2026-11-15T15:14:07+00:00'
+  etag: W/"67879f81-437"
+  last_modified: Wed, 15 Jan 2025 11:44:01 GMT
+  last_checked: '2026-12-16T03:09:06+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   has_localized_docs: false
@@ -5486,11 +5486,11 @@
     - React
   github_meta:
     license: NOASSERTION
-    stars: 3846
-    last_pushed: '2026-11-12T17:19:00Z'
-  etag: W/"6af5f51c-4951"
-  last_modified: Thu, 12 Nov 2026 17:19:24 GMT
-  last_checked: '2026-11-15T15:19:26+00:00'
+    stars: 3851
+    last_pushed: '2026-12-10T08:43:14Z'
+  etag: W/"6b12b256-4951"
+  last_modified: Fri, 04 Dec 2026 12:30:14 GMT
+  last_checked: '2026-12-16T03:14:34+00:00'
   likely_unmaintained: false
   content_signal_sources:
     frameworks:
@@ -5501,7 +5501,7 @@
   design_system: Patternfly Design System
   start_urls:
   - https://www.patternfly.org/
-  pages_indexed: 499
+  pages_indexed: 565
   resources:
     icons:
     - https://www.patternfly.org/components/icon
@@ -5591,14 +5591,12 @@
     last_pushed: '2026-07-01T18:35:53Z'
   etag: W/"2f184370921cf115ca2e8a6a550da741"
   last_modified: Thu, 22 Oct 2026 19:58:38 GMT
-  last_checked: '2026-11-15T15:35:31+00:00'
+  last_checked: '2026-12-16T03:31:28+00:00'
   likely_unmaintained: false
   consecutive_crawl_failures: 0
   unverified_resources:
     github:
-    - https://github.com/d3/d3-force
-    - https://github.com/dagrejs/dagre
-    - https://github.com/tgdwyer/WebCola
+    - https://github.com/dropbox/zxcvbn
     npm:
     - https://npmjs.com/package/rehype-unwrap-images
     - https://npmjs.com/package/rehype-external-links
@@ -5616,15 +5614,15 @@
     codemods: https://patternfly.org/releases/overview
     validation_loop: https://patternfly.org/releases/release-highlights
     frameworks:
-      React: https://patternfly.org/extensions/component-groups/tearsheet
+      React: https://patternfly.org/extensions/catalog-view/properties-side-panel
   thin_page_ratio: 0.95
   has_localized_docs: false
   sitemap_url: https://www.patternfly.org/sitemap.xml
   render_mode: spa
   npm_meta:
-    latest_version: 6.5.0
-    last_published: '2026-07-01T19:47:06.100Z'
-    weekly_downloads: 19521
+    latest_version: 8.7.0
+    last_published: '2026-10-15T19:09:03.153Z'
+    weekly_downloads: 68194
 - organization: REI
   design_system: Cedar
   start_urls:
@@ -5666,13 +5664,13 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: rendered fetch returned no content
-  consecutive_crawl_failures: 6
+  consecutive_crawl_failures: 7
   likely_spa: true
   unverified_resources: {}
   content_signals: {}
   etag: W/"5fbbe617-48c"
   last_modified: Mon, 23 Nov 2020 16:40:55 GMT
-  last_checked: '2026-11-15T15:23:36+00:00'
+  last_checked: '2026-12-16T03:19:10+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   has_localized_docs: false
@@ -5873,11 +5871,11 @@
   likely_spa: false
   github_meta:
     license: Apache-2.0
-    stars: 297
-    last_pushed: '2026-11-15T12:50:23Z'
+    stars: 271
+    last_pushed: '2026-05-23T11:19:42Z'
   etag: W/"6a118d65-75ad"
   last_modified: Sat, 23 May 2026 11:20:05 GMT
-  last_checked: '2026-11-15T15:37:55+00:00'
+  last_checked: '2026-12-16T03:33:22+00:00'
   consecutive_crawl_failures: 0
   unverified_resources: {}
   content_signals:
@@ -5909,11 +5907,11 @@
   content_signals: {}
   github_meta:
     license: Apache-2.0
-    stars: 3325
-    last_pushed: '2026-11-13T13:11:13Z'
-  etag: W/"6ae4be46-32bd"
-  last_modified: Fri, 30 Oct 2026 15:56:54 GMT
-  last_checked: '2026-11-15T15:40:01+00:00'
+    stars: 3337
+    last_pushed: '2026-11-18T15:03:35Z'
+  etag: W/"6b1a8a7f-32bd"
+  last_modified: Thu, 10 Dec 2026 11:18:23 GMT
+  last_checked: '2026-12-16T03:33:22+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 0.0
@@ -6578,7 +6576,7 @@
   content_signal_sources: {}
   thin_page_ratio: 1.0
   has_localized_docs: false
-  last_checked: '2026-11-15T15:47:48+00:00'
+  last_checked: '2026-12-16T03:37:10+00:00'
   etag: W/"63e3af78-306"
   last_modified: Wed, 08 Feb 2023 14:19:36 GMT
   resources:
@@ -6766,7 +6764,7 @@
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://brandfactory.telefonica.com/sitemap.xml
-  last_checked: '2026-11-15T15:50:13+00:00'
+  last_checked: '2026-12-16T03:39:33+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   has_localized_docs: false
@@ -6882,15 +6880,15 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: rendered fetch returned no content
-  consecutive_crawl_failures: 6
+  consecutive_crawl_failures: 7
   likely_spa: true
   unverified_resources: {}
   content_signals: {}
   content_signal_sources: {}
   thin_page_ratio: 1.0
   has_localized_docs: false
-  last_checked: '2026-11-15T15:52:14+00:00'
-  etag: W/"56da1f3be4241b6fea7d6441bd664c1c"
+  last_checked: '2026-12-16T03:41:13+00:00'
+  etag: W/"0084cbae04266859f08b9a76527435ce"
   sitemap_url: https://paste.twilio.design/sitemap.xml
   resources:
     storybook:
@@ -7131,8 +7129,8 @@
   npm_meta:
     latest_version: 1.7.2
     weekly_downloads: 1735517
-  etag: '"337393a8fcc027d6d8019eac6db8bd0b"'
-  last_checked: '2026-11-15T15:54:17+00:00'
+  etag: '"d579847627cdec6f38ee1b96f6fef27e"'
+  last_checked: '2026-12-16T03:44:00+00:00'
   likely_unmaintained: false
   consecutive_crawl_failures: 0
   unverified_resources: {}
@@ -7146,8 +7144,8 @@
       React: https://vercel.com/design/introduction
   thin_page_ratio: 0.0
   has_localized_docs: false
-  sitemap_url: https://vercel.com/sitemap.xml
-  sitemap_last_modified: '2026-11-15T15:05:40.565Z'
+  sitemap_url: https://vercel.com/crawled-sitemap.xml
+  sitemap_last_modified: '2026-12-16T03:07:32.063Z'
   render_mode: spa
 - organization: Vimeo
   design_system: Vimeo Design System
@@ -7156,13 +7154,13 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: rendered fetch returned no content
-  consecutive_crawl_failures: 6
+  consecutive_crawl_failures: 7
   likely_spa: true
   unverified_resources: {}
   content_signals: {}
   etag: W/"67194c2f-252"
   last_modified: Wed, 23 Oct 2024 19:19:11 GMT
-  last_checked: '2026-11-15T15:56:10+00:00'
+  last_checked: '2026-12-16T03:46:04+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   has_localized_docs: false
@@ -7170,7 +7168,7 @@
   design_system: Clarity Design System
   start_urls:
   - https://clarity.design/
-  pages_indexed: 377
+  pages_indexed: 378
   resources:
     storybook:
     - https://storybook.clarity.design
@@ -7243,6 +7241,7 @@
   likely_spa: false
   unverified_resources:
     github:
+    - https://github.com/ngx-translate/core
     - https://github.com/dw5/Metropolis
   content_signals:
     frameworks:
@@ -7251,23 +7250,23 @@
     dark_mode: true
     tokens_format: DTCG
     deprecation_policy: true
-  etag: W/"66751c0963f857f29d76fb3aa08139d4-ssl"
+  etag: W/"a40a956faa631b3434272c97786a6f6c-ssl"
   sitemap_url: https://clarity.design/sitemap.xml
-  last_checked: '2026-11-15T16:17:46+00:00'
+  last_checked: '2026-12-16T04:09:05+00:00'
   likely_unmaintained: false
   content_signal_sources:
     frameworks:
       Angular: https://clarity.design/
       React: https://clarity.design/documentation/advanced-wizard
-    dark_mode: https://clarity.design/pages/update-to-v17
+    dark_mode: https://clarity.design/documentation/color
     tokens_format: https://clarity.design/pages/update-to-v16
     deprecation_policy: https://clarity.design/pages/support-policies
   has_localized_docs: false
   render_mode: spa
   github_meta:
     license: NOASSERTION
-    stars: 435
-    last_pushed: '2026-11-13T16:17:36Z'
+    stars: 437
+    last_pushed: '2026-12-15T16:45:45Z'
 - organization: Volvo Cars Web Design System
   design_system: Volvo
   start_urls:
@@ -7299,7 +7298,7 @@
     - React
   etag: W/"694587fe-1a6"
   last_modified: Fri, 19 Dec 2025 17:14:38 GMT
-  last_checked: '2026-11-15T16:00:01+00:00'
+  last_checked: '2026-12-16T03:48:06+00:00'
   likely_unmaintained: false
   content_signal_sources:
     frameworks:
@@ -7504,7 +7503,7 @@
   likely_spa: false
   etag: W/"894a4ed45277c0c46407ab287117e42f"
   last_modified: Fri, 13 Nov 2026 11:16:32 GMT
-  last_checked: '2026-11-15T16:15:00+00:00'
+  last_checked: '2026-12-16T04:10:25+00:00'
   consecutive_crawl_failures: 0
   unverified_resources: {}
   content_signals: {}
@@ -7871,7 +7870,7 @@
   content_signal_sources: {}
   thin_page_ratio: 1.0
   has_localized_docs: false
-  last_checked: '2026-11-15T16:17:08+00:00'
+  last_checked: '2026-12-16T04:10:56+00:00'
   etag: '"1177a2be87f95f011a654cbe51731173"'
   sitemap_url: https://tremor.so/sitemap.xml
   sitemap_last_modified: '2025-12-12T13:54:09.689Z'
@@ -8285,7 +8284,7 @@
   content_signal_sources: {}
   thin_page_ratio: 0.0
   has_localized_docs: false
-  last_checked: '2026-11-15T16:19:40+00:00'
+  last_checked: '2026-12-16T04:12:44+00:00'
   etag: '"7327e46f81916f82a2cb24b0755c24875e15fe45f21385f10ac9ee05320314c0"'
   last_modified: Sun, 21 Jun 2026 19:34:11 GMT
   render_mode: spa
@@ -8371,7 +8370,7 @@
   content_signal_sources: {}
   thin_page_ratio: -1.0
   has_localized_docs: false
-  last_checked: '2026-11-15T16:22:10+00:00'
+  last_checked: '2026-12-16T04:15:04+00:00'
   sitemap_url: https://csskitsune.com/sitemap.xml
   resources:
     agent_instructions:
