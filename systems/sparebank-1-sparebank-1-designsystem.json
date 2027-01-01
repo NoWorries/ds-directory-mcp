@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-31T12:03:54+00:00",
+  "generated_at": "2027-01-01T13:04:19+00:00",
   "id": "sparebank-1-sparebank-1-designsystem",
   "organization": "SpareBank 1",
   "design_system": "SpareBank 1 Designsystem",
@@ -13,13 +13,21 @@
   "coverage_status": "partial",
   "hit_max_pages": false,
   "likely_spa": false,
-  "last_checked": "2026-12-01T22:08:07+00:00",
-  "last_modified": "Tue, 01 Dec 2026 21:11:08 GMT",
+  "last_checked": "2027-01-01T12:21:50+00:00",
+  "last_modified": "Thu, 10 Dec 2026 14:01:15 GMT",
   "sitemap_last_modified": null,
-  "resources": {},
+  "resources": {
+    "github": [
+      "https://github.com/SpareBank1/designsystem"
+    ]
+  },
   "unverified_resources": {},
   "content_signals": {},
-  "github_meta": null,
+  "github_meta": {
+    "license": "MIT",
+    "stars": 116,
+    "last_pushed": "2026-12-31T18:42:27Z"
+  },
   "npm_meta": null,
   "indexed_pages": [
     {

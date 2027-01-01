@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-31T12:03:54+00:00",
+  "generated_at": "2027-01-01T13:04:19+00:00",
   "id": "semi-design",
   "organization": null,
   "design_system": "Semi Design",
@@ -13,17 +13,17 @@
   "coverage_status": "full",
   "hit_max_pages": false,
   "likely_spa": false,
-  "last_checked": "2026-12-01T22:04:04+00:00",
+  "last_checked": "2027-01-01T12:16:10+00:00",
   "last_modified": null,
-  "sitemap_last_modified": "2026-11-23T06:49:47.382Z",
+  "sitemap_last_modified": "2026-12-23T06:46:41.142Z",
   "resources": {
     "github": [
       "https://github.com/YannLynn/semi-ai-chat-demo"
     ],
     "figma": [
-      "https://figma.com/community/file/1509783980598707066/semi-design-library",
       "https://figma.com/design/81rCf36kFTcxedsGgAibzd/Semi-Design--Base-",
       "https://figma.com/file/TlLeWouyImYUexTmhdLiIn/D2C-Getting-Start-Demo%EF%BC%88Figma-Community%EF%BC%89",
+      "https://figma.com/community/file/1509783980598707066/semi-design-library",
       "https://figma.com/file/TlLeWouyImYUexTmhdLiIn/D2C-Getting-Start-Demo"
     ],
     "mcp": [
@@ -38,14 +38,14 @@
   },
   "unverified_resources": {
     "github": [
-      "https://github.com/clauderic/dnd-kit",
-      "https://github.com/bvaughn/react-virtualized",
       "https://github.com/clauderic/react-sortable-hoc",
-      "https://github.com/CassetteRocks/react-infinite-scroller",
-      "https://github.com/stipsan/scroll-into-view-if-needed",
-      "https://github.com/airbnb/lottie-web",
       "https://github.com/microsoft/vscode",
-      "https://github.com/yiminghe/async-validator"
+      "https://github.com/stipsan/scroll-into-view-if-needed",
+      "https://github.com/clauderic/dnd-kit",
+      "https://github.com/CassetteRocks/react-infinite-scroller",
+      "https://github.com/airbnb/lottie-web",
+      "https://github.com/yiminghe/async-validator",
+      "https://github.com/bvaughn/react-virtualized"
     ],
     "npm": [
       "https://npmjs.com/package/reset-css"
@@ -64,9 +64,9 @@
     "last_pushed": "2025-11-12T09:26:27Z"
   },
   "npm_meta": {
-    "latest_version": "2.105.2",
-    "last_published": "2026-11-24T03:58:08.591Z",
-    "weekly_downloads": 2373
+    "latest_version": "2.106.0",
+    "last_published": "2026-12-22T11:11:41.502Z",
+    "weekly_downloads": 5123
   },
   "indexed_pages": [
     {

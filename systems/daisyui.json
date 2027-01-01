@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-31T12:03:54+00:00",
+  "generated_at": "2027-01-01T13:04:19+00:00",
   "id": "daisyui",
   "organization": null,
   "design_system": "daisyUI",
@@ -9,41 +9,35 @@
     "https://daisyui.com/"
   ],
   "detail_url": "/systems/daisyui",
-  "pages_indexed": 300,
+  "pages_indexed": 449,
   "coverage_status": "partial",
   "hit_max_pages": true,
   "likely_spa": false,
-  "last_checked": "2026-09-28T10:43:31+00:00",
-  "last_modified": "Fri, 25 Sep 2026 21:49:52 GMT",
+  "last_checked": "2027-01-01T12:50:14+00:00",
+  "last_modified": "Thu, 10 Dec 2026 20:23:28 GMT",
   "sitemap_last_modified": null,
   "resources": {
     "github": [
-      "https://github.com/ameinhardt/unocss-preset-daisy",
-      "https://github.com/saadeghi/daisyui",
-      "https://github.com/daisyui/v4-themes-for-v5"
-    ],
-    "figma": [
-      "https://figma.com/community/file/1417577350704829934"
+      "https://github.com/saadeghi/daisyui"
     ],
     "markdown_docs": [
-      "https://github.com/saadeghi/daisyui/blob/master/.github/CONTRIBUTING.md"
-    ],
-    "mcp": [
-      "https://docs.x.ai/build/features/mcp-servers"
+      "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/skill/skill-filesystem/README.md",
+      "https://github.com/saadeghi/daisyui/blob/master/.github/CONTRIBUTING.md",
+      "https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/mcp/mcp-client/README.md"
     ],
     "skills": [
-      "https://daisyui.com/docs/skill/codex",
-      "https://daisyui.com/docs/skill/grok",
-      "https://daisyui.com/skills/daisyui-charts",
-      "https://daisyui.com/docs/skill/claude-code",
-      "https://daisyui.com/docs/skill/antigravity",
-      "https://daisyui.com/docs/skill/copilot",
-      "https://daisyui.com/SKILL.md",
-      "https://daisyui.com/docs/skill/cursor",
-      "https://daisyui.com/skills/daisyui",
       "https://daisyui.com/skills/daisyui-dashboard",
-      "https://raw.githubusercontent.com/saadeghi/daisyui/refs/heads/master/packages/docs/src/routes/(routes)/docs/skill/+page.md",
-      "https://daisyui.com/docs/skill/opencode"
+      "https://daisyui.com/docs/skill/pi",
+      "https://raw.githubusercontent.com/saadeghi/daisyui/refs/heads/master/packages/docs/src/routes/(routes)/docs/skill/deepseek/+page.md",
+      "https://daisyui.com/skills/daisyui-charts",
+      "https://daisyui.com/docs/skill/copilot",
+      "https://daisyui.com/docs/skill/deepseek",
+      "https://daisyui.com/docs/skill/antigravity",
+      "https://daisyui.com/docs/skill/codex",
+      "https://daisyui.com/docs/skill/claude-code",
+      "https://daisyui.com/docs/skill/amp",
+      "https://daisyui.com/docs/skill/opencode",
+      "https://daisyui.com/SKILL.md"
     ],
     "agent_instructions": [
       "https://daisyui.com/llms.txt"
@@ -54,68 +48,26 @@
   },
   "unverified_resources": {
     "github": [
-      "https://github.com/wind-press/windpress",
-      "https://github.com/getzola/zola",
-      "https://github.com/lit/lit",
-      "https://github.com/angular/angular",
-      "https://github.com/oven-sh/bun",
-      "https://github.com/withastro/astro",
-      "https://github.com/facebook/react",
-      "https://github.com/electron/electron",
-      "https://github.com/DioxusLabs/dioxus",
-      "https://github.com/saadeghi/theme-change",
-      "https://github.com/vitejs/vite",
-      "https://github.com/tailwindlabs/tailwindcss",
-      "https://github.com/django/django",
-      "https://github.com/emberjs/ember.js",
-      "https://github.com/unocss/unocss",
-      "https://github.com/denoland/fresh",
-      "https://github.com/yewstack/yew",
-      "https://github.com/elysiajs/elysia",
-      "https://github.com/vercel/next.js",
-      "https://github.com/bigskysoftware/htmx",
-      "https://github.com/web-infra-dev/rsbuild",
-      "https://github.com/solidjs/solid",
-      "https://github.com/vuejs/core",
-      "https://github.com/nuxt/nuxt",
-      "https://github.com/11ty/eleventy",
-      "https://github.com/rails/rails",
-      "https://github.com/sveltejs/kit",
-      "https://github.com/tailwindlabs/tailwindcss-forms",
-      "https://github.com/wakujs/waku",
-      "https://github.com/solidjs/solid-start",
-      "https://github.com/laravel/laravel",
-      "https://github.com/postcss/postcss",
-      "https://github.com/remix-run/react-router",
-      "https://github.com/BuilderIO/qwik",
-      "https://github.com/phoenixframework/phoenix",
-      "https://github.com/rails/tailwindcss-rails",
-      "https://github.com/WordPress/WordPress",
-      "https://github.com/preactjs/preact",
-      "https://github.com/vikejs/vike",
-      "https://github.com/tailwindlabs/tailwindcss-typography"
+      "https://github.com/hotwired/stimulus",
+      "https://github.com/saadeghi/theme-change"
     ]
   },
   "content_signals": {
     "dark_mode": true,
-    "cli_scaffolding": true,
     "frameworks": [
       "Vue",
-      "React",
-      "Web Components",
-      "Angular",
-      "Svelte"
+      "React"
     ]
   },
   "github_meta": {
     "license": "MIT",
-    "stars": 43,
-    "last_pushed": "2025-06-01T09:04:31Z"
+    "stars": 43314,
+    "last_pushed": "2026-12-10T20:23:00Z"
   },
   "npm_meta": {
-    "latest_version": "5.7.46",
-    "last_published": "2026-09-24T19:49:25.154Z",
-    "weekly_downloads": 1140178
+    "latest_version": "5.8.3",
+    "last_published": "2026-11-26T11:29:43.114Z",
+    "weekly_downloads": 1969603
   },
   "indexed_pages": [
     {
@@ -127,8 +79,24 @@
       "title": "Add daisyUI agent plugin — daisyUI Tailwind CSS Component UI Library"
     },
     {
+      "url": "https://daisyui.com/docs/mcp/amp",
+      "title": "Add daisyUI MCP to Amp — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/docs/mcp/deepseek",
+      "title": "Add daisyUI MCP to DeepSeek Harness — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/docs/mcp/pi",
+      "title": "Add daisyUI MCP to Pi — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
       "url": "https://daisyui.com/docs/mcp",
       "title": "Add daisyUI MCP to your coding tool — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/docs/skill/deepseek",
+      "title": "Add daisyUI skill to DeepSeek Harness — daisyUI Tailwind CSS Component UI Library"
     },
     {
       "url": "https://daisyui.com/docs/skill",
@@ -213,6 +181,186 @@
     {
       "url": "https://daisyui.com/store/blink",
       "title": "Blink template – daisyUI and Tailwind CSS templates"
+    },
+    {
+      "url": "https://daisyui.com/alternative/bootstrap",
+      "title": "Bootstrap alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-bulma",
+      "title": "Bootstrap vs Bulma - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-chakra",
+      "title": "Bootstrap vs Chakra UI - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-daisyui",
+      "title": "Bootstrap vs daisyUI - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-flowbite",
+      "title": "Bootstrap vs Flowbite - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-flux",
+      "title": "Bootstrap vs Flux - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-heroui",
+      "title": "Bootstrap vs HeroUI - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-hyperui",
+      "title": "Bootstrap vs HyperUI - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-merakiui",
+      "title": "Bootstrap vs Meraki UI - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-mui",
+      "title": "Bootstrap vs MUI - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-nuxtui",
+      "title": "Bootstrap vs NuxtUI - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-preline",
+      "title": "Bootstrap vs Preline UI - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-radix",
+      "title": "Bootstrap vs Radix - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-shadcn",
+      "title": "Bootstrap vs shadcn/ui - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-tailwindplus",
+      "title": "Bootstrap vs Tailwind Plus - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bootstrap-vs-tailwindui",
+      "title": "Bootstrap vs Tailwind UI - daisyUI is a Bootstrap alternative"
+    },
+    {
+      "url": "https://daisyui.com/alternative/bulma",
+      "title": "Bulma alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/compare/bulma-vs-chakra",
+      "title": "Bulma vs Chakra UI - daisyUI is a Bulma alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bulma-vs-daisyui",
+      "title": "Bulma vs daisyUI - daisyUI is a Bulma alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bulma-vs-flowbite",
+      "title": "Bulma vs Flowbite - daisyUI is a Bulma alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bulma-vs-flux",
+      "title": "Bulma vs Flux - daisyUI is a Bulma alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bulma-vs-heroui",
+      "title": "Bulma vs HeroUI - daisyUI is a Bulma alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bulma-vs-hyperui",
+      "title": "Bulma vs HyperUI - daisyUI is a Bulma alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bulma-vs-merakiui",
+      "title": "Bulma vs Meraki UI - daisyUI is a Bulma alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bulma-vs-mui",
+      "title": "Bulma vs MUI - daisyUI is a Bulma alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bulma-vs-nuxtui",
+      "title": "Bulma vs NuxtUI - daisyUI is a Bulma alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bulma-vs-preline",
+      "title": "Bulma vs Preline UI - daisyUI is a Bulma alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bulma-vs-radix",
+      "title": "Bulma vs Radix - daisyUI is a Bulma alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bulma-vs-shadcn",
+      "title": "Bulma vs shadcn/ui - daisyUI is a Bulma alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bulma-vs-tailwindplus",
+      "title": "Bulma vs Tailwind Plus - daisyUI is a Bulma alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/bulma-vs-tailwindui",
+      "title": "Bulma vs Tailwind UI - daisyUI is a Bulma alternative"
+    },
+    {
+      "url": "https://daisyui.com/alternative/chakra",
+      "title": "Chakra UI alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/compare/chakra-vs-daisyui",
+      "title": "Chakra UI vs daisyUI - daisyUI is a Chakra UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/chakra-vs-flowbite",
+      "title": "Chakra UI vs Flowbite - daisyUI is a Chakra UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/chakra-vs-flux",
+      "title": "Chakra UI vs Flux - daisyUI is a Chakra UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/chakra-vs-heroui",
+      "title": "Chakra UI vs HeroUI - daisyUI is a Chakra UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/chakra-vs-hyperui",
+      "title": "Chakra UI vs HyperUI - daisyUI is a Chakra UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/chakra-vs-merakiui",
+      "title": "Chakra UI vs Meraki UI - daisyUI is a Chakra UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/chakra-vs-mui",
+      "title": "Chakra UI vs MUI - daisyUI is a Chakra UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/chakra-vs-nuxtui",
+      "title": "Chakra UI vs NuxtUI - daisyUI is a Chakra UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/chakra-vs-preline",
+      "title": "Chakra UI vs Preline UI - daisyUI is a Chakra UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/chakra-vs-radix",
+      "title": "Chakra UI vs Radix - daisyUI is a Chakra UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/chakra-vs-shadcn",
+      "title": "Chakra UI vs shadcn/ui - daisyUI is a Chakra UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/chakra-vs-tailwindplus",
+      "title": "Chakra UI vs Tailwind Plus - daisyUI is a Chakra UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/chakra-vs-tailwindui",
+      "title": "Chakra UI vs Tailwind UI - daisyUI is a Chakra UI alternative"
     },
     {
       "url": "https://daisyui.com/docs/editor/chatgpt",
@@ -443,6 +591,50 @@
       "title": "daisyUI themes for Tailwind CSS — daisyUI Tailwind CSS Component UI Library"
     },
     {
+      "url": "https://daisyui.com/compare/daisyui-vs-flowbite",
+      "title": "daisyUI vs Flowbite - daisyUI is a daisyUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/daisyui-vs-flux",
+      "title": "daisyUI vs Flux - daisyUI is a daisyUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/daisyui-vs-heroui",
+      "title": "daisyUI vs HeroUI - daisyUI is a daisyUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/daisyui-vs-hyperui",
+      "title": "daisyUI vs HyperUI - daisyUI is a daisyUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/daisyui-vs-merakiui",
+      "title": "daisyUI vs Meraki UI - daisyUI is a daisyUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/daisyui-vs-mui",
+      "title": "daisyUI vs MUI - daisyUI is a daisyUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/daisyui-vs-nuxtui",
+      "title": "daisyUI vs NuxtUI - daisyUI is a daisyUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/daisyui-vs-preline",
+      "title": "daisyUI vs Preline UI - daisyUI is a daisyUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/daisyui-vs-radix",
+      "title": "daisyUI vs Radix - daisyUI is a daisyUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/daisyui-vs-shadcn",
+      "title": "daisyUI vs shadcn/ui - daisyUI is a daisyUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/daisyui-vs-tailwindplus",
+      "title": "daisyUI vs Tailwind Plus - daisyUI is a daisyUI alternative"
+    },
+    {
       "url": "https://daisyui.com/compare/daisyui-vs-tailwindui",
       "title": "daisyUI vs Tailwind UI - daisyUI is a daisyUI alternative"
     },
@@ -495,6 +687,98 @@
       "title": "FAQ — daisyUI Tailwind CSS Component UI Library"
     },
     {
+      "url": "https://daisyui.com/alternative/flowbite",
+      "title": "Flowbite alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/compare/flowbite-vs-flux",
+      "title": "Flowbite vs Flux - daisyUI is a Flowbite alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flowbite-vs-heroui",
+      "title": "Flowbite vs HeroUI - daisyUI is a Flowbite alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flowbite-vs-hyperui",
+      "title": "Flowbite vs HyperUI - daisyUI is a Flowbite alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flowbite-vs-merakiui",
+      "title": "Flowbite vs Meraki UI - daisyUI is a Flowbite alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flowbite-vs-mui",
+      "title": "Flowbite vs MUI - daisyUI is a Flowbite alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flowbite-vs-nuxtui",
+      "title": "Flowbite vs NuxtUI - daisyUI is a Flowbite alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flowbite-vs-preline",
+      "title": "Flowbite vs Preline UI - daisyUI is a Flowbite alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flowbite-vs-radix",
+      "title": "Flowbite vs Radix - daisyUI is a Flowbite alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flowbite-vs-shadcn",
+      "title": "Flowbite vs shadcn/ui - daisyUI is a Flowbite alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flowbite-vs-tailwindplus",
+      "title": "Flowbite vs Tailwind Plus - daisyUI is a Flowbite alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flowbite-vs-tailwindui",
+      "title": "Flowbite vs Tailwind UI - daisyUI is a Flowbite alternative"
+    },
+    {
+      "url": "https://daisyui.com/alternative/flux",
+      "title": "Flux alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/compare/flux-vs-heroui",
+      "title": "Flux vs HeroUI - daisyUI is a Flux alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flux-vs-hyperui",
+      "title": "Flux vs HyperUI - daisyUI is a Flux alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flux-vs-merakiui",
+      "title": "Flux vs Meraki UI - daisyUI is a Flux alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flux-vs-mui",
+      "title": "Flux vs MUI - daisyUI is a Flux alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flux-vs-nuxtui",
+      "title": "Flux vs NuxtUI - daisyUI is a Flux alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flux-vs-preline",
+      "title": "Flux vs Preline UI - daisyUI is a Flux alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flux-vs-radix",
+      "title": "Flux vs Radix - daisyUI is a Flux alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flux-vs-shadcn",
+      "title": "Flux vs shadcn/ui - daisyUI is a Flux alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flux-vs-tailwindplus",
+      "title": "Flux vs Tailwind Plus - daisyUI is a Flux alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/flux-vs-tailwindui",
+      "title": "Flux vs Tailwind UI - daisyUI is a Flux alternative"
+    },
+    {
       "url": "https://daisyui.com/docs/editor/gemini",
       "title": "Gemini setup for daisyUI — daisyUI Tailwind CSS Component UI Library"
     },
@@ -523,8 +807,76 @@
       "title": "Grok setup for daisyUI — daisyUI Tailwind CSS Component UI Library"
     },
     {
+      "url": "https://daisyui.com/alternative/heroui",
+      "title": "HeroUI alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/compare/heroui-vs-hyperui",
+      "title": "HeroUI vs HyperUI - daisyUI is a HeroUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/heroui-vs-merakiui",
+      "title": "HeroUI vs Meraki UI - daisyUI is a HeroUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/heroui-vs-mui",
+      "title": "HeroUI vs MUI - daisyUI is a HeroUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/heroui-vs-nuxtui",
+      "title": "HeroUI vs NuxtUI - daisyUI is a HeroUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/heroui-vs-preline",
+      "title": "HeroUI vs Preline UI - daisyUI is a HeroUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/heroui-vs-radix",
+      "title": "HeroUI vs Radix - daisyUI is a HeroUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/heroui-vs-shadcn",
+      "title": "HeroUI vs shadcn/ui - daisyUI is a HeroUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/heroui-vs-tailwindplus",
+      "title": "HeroUI vs Tailwind Plus - daisyUI is a HeroUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/heroui-vs-tailwindui",
+      "title": "HeroUI vs Tailwind UI - daisyUI is a HeroUI alternative"
+    },
+    {
       "url": "https://daisyui.com/blueprint/workflow",
       "title": "How Blueprint MCP Works — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/docs/skill/amp",
+      "title": "How to add daisyUI skill to Amp — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/docs/skill/antigravity",
+      "title": "How to add daisyUI skill to Antigravity — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/docs/skill/claude-code",
+      "title": "How to add daisyUI skill to Claude Code — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/docs/skill/codex",
+      "title": "How to add daisyUI skill to Codex — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/docs/skill/opencode",
+      "title": "How to add daisyUI skill to OpenCode — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/docs/skill/pi",
+      "title": "How to add daisyUI skill to Pi — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/docs/skill/copilot",
+      "title": "How to add daisyUI skill to VSCode Copilot — daisyUI Tailwind CSS Component UI Library"
     },
     {
       "url": "https://daisyui.com/docs/skill/grok",
@@ -559,6 +911,46 @@
       "title": "HTMX UI library"
     },
     {
+      "url": "https://daisyui.com/alternative/hyperui",
+      "title": "HyperUI alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/compare/hyperui-vs-merakiui",
+      "title": "HyperUI vs Meraki UI - daisyUI is a HyperUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/hyperui-vs-mui",
+      "title": "HyperUI vs MUI - daisyUI is a HyperUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/hyperui-vs-nuxtui",
+      "title": "HyperUI vs NuxtUI - daisyUI is a HyperUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/hyperui-vs-preline",
+      "title": "HyperUI vs Preline UI - daisyUI is a HyperUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/hyperui-vs-radix",
+      "title": "HyperUI vs Radix - daisyUI is a HyperUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/hyperui-vs-shadcn",
+      "title": "HyperUI vs shadcn/ui - daisyUI is a HyperUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/hyperui-vs-tailwindplus",
+      "title": "HyperUI vs Tailwind Plus - daisyUI is a HyperUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/hyperui-vs-tailwindui",
+      "title": "HyperUI vs Tailwind UI - daisyUI is a HyperUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/blueprint/amp",
+      "title": "Install Blueprint MCP for Amp — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
       "url": "https://daisyui.com/blueprint/antigravity",
       "title": "Install Blueprint MCP for Antigravity — daisyUI Tailwind CSS Component UI Library"
     },
@@ -583,6 +975,10 @@
       "title": "Install Blueprint MCP for Cursor — daisyUI Tailwind CSS Component UI Library"
     },
     {
+      "url": "https://daisyui.com/blueprint/deepseek",
+      "title": "Install Blueprint MCP for DeepSeek Harness — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
       "url": "https://daisyui.com/blueprint/grok",
       "title": "Install Blueprint MCP for Grok Build — daisyUI Tailwind CSS Component UI Library"
     },
@@ -593,6 +989,10 @@
     {
       "url": "https://daisyui.com/blueprint/opencode",
       "title": "Install Blueprint MCP for OpenCode — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/blueprint/pi",
+      "title": "Install Blueprint MCP for Pi — daisyUI Tailwind CSS Component UI Library"
     },
     {
       "url": "https://daisyui.com/blueprint/vscode",
@@ -775,12 +1175,72 @@
       "title": "LLM UI generation"
     },
     {
+      "url": "https://daisyui.com/alternative/merakiui",
+      "title": "Meraki UI alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/compare/merakiui-vs-mui",
+      "title": "Meraki UI vs MUI - daisyUI is a Meraki UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/merakiui-vs-nuxtui",
+      "title": "Meraki UI vs NuxtUI - daisyUI is a Meraki UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/merakiui-vs-preline",
+      "title": "Meraki UI vs Preline UI - daisyUI is a Meraki UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/merakiui-vs-radix",
+      "title": "Meraki UI vs Radix - daisyUI is a Meraki UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/merakiui-vs-shadcn",
+      "title": "Meraki UI vs shadcn/ui - daisyUI is a Meraki UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/merakiui-vs-tailwindplus",
+      "title": "Meraki UI vs Tailwind Plus - daisyUI is a Meraki UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/merakiui-vs-tailwindui",
+      "title": "Meraki UI vs Tailwind UI - daisyUI is a Meraki UI alternative"
+    },
+    {
       "url": "https://daisyui.com/component-library/minimal-css-framework",
       "title": "Minimal CSS framework"
     },
     {
       "url": "https://daisyui.com/store/mobile-app-landingpage",
       "title": "Mobile app landing page – daisyUI and Tailwind CSS templates"
+    },
+    {
+      "url": "https://daisyui.com/alternative/mui",
+      "title": "MUI alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/compare/mui-vs-nuxtui",
+      "title": "MUI vs NuxtUI - daisyUI is a MUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/mui-vs-preline",
+      "title": "MUI vs Preline UI - daisyUI is a MUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/mui-vs-radix",
+      "title": "MUI vs Radix - daisyUI is a MUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/mui-vs-shadcn",
+      "title": "MUI vs shadcn/ui - daisyUI is a MUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/mui-vs-tailwindplus",
+      "title": "MUI vs Tailwind Plus - daisyUI is a MUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/mui-vs-tailwindui",
+      "title": "MUI vs Tailwind UI - daisyUI is a MUI alternative"
     },
     {
       "url": "https://daisyui.com/nextjs-component-library",
@@ -811,6 +1271,30 @@
       "title": "Nuxt UI library"
     },
     {
+      "url": "https://daisyui.com/alternative/nuxtui",
+      "title": "NuxtUI alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/compare/nuxtui-vs-preline",
+      "title": "NuxtUI vs Preline UI - daisyUI is a NuxtUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/nuxtui-vs-radix",
+      "title": "NuxtUI vs Radix - daisyUI is a NuxtUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/nuxtui-vs-shadcn",
+      "title": "NuxtUI vs shadcn/ui - daisyUI is a NuxtUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/nuxtui-vs-tailwindplus",
+      "title": "NuxtUI vs Tailwind Plus - daisyUI is a NuxtUI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/nuxtui-vs-tailwindui",
+      "title": "NuxtUI vs Tailwind UI - daisyUI is a NuxtUI alternative"
+    },
+    {
       "url": "https://daisyui.com/store/daisyui-figma-library",
       "title": "Official daisyUI Figma Library – daisyUI and Tailwind CSS templates"
     },
@@ -821,6 +1305,26 @@
     {
       "url": "https://daisyui.com/store/online-store",
       "title": "Online Store template 2.0 – daisyUI and Tailwind CSS templates"
+    },
+    {
+      "url": "https://daisyui.com/alternative/preline",
+      "title": "Preline UI alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/compare/preline-vs-radix",
+      "title": "Preline UI vs Radix - daisyUI is a Preline UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/preline-vs-shadcn",
+      "title": "Preline UI vs shadcn/ui - daisyUI is a Preline UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/preline-vs-tailwindplus",
+      "title": "Preline UI vs Tailwind Plus - daisyUI is a Preline UI alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/preline-vs-tailwindui",
+      "title": "Preline UI vs Tailwind UI - daisyUI is a Preline UI alternative"
     },
     {
       "url": "https://daisyui.com/ai/prompt-to-ui",
@@ -837,6 +1341,22 @@
     {
       "url": "https://daisyui.com/qwik-ui-library",
       "title": "Qwik UI library"
+    },
+    {
+      "url": "https://daisyui.com/alternative/radix",
+      "title": "Radix alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/compare/radix-vs-shadcn",
+      "title": "Radix vs shadcn/ui - daisyUI is a Radix alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/radix-vs-tailwindplus",
+      "title": "Radix vs Tailwind Plus - daisyUI is a Radix alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/radix-vs-tailwindui",
+      "title": "Radix vs Tailwind UI - daisyUI is a Radix alternative"
     },
     {
       "url": "https://daisyui.com/react-component-library",
@@ -877,6 +1397,18 @@
     {
       "url": "https://daisyui.com/blueprint/figma",
       "title": "Setup Figma API for Blueprint MCP — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/alternative/shadcn",
+      "title": "shadcn/ui alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/compare/shadcn-vs-tailwindplus",
+      "title": "shadcn/ui vs Tailwind Plus - daisyUI is a shadcn/ui alternative"
+    },
+    {
+      "url": "https://daisyui.com/compare/shadcn-vs-tailwindui",
+      "title": "shadcn/ui vs Tailwind UI - daisyUI is a shadcn/ui alternative"
     },
     {
       "url": "https://daisyui.com/solid-component-library",
@@ -1103,6 +1635,14 @@
       "title": "Tailwind Phone mockup Component – daisyUI"
     },
     {
+      "url": "https://daisyui.com/alternative/tailwindplus",
+      "title": "Tailwind Plus alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/compare/tailwindplus-vs-tailwindui",
+      "title": "Tailwind Plus vs Tailwind UI - daisyUI is a Tailwind Plus alternative"
+    },
+    {
       "url": "https://daisyui.com/components/progress",
       "title": "Tailwind Progress Component – daisyUI"
     },
@@ -1191,6 +1731,10 @@
       "title": "Tailwind Tooltip Component – daisyUI"
     },
     {
+      "url": "https://daisyui.com/alternative/tailwindui",
+      "title": "Tailwind UI alternative in 2026 — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
       "url": "https://daisyui.com/tailwind-css/ui-components",
       "title": "Tailwind UI components"
     },
@@ -1265,6 +1809,10 @@
     {
       "url": "https://daisyui.com/docs/install/htmx",
       "title": "Use daisyUI with HTMX — daisyUI Tailwind CSS Component UI Library"
+    },
+    {
+      "url": "https://daisyui.com/docs/install/stimulus",
+      "title": "Use daisyUI with Stimulus — daisyUI Tailwind CSS Component UI Library"
     },
     {
       "url": "https://daisyui.com/docs/install/cli",

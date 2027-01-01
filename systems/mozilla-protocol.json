@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-31T12:03:54+00:00",
+  "generated_at": "2027-01-01T13:04:19+00:00",
   "id": "mozilla-protocol",
   "organization": "Mozilla",
   "design_system": "Protocol",
@@ -10,16 +10,16 @@
   ],
   "detail_url": "/systems/mozilla-protocol",
   "pages_indexed": 154,
-  "coverage_status": "full",
-  "hit_max_pages": false,
+  "coverage_status": "partial",
+  "hit_max_pages": true,
   "likely_spa": false,
-  "last_checked": "2026-12-03T03:53:32+00:00",
+  "last_checked": "2027-01-01T11:45:52+00:00",
   "last_modified": null,
   "sitemap_last_modified": null,
   "resources": {
     "github": [
-      "https://github.com/mozilla/protocol-tokens",
-      "https://github.com/mozilla/protocol"
+      "https://github.com/mozilla/protocol",
+      "https://github.com/mozilla/protocol-tokens"
     ],
     "npm": [
       "https://npmjs.com/package/@mozilla-protocol/tokens",
@@ -28,28 +28,28 @@
   },
   "unverified_resources": {
     "github": [
-      "https://help.github.com/articles/creating-a-pull-request-from-a-fork",
+      "https://help.github.com/articles/cloning-a-repository",
       "https://help.github.com/articles/creating-and-deleting-branches-within-your-repository",
-      "https://help.github.com/articles/set-up-git",
       "https://help.github.com/articles/pushing-to-a-remote",
-      "https://help.github.com/articles/editing-files-in-another-users-repository",
       "https://help.github.com/articles/fork-a-repo",
-      "https://help.github.com/articles/cloning-a-repository"
+      "https://help.github.com/articles/set-up-git",
+      "https://help.github.com/articles/creating-a-pull-request-from-a-fork",
+      "https://help.github.com/articles/editing-files-in-another-users-repository"
     ]
   },
   "content_signals": {
-    "dark_mode": true,
-    "validation_loop": true
+    "validation_loop": true,
+    "dark_mode": true
   },
   "github_meta": {
     "license": "MPL-2.0",
-    "stars": 29,
-    "last_pushed": "2026-04-02T06:45:49Z"
+    "stars": 304,
+    "last_pushed": "2026-12-31T07:59:29Z"
   },
   "npm_meta": {
     "latest_version": "7.0.0",
     "last_published": "2025-08-26T22:32:12.156Z",
-    "weekly_downloads": 374
+    "weekly_downloads": 419
   },
   "indexed_pages": [
     {

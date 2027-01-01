@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-31T12:03:54+00:00",
+  "generated_at": "2027-01-01T13:04:19+00:00",
   "id": "chakra-team-ark-ui",
   "organization": "Chakra team",
   "design_system": "Ark UI",
@@ -9,11 +9,11 @@
     "https://ark-ui.com/"
   ],
   "detail_url": "/systems/chakra-team-ark-ui",
-  "pages_indexed": 105,
-  "coverage_status": "full",
-  "hit_max_pages": false,
+  "pages_indexed": 106,
+  "coverage_status": "partial",
+  "hit_max_pages": true,
   "likely_spa": false,
-  "last_checked": "2026-12-03T04:28:07+00:00",
+  "last_checked": "2027-01-01T12:49:31+00:00",
   "last_modified": null,
   "sitemap_last_modified": null,
   "resources": {
@@ -21,15 +21,15 @@
       "https://github.com/chakra-ui/ark"
     ],
     "mcp": [
-      "https://modelcontextprotocol.io/introduction",
-      "https://ark-ui.com/docs/ai/mcp-server.mdx",
-      "https://ark-ui.com/docs/ai/mcp-server",
       "https://modelcontextprotocol.io/specification/2025-06-18/basic/transports",
-      "https://ark-ui.com/react/docs/ai/mcp-server"
+      "https://ark-ui.com/docs/ai/mcp-server",
+      "https://ark-ui.com/docs/ai/mcp-server.mdx",
+      "https://ark-ui.com/react/docs/ai/mcp-server",
+      "https://modelcontextprotocol.io/introduction"
     ],
     "agent_instructions": [
-      "https://ark-ui.com/llms.txt",
       "https://ark-ui.com/docs/ai/llms.txt",
+      "https://ark-ui.com/llms.txt",
       "https://ark-ui.com/llms-full.txt"
     ]
   },
@@ -47,8 +47,8 @@
   },
   "github_meta": {
     "license": "MIT",
-    "stars": 5493,
-    "last_pushed": "2026-12-03T02:30:47Z"
+    "stars": 5527,
+    "last_pushed": "2027-01-01T07:20:21Z"
   },
   "npm_meta": null,
   "indexed_pages": [
@@ -147,6 +147,10 @@
     {
       "url": "https://ark-ui.com/docs/guides/composition",
       "title": "Composition | Ark UI"
+    },
+    {
+      "url": "https://ark-ui.com/docs/guides/custom-machine",
+      "title": "Custom Machines | Ark UI"
     },
     {
       "url": "https://ark-ui.com/docs/components/date-input",

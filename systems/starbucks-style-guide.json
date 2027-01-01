@@ -1,0 +1,34 @@
+{
+  "$schema": "../design-system.schema.json#/$defs/system",
+  "generated_at": "2027-01-01T13:04:19+00:00",
+  "id": "starbucks-style-guide",
+  "organization": null,
+  "design_system": "Starbucks Style Guide",
+  "full_name": "Starbucks Style Guide",
+  "start_urls": [
+    "https://www.starbucks.com/static/reference/styleguide/"
+  ],
+  "detail_url": "/systems/starbucks-style-guide",
+  "pages_indexed": 1,
+  "coverage_status": "partial",
+  "hit_max_pages": false,
+  "likely_spa": true,
+  "last_checked": "2027-01-01T12:23:10+00:00",
+  "last_modified": null,
+  "sitemap_last_modified": null,
+  "resources": {
+    "agent_instructions": [
+      "https://www.starbucks.com/llms.txt"
+    ]
+  },
+  "unverified_resources": {},
+  "content_signals": {},
+  "github_meta": null,
+  "npm_meta": null,
+  "indexed_pages": [
+    {
+      "url": "https://www.starbucks.com/llms.txt",
+      "title": "Starbucks Style Guide — llms.txt"
+    }
+  ]
+}

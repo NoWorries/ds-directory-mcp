@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-31T12:03:54+00:00",
+  "generated_at": "2027-01-01T13:04:19+00:00",
   "id": "radianui",
   "organization": null,
   "design_system": "RadianUI",
@@ -9,59 +9,37 @@
     "https://radianui.com/"
   ],
   "detail_url": "/systems/radianui",
-  "pages_indexed": 501,
-  "coverage_status": "full",
-  "hit_max_pages": false,
+  "pages_indexed": 650,
+  "coverage_status": "partial",
+  "hit_max_pages": true,
   "likely_spa": false,
-  "last_checked": "2026-12-03T04:34:05+00:00",
+  "last_checked": "2027-01-01T12:57:33+00:00",
   "last_modified": null,
   "sitemap_last_modified": null,
   "resources": {
     "github": [
       "https://github.com/Radian-os/radianui"
     ],
-    "storybook": [
-      "https://radianui.com/resources/brand-logos/storybook"
-    ],
     "figma": [
-      "https://figma.com/community/file/1601125934366184350/radian-design-system-version-0-1-2",
-      "https://figma.com/community/file/1601125934366184350",
-      "https://figma.com/design/qYQGVpM2Ax7a1Tfj8Gxyga/Documentation",
-      "https://figma.com/design/ZB8gTZwafZOYY7rdJjSRz6/%E2%9D%96-Preview-%E2%9D%96-Radian-Design-System-%E2%9D%96-Version-0.3"
+      "https://figma.com/design/ZB8gTZwafZOYY7rdJjSRz6/%E2%9D%96-Preview-%E2%9D%96-Radian-Design-System-%E2%9D%96-Version-0.3",
+      "https://figma.com/community/file/1601125934366184350/radian-design-system-version-0-5"
     ],
     "agent_instructions": [
       "https://radianui.com/llms.txt"
     ]
   },
-  "unverified_resources": {
-    "github": [
-      "https://github.com/pacocoursey/next-themes",
-      "https://github.com/malekpour/noto-color-emoji-flags",
-      "https://github.com/missive/emoji-mart",
-      "https://github.com/muan/unicode-emoji-json"
-    ],
-    "npm": [
-      "https://npmjs.com/package/noto-color-emoji-flags",
-      "https://npmjs.com/package/unicode-emoji-json",
-      "https://npmjs.com/package/react-international-phone",
-      "https://npmjs.com/package/react-resizable-panels",
-      "https://npmjs.com/package/cmdk",
-      "https://npmjs.com/package/@emoji-mart/data",
-      "https://npmjs.com/package/frimousse",
-      "https://npmjs.com/package/react-currency-input-field",
-      "https://npmjs.com/package/@emoji-mart/react",
-      "https://npmjs.com/package/@tanstack/react-virtual"
-    ]
-  },
+  "unverified_resources": {},
   "content_signals": {
+    "dark_mode": true,
+    "exemplars": true,
     "frameworks": [
       "React"
     ]
   },
   "github_meta": {
     "license": "MIT",
-    "stars": 67,
-    "last_pushed": "2026-12-02T09:12:07Z"
+    "stars": 70,
+    "last_pushed": "2026-12-31T07:12:03Z"
   },
   "npm_meta": {
     "latest_version": "1.0.0",
@@ -1838,6 +1816,10 @@
       "title": "Radian UI Alert – Free Open Source React Tailwind Alert"
     },
     {
+      "url": "https://radianui.com/docs/components/charts/area-chart",
+      "title": "Radian UI Area Chart – Free Open Source React Tailwind Area Chart"
+    },
+    {
       "url": "https://radianui.com/docs/components/aspect-ratio",
       "title": "Radian UI Aspect Ratio – Free Open Source React Tailwind Aspect Ratio"
     },
@@ -1852,6 +1834,10 @@
     {
       "url": "https://radianui.com/docs/components/banner",
       "title": "Radian UI Banner – Free Open Source React Tailwind Banner"
+    },
+    {
+      "url": "https://radianui.com/docs/components/charts/bar-chart",
+      "title": "Radian UI Bar Chart – Free Open Source React Tailwind Bar Chart"
     },
     {
       "url": "https://radianui.com/docs/components/breadcrumb",
@@ -1872,6 +1858,10 @@
     {
       "url": "https://radianui.com/docs/components/carousel",
       "title": "Radian UI Carousel – Free Open Source React Tailwind Carousel"
+    },
+    {
+      "url": "https://radianui.com/docs/components/chart",
+      "title": "Radian UI Chart – Free Open Source React Tailwind Chart"
     },
     {
       "url": "https://radianui.com/docs/components/checkbox",
@@ -1918,6 +1908,10 @@
       "title": "Radian UI Divider – Free Open Source React Tailwind Divider"
     },
     {
+      "url": "https://radianui.com/docs/components/charts/donut-chart",
+      "title": "Radian UI Donut Chart – Free Open Source React Tailwind Donut Chart"
+    },
+    {
       "url": "https://radianui.com/docs/components/drawer",
       "title": "Radian UI Drawer – Free Open Source React Tailwind Drawer"
     },
@@ -1928,6 +1922,10 @@
     {
       "url": "https://radianui.com/docs/components/empty",
       "title": "Radian UI Empty Component – Free Open Source React Tailwind Empty Component"
+    },
+    {
+      "url": "https://radianui.com/docs/components/field",
+      "title": "Radian UI Field – Free Open Source React Tailwind Field"
     },
     {
       "url": "https://radianui.com/docs/getting-started/figma",
@@ -1942,6 +1940,10 @@
       "title": "Radian UI Form – Free Open Source React Tailwind Form"
     },
     {
+      "url": "https://radianui.com/docs/components/charts/heatmap-chart",
+      "title": "Radian UI Heatmap – Free Open Source React Tailwind Heatmap"
+    },
+    {
       "url": "https://radianui.com/docs/components/hover-card",
       "title": "Radian UI Hover Card – Free Open Source React Tailwind Hover Card"
     },
@@ -1952,6 +1954,10 @@
     {
       "url": "https://radianui.com/docs/components/label",
       "title": "Radian UI Label – Free Open Source React Tailwind Label"
+    },
+    {
+      "url": "https://radianui.com/docs/components/charts/line-chart",
+      "title": "Radian UI Line Chart – Free Open Source React Tailwind Line Chart"
     },
     {
       "url": "https://radianui.com/docs/components/menubar",
@@ -1974,12 +1980,20 @@
       "title": "Radian UI Phone Input – Free Open Source React Tailwind Phone Input"
     },
     {
+      "url": "https://radianui.com/docs/components/charts/pie-chart",
+      "title": "Radian UI Pie Chart – Free Open Source React Tailwind Pie Chart"
+    },
+    {
       "url": "https://radianui.com/docs/components/popover",
       "title": "Radian UI Popover – Free Open Source React Tailwind Popover"
     },
     {
       "url": "https://radianui.com/docs/components/progress",
       "title": "Radian UI Progress – Free Open Source React Tailwind Progress"
+    },
+    {
+      "url": "https://radianui.com/docs/components/charts/radar-chart",
+      "title": "Radian UI Radar Chart – Free Open Source React Tailwind Radar Chart"
     },
     {
       "url": "https://radianui.com/docs/components/radio-group",
@@ -2072,6 +2086,566 @@
     {
       "url": "https://radianui.com/docs/fundamentals/theme/vite",
       "title": "Vite Theme Integration — Radian UI Design System | Radian UI"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/copyright",
+      "title": "©️ Copyright Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/circled_m",
+      "title": "Ⓜ️ Circled M Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cloud",
+      "title": "☁️ Cloud Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/comet",
+      "title": "☄️ Comet Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/check_box_with_check",
+      "title": "☑️ Check Box With Check Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cancer",
+      "title": "♋ Cancer Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/capricorn",
+      "title": "♑ Capricorn Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/chess_pawn",
+      "title": "♟️ Chess Pawn Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/club_suit",
+      "title": "♣️ Club Suit Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/crossed_swords",
+      "title": "⚔️ Crossed Swords Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/coffin",
+      "title": "⚰️ Coffin Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cloud_with_lightning_and_rain",
+      "title": "⛈️ Cloud With Lightning And Rain Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/chains",
+      "title": "⛓️ Chains Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/church",
+      "title": "⛪ Church Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/check_mark_button",
+      "title": "✅ Check Mark Button Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/check_mark",
+      "title": "✔️ Check Mark Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cross_mark",
+      "title": "❌ Cross Mark Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cross_mark_button",
+      "title": "❎ Cross Mark Button Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cl_button",
+      "title": "🆑 CL Button Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cool_button",
+      "title": "🆒 COOL Button Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/closed_umbrella",
+      "title": "🌂 Closed Umbrella Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cityscape_at_dusk",
+      "title": "🌆 Cityscape At Dusk Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/crescent_moon",
+      "title": "🌙 Crescent Moon Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cloud_with_rain",
+      "title": "🌧️ Cloud With Rain Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cloud_with_snow",
+      "title": "🌨️ Cloud With Snow Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cloud_with_lightning",
+      "title": "🌩️ Cloud With Lightning Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/burrito",
+      "title": "🌯 Burrito Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/chestnut",
+      "title": "🌰 Chestnut Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cactus",
+      "title": "🌵 Cactus Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cherry_blossom",
+      "title": "🌸 Cherry Blossom Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cherries",
+      "title": "🍒 Cherries Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cooked_rice",
+      "title": "🍚 Cooked Rice Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cookie",
+      "title": "🍪 Cookie Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/chocolate_bar",
+      "title": "🍫 Chocolate Bar Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/candy",
+      "title": "🍬 Candy Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cooking",
+      "title": "🍳 Cooking Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cocktail_glass",
+      "title": "🍸 Cocktail Glass Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/clinking_beer_mugs",
+      "title": "🍻 Clinking Beer Mugs Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/christmas_tree",
+      "title": "🎄 Christmas Tree Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/confetti_ball",
+      "title": "🎊 Confetti Ball Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/crossed_flags",
+      "title": "🎌 Crossed Flags Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/carp_streamer",
+      "title": "🎏 Carp Streamer Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/control_knobs",
+      "title": "🎛️ Control Knobs Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/carousel_horse",
+      "title": "🎠 Carousel Horse Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cinema",
+      "title": "🎦 Cinema Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/circus_tent",
+      "title": "🎪 Circus Tent Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/clapper_board",
+      "title": "🎬 Clapper Board Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/bullseye",
+      "title": "🎯 Bullseye Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/chequered_flag",
+      "title": "🏁 Chequered Flag Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cricket_game",
+      "title": "🏏 Cricket Game Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/camping",
+      "title": "🏕️ Camping Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/building_construction",
+      "title": "🏗️ Building Construction Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cityscape",
+      "title": "🏙️ Cityscape Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/classical_building",
+      "title": "🏛️ Classical Building Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/convenience_store",
+      "title": "🏪 Convenience Store Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/castle",
+      "title": "🏰 Castle Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cow",
+      "title": "🐄 Cow Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cat",
+      "title": "🐈 Cat Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/crocodile",
+      "title": "🐊 Crocodile Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/chicken",
+      "title": "🐔 Chicken Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/camel",
+      "title": "🐪 Camel Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cow_face",
+      "title": "🐮 Cow Face Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cat_face",
+      "title": "🐱 Cat Face Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/chipmunk",
+      "title": "🐿️ Chipmunk Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/clapping_hands",
+      "title": "👏 Clapping Hands Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/crown",
+      "title": "👑 Crown Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/clutch_bag",
+      "title": "👝 Clutch Bag Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/bust_in_silhouette",
+      "title": "👤 Bust In Silhouette Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/busts_in_silhouette",
+      "title": "👥 Busts In Silhouette Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/couple_with_heart_man_man",
+      "title": "👨‍❤️‍👨 Couple With Heart Man, Man Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/couple_with_heart_woman_man",
+      "title": "👩‍❤️‍👨 Couple With Heart Woman, Man Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/couple_with_heart_woman_woman",
+      "title": "👩‍❤️‍👩 Couple With Heart Woman, Woman Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/construction_worker",
+      "title": "👷 Construction Worker Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/couple_with_heart",
+      "title": "💑 Couple With Heart Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/collision",
+      "title": "💥 Collision Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/credit_card",
+      "title": "💳 Credit Card Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/chart_increasing_with_yen",
+      "title": "💹 Chart Increasing With Yen Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/computer_disk",
+      "title": "💽 Computer Disk Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/calendar",
+      "title": "📅 Calendar Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/card_index",
+      "title": "📇 Card Index Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/chart_increasing",
+      "title": "📈 Chart Increasing Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/chart_decreasing",
+      "title": "📉 Chart Decreasing Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/clipboard",
+      "title": "📋 Clipboard Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/closed_book",
+      "title": "📕 Closed Book Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/closed_mailbox_with_lowered_flag",
+      "title": "📪 Closed Mailbox With Lowered Flag Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/closed_mailbox_with_raised_flag",
+      "title": "📫 Closed Mailbox With Raised Flag Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/camera",
+      "title": "📷 Camera Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/camera_with_flash",
+      "title": "📸 Camera With Flash Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/clockwise_vertical_arrows",
+      "title": "🔃 Clockwise Vertical Arrows Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/counterclockwise_arrows_button",
+      "title": "🔄 Counterclockwise Arrows Button Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/crystal_ball",
+      "title": "🔮 Crystal Ball Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/candle",
+      "title": "🕯️ Candle Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/crayon",
+      "title": "🖍️ Crayon Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/computer_mouse",
+      "title": "🖱️ Computer Mouse Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/card_index_dividers",
+      "title": "🗂️ Card Index Dividers Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/card_file_box",
+      "title": "🗃️ Card File Box Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/clamp",
+      "title": "🗜️ Clamp Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/confused_face",
+      "title": "😕 Confused Face Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/confounded_face",
+      "title": "😖 Confounded Face Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/crying_face",
+      "title": "😢 Crying Face Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cat_with_tears_of_joy",
+      "title": "😹 Cat With Tears Of Joy Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cat_with_wry_smile",
+      "title": "😼 Cat With Wry Smile Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/crying_cat",
+      "title": "😿 Crying Cat Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/bullet_train",
+      "title": "🚅 Bullet Train Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/bus",
+      "title": "🚌 Bus Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/bus_stop",
+      "title": "🚏 Bus Stop Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/construction",
+      "title": "🚧 Construction Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cigarette",
+      "title": "🚬 Cigarette Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/children_crossing",
+      "title": "🚸 Children Crossing Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/couch_and_lamp",
+      "title": "🛋️ Couch And Lamp Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/canoe",
+      "title": "🛶 Canoe Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/call_me_hand",
+      "title": "🤙 Call Me Hand Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/crossed_fingers",
+      "title": "🤞 Crossed Fingers Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cowboy_hat_face",
+      "title": "🤠 Cowboy Hat Face Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/clown_face",
+      "title": "🤡 Clown Face Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/clinking_glasses",
+      "title": "🥂 Clinking Glasses Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/croissant",
+      "title": "🥐 Croissant Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cucumber",
+      "title": "🥒 Cucumber Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/carrot",
+      "title": "🥕 Carrot Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/chopsticks",
+      "title": "🥢 Chopsticks Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cup_with_straw",
+      "title": "🥤 Cup With Straw Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/coconut",
+      "title": "🥥 Coconut Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/canned_food",
+      "title": "🥫 Canned Food Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cold_face",
+      "title": "🥶 Cold Face Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/crab",
+      "title": "🦀 Crab Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/butterfly",
+      "title": "🦋 Butterfly Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cricket",
+      "title": "🦗 Cricket Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cheese_wedge",
+      "title": "🧀 Cheese Wedge Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cupcake",
+      "title": "🧁 Cupcake Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/butter",
+      "title": "🧈 Butter Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cook",
+      "title": "🧑‍🍳 Cook Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/child",
+      "title": "🧒 Child Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/coat",
+      "title": "🧥 Coat Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/compass",
+      "title": "🧭 Compass Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/crutch",
+      "title": "🩼 Crutch Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/chair",
+      "title": "🪑 Chair Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/coin",
+      "title": "🪙 Coin Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/carpentry_saw",
+      "title": "🪚 Carpentry Saw Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/cockroach",
+      "title": "🪳 Cockroach Emoji — Meaning, Copy & Paste, Unicode"
+    },
+    {
+      "url": "https://radianui.com/resources/emoji/coral",
+      "title": "🪸 Coral Emoji — Meaning, Copy & Paste, Unicode"
     }
   ]
 }

@@ -113,7 +113,7 @@
     - https://auro.alaskaair.com/llms.txt
   hit_max_pages: false
   crawl_error: crawl returned 0 pages
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals:
@@ -122,7 +122,7 @@
     - Web Components
     - Svelte
   sitemap_url: https://auro.alaskaair.com/sitemap.xml
-  last_checked: '2026-12-01T20:21:56+00:00'
+  last_checked: '2027-01-01T10:40:01+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   has_localized_docs: false
@@ -420,88 +420,51 @@
   - /content/
   pages_indexed: 307
   resources:
-    github:
-    - https://github.com/atlassian-labs/react-resource-router
     storybook:
     - https://atlassian.design/components/storybook-addon-design-system
     icons:
-    - https://atlassian.design/components/icon/icon-tile/code
-    - https://atlassian.design/components/icon/examples
-    - https://atlassian.design/components/icon/animated-icon
-    - https://npmjs.com/package/@atlaskit/icon
-    - https://atlassian.design/components/banner/code/packages/design-system/icon
-    - https://atlassian.design/components/icon
-    - https://bitbucket.org/atlassian/atlassian-frontend-mirror/src/master/design-system/icon
-    - https://atlaskit.atlassian.com/packages/design-system/icon
-    - https://atlassian.design/components/icon/animated-icon-trigger
-    - https://unpkg.com/@atlaskit/icon/dist
-    - https://atlassian.design/components/icon/changelog
     - https://atlassian.design/components/icon/icon-explorer
     - https://atlassian.design/components/icon/code
-    - https://atlassian.design/components/icon/usage
-    - https://atlassian.design/components/icon/icon-tile/examples
-    - https://atlassian.design/components/icon/icon-tile/usage
+    - https://bitbucket.org/atlassian/atlassian-frontend-mirror/src/master/design-system/icon
+    - https://atlassian.design/components/icon/changelog
     - https://atlassian.design/components/icon/icon-tile
+    - https://atlassian.design/components/icon/animated-icon
+    - https://npmjs.com/package/@atlaskit/icon
+    - https://atlassian.design/components/icon/animated-icon-trigger
+    - https://atlassian.design/components/icon/usage
+    - https://atlassian.design/components/icon
+    - https://atlassian.design/components/icon/examples
+    - https://unpkg.com/@atlaskit/icon/dist
+    - https://atlassian.design/components/icon/icon-tile/usage
     agent_instructions:
     - https://atlassian.design/llms.txt
     - https://atlassian.design/llms-full.txt
-  hit_max_pages: false
+  hit_max_pages: true
   crawl_error: ''
   likely_spa: false
-  etag: W/"8186f7d2dc28553f2dadaa0294f28a90"
-  last_modified: Thu, 03 Dec 2026 02:07:17 GMT
-  last_checked: '2026-12-03T03:52:07+00:00'
+  etag: W/"78e94cf45249905b5ca398e3c4269e9d"
+  last_modified: Fri, 01 Jan 2027 01:50:07 GMT
+  last_checked: '2027-01-01T10:48:32+00:00'
   likely_unmaintained: false
   consecutive_crawl_failures: 0
   unverified_resources:
-    github:
-    - https://github.com/alexreardon/pdnd-vanilla-tailwind
-    - https://github.com/alexreardon/bind-event-listener
-    - https://github.com/frenicohansen/pdnd-vue
-    - https://github.com/dotnize/pdnd-solid-tailwind
-    - https://github.com/frenicohansen/pdnd-nuxt
-    - https://github.com/alexreardon/pdnd-react-tailwind
     npm:
-    - https://npmjs.com/package/@atlaskit/empty-state
-    - https://npmjs.com/package/@atlaskit/logo
-    - https://npmjs.com/package/@atlaskit/heading
-    - https://npmjs.com/package/@atlaskit/icon
-    - https://npmjs.com/package/@atlaskit/image
-    - https://npmjs.com/package/@atlaskit/tokens
-    - https://npmjs.com/package/@atlaskit/form
-    - https://npmjs.com/package/@atlaskit/app-provider
-    - https://npmjs.com/package/@atlaskit/button
-    - https://npmjs.com/package/@atlaskit/inline-message
-    - https://npmjs.com/package/@atlaskit/stylelint-design-system
-    - https://npmjs.com/package/@atlaskit/code
-    - https://npmjs.com/package/@atlaskit/link
-    - https://npmjs.com/package/@atlaskit/pragmatic-drag-and-drop-hitbox
-    - https://npmjs.com/package/@atlaskit/spotlight
-    - https://npmjs.com/package/@atlaskit/css-reset
-    - https://npmjs.com/package/@atlaskit/tooltip
-    - https://npmjs.com/package/@atlaskit/primitives
-    - https://npmjs.com/package/@atlaskit/banner
-    - https://npmjs.com/package/@atlaskit/codemod-cli
-    - https://npmjs.com/package/@atlaskit/modal-dialog
-    - https://npmjs.com/package/@atlaskit/menu
-    - https://npmjs.com/package/@atlaskit/flag
-    - https://npmjs.com/package/@atlaskit/eslint-plugin-design-system
     - https://npmjs.com/package/@atlaskit/avatar
-    - https://npmjs.com/package/@atlaskit/onboarding
-    - https://npmjs.com/package/@atlaskit/visually-hidden
-    - https://npmjs.com/package/@atlaskit/section-message
-    - https://npmjs.com/package/@atlaskit/tile
+    - https://npmjs.com/package/@atlaskit/eslint-plugin-design-system
+    - https://npmjs.com/package/@atlaskit/icon
+    - https://npmjs.com/package/@atlaskit/primitives
+    - https://npmjs.com/package/@atlaskit/codemod-cli
   content_signals:
     dark_mode: true
     codemods: true
     frameworks:
     - React
   content_signal_sources:
-    dark_mode: https://atlassian.design/foundations/illustrations
+    dark_mode: https://atlassian.design/foundations/color
     codemods: https://atlassian.design/components/avatar/migration-guide
     frameworks:
       React: https://atlassian.design/components/avatar/code
-  thin_page_ratio: 0.39
+  thin_page_ratio: 0.71
   has_localized_docs: false
   render_mode: ''
   github_meta:
@@ -518,13 +481,13 @@
     - https://www.audi.com/llms.txt
   hit_max_pages: false
   crawl_error: '404 Client Error: Not Found for url: https://www.audi.com:443/ci/en/guides/user-interface/introduction.html'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://www.audi.com/sitemap.xml
-  sitemap_last_modified: '2026-12-01T20:35:12+01:00'
-  last_checked: '2026-12-01T20:26:31+00:00'
+  sitemap_last_modified: '2027-01-01T11:35:12+01:00'
+  last_checked: '2027-01-01T10:44:17+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 0.0
@@ -619,8 +582,8 @@
   crawl_error: crawl returned 0 pages
   likely_spa: false
   last_modified: Mon, 10 Aug 2026 06:03:16 GMT
-  last_checked: '2026-12-01T20:28:09+00:00'
-  consecutive_crawl_failures: 5
+  last_checked: '2027-01-01T10:45:37+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://gold.designsystemau.org/sitemap.xml
@@ -692,8 +655,8 @@
   hit_max_pages: false
   crawl_error: crawl returned 0 pages
   likely_spa: false
-  last_checked: '2026-12-01T20:28:55+00:00'
-  consecutive_crawl_failures: 5
+  last_checked: '2027-01-01T10:46:45+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://dotcombrand.wordpress.com/sitemap.xml
@@ -704,57 +667,42 @@
   design_system: Cloudscape Design System
   start_urls:
   - https://cloudscape.design/
-  pages_indexed: 159
+  pages_indexed: 181
   resources:
     github:
-    - https://github.com/cloudscape-design/jest-preset
     - https://github.com/cloudscape-design/components
     figma:
     - https://figma.com/design/fwbGAQCAvHX0rcmxxTTmV8/%5BCDS%5D-Foundations
     markdown_docs:
     - https://github.com/cloudscape-design/components/blob/main/CONTRIBUTING.md
-    - https://github.com/cloudscape-design/jest-preset/blob/main/README.md
     agent_instructions:
     - https://cloudscape.design/llms.txt
-    npm:
-    - https://npmjs.com/package/@cloudscape-design/collection-hooks
-    - https://npmjs.com/package/@cloudscape-design/global-styles
     icons:
     - https://cloudscape.design/components/icon
-  hit_max_pages: false
+  hit_max_pages: true
   crawl_error: ''
   likely_spa: false
   github_meta:
     license: Apache-2.0
-    stars: 5
-    last_pushed: '2026-11-11T07:40:59Z'
-  etag: W/"aaeb9316f7bb43aad3882c6e217f58ac"
-  last_modified: Sat, 21 Nov 2026 00:31:47 GMT
-  last_checked: '2026-12-03T03:44:46+00:00'
+    stars: 2714
+    last_pushed: '2026-12-31T19:46:25Z'
+  etag: W/"38769ce6bbc03d6709da6fc71bb1d4d8"
+  last_modified: Wed, 30 Dec 2026 14:21:31 GMT
+  last_checked: '2027-01-01T10:49:59+00:00'
   likely_unmaintained: false
   consecutive_crawl_failures: 0
-  unverified_resources:
-    github:
-    - https://github.com/webpack-contrib/mini-css-extract-plugin
-    - https://github.com/NMFR/optimize-css-assets-webpack-plugin
-    - https://github.com/testing-library/react-testing-library
-    - https://github.com/csstools/stylelint-use-logical
-    - https://github.com/modosc/global-jsdom
-    npm:
-    - https://npmjs.com/package/normalize.css
+  unverified_resources: {}
   content_signals:
     dark_mode: true
-    tokens_format: DTCG
     cli_scaffolding: true
     frameworks:
     - React
   content_signal_sources:
     dark_mode: https://cloudscape.design/
-    tokens_format: https://cloudscape.design/foundation/visual-foundation/design-tokens
-    cli_scaffolding: https://cloudscape.design/gen-ai/ai-tools/llms-txt-files
+    cli_scaffolding: https://cloudscape.design/ai/ai-tools/llms-txt-files
     frameworks:
       React: https://cloudscape.design/
-  thin_page_ratio: 0.61
+  thin_page_ratio: 0.84
   has_localized_docs: false
   sitemap_url: https://cloudscape.design/sitemap.xml
   render_mode: ''
@@ -806,11 +754,11 @@
     by NameResolutionError("HTTPSConnection(host=''bancosantander.invisionapp.com'',
     port=443): Failed to resolve ''bancosantander.invisionapp.com'' ([Errno -2] Name
     or service not known)"))'
-  consecutive_crawl_failures: 6
+  consecutive_crawl_failures: 7
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T20:32:26+00:00'
+  last_checked: '2027-01-01T10:49:50+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -825,11 +773,11 @@
     Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host=''design-system.barnardos.org.uk'',
     port=443): Failed to resolve ''design-system.barnardos.org.uk'' ([Errno -5] No
     address associated with hostname)"))'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T20:32:36+00:00'
+  last_checked: '2027-01-01T10:50:11+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -844,7 +792,7 @@
   hit_max_pages: false
   crawl_error: ''
   likely_spa: false
-  last_checked: '2026-12-01T20:34:10+00:00'
+  last_checked: '2027-01-01T10:51:39+00:00'
   resources:
     github:
     - https://github.com/bbc/gel-typography
@@ -876,38 +824,39 @@
   pages_indexed: 154
   resources:
     figma:
-    - https://figma.com/file/kwQnx660zNTXdRKrcnmGqS/Figma-API-Embed---Layout-%26-Spacing
     - https://figma.com/proto/KO7hp8rwUXq1s7DvAU25Wr/Skyline-A-Z-Product-Glossary
-    - https://figma.com/file/LyqZZbxD6h0O7fOTKDG3TmON/Skyline-UI-Kit
-    - https://figma.com/file/36qGJNr3QY1dFI1cvwyj7s/PX-Tool-Kit
     - https://figma.com/file/36qGJNr3QY1dFI1cvwyj7s/Presentation-Kit
+    - https://figma.com/file/36qGJNr3QY1dFI1cvwyj7s/PX-Tool-Kit
+    - https://figma.com/file/LyqZZbxD6h0O7fOTKDG3TmON/Skyline-UI-Kit
     - https://figma.com/proto/PkGqofp1FSqPa72hlkgk3dDL/Developer-Tutorial-on-Figma
+    - https://figma.com/file/kwQnx660zNTXdRKrcnmGqS/Figma-API-Embed---Layout-%26-Spacing
     icons:
-    - https://skyline.benevity.org/components/icons
-    - https://skyline.benevity.org/components/images-and-icons/icons
     - https://stash.benevity.org/projects/WEB/repos/skyline/browse/packages/icons/CHANGELOG.md
-  hit_max_pages: false
+    - https://skyline.benevity.org/components/images-and-icons/icons
+    - https://skyline.benevity.org/components/icons
+  hit_max_pages: true
   crawl_error: ''
   likely_spa: false
   etag: W/"eb8ebd41b794052573485970d582d24f"
   last_modified: Thu, 26 Oct 2023 22:55:47 GMT
-  last_checked: '2026-12-03T03:37:10+00:00'
+  last_checked: '2027-01-01T10:54:24+00:00'
   consecutive_crawl_failures: 0
   unverified_resources:
     github:
+    - https://github.com/atlassian/changesets
+    - https://github.com/csstools/postcss-preset-env
     - https://github.com/randyrants/sharpkeys
     - https://github.com/vuejs/composition-api
     - https://github.com/sass-mq/sass-mq
-    - https://github.com/csstools/postcss-preset-env
-    - https://github.com/atlassian/changesets
     npm:
-    - https://npmjs.com/package/style-resources-loader
     - https://npmjs.com/package/vue-svg-loader
+    - https://npmjs.com/package/style-resources-loader
     - https://npmjs.com/package/css-vars-ponyfill
   content_signals:
     tokens_format: Style Dictionary
     frameworks:
     - Vue
+    - React
   github_meta:
     license: MIT
     stars: 12397
@@ -920,7 +869,8 @@
   content_signal_sources:
     tokens_format: https://skyline.benevity.org/resources/getting-started/add-skyline-to-your-stack
     frameworks:
-      Vue: https://skyline.benevity.org/resources/how-to/mixins
+      Vue: https://skyline.benevity.org/components/layout/page-layouts
+      React: https://skyline.benevity.org/content/error-messages
   thin_page_ratio: 0.0
   has_localized_docs: false
   render_mode: ''
@@ -1103,11 +1053,11 @@
     retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host=''spark.brighte.com.au'',
     port=443): Failed to resolve ''spark.brighte.com.au'' ([Errno -2] Name or service
     not known)"))'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T20:36:29+00:00'
+  last_checked: '2027-01-01T10:53:32+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -1227,11 +1177,11 @@
   hit_max_pages: false
   crawl_error: ('Connection aborted.', ConnectionResetError(104, 'Connection reset
     by peer'))
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T20:38:09+00:00'
+  last_checked: '2027-01-01T10:55:37+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -1255,8 +1205,8 @@
     last_pushed: '2025-12-22T15:14:34Z'
   etag: '"66ea22062ac1a4f512e55b7b54a17efc"'
   last_modified: Mon, 22 Apr 2024 16:35:43 GMT
-  last_checked: '2026-12-01T20:37:53+00:00'
-  consecutive_crawl_failures: 5
+  last_checked: '2027-01-01T10:55:37+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources:
     github:
     - https://gist.github.com/samthurman/ca90a195e9d1925b53630bb904d194ce
@@ -1355,12 +1305,12 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: '404 Client Error: Not Found for url: https://design.censhare.com/'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://design.censhare.com/sitemap.xml
-  last_checked: '2026-12-01T20:39:41+00:00'
+  last_checked: '2027-01-01T10:56:46+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -1431,8 +1381,8 @@
   likely_spa: false
   etag: W/"59c95b5c-454a8"
   last_modified: Mon, 25 Sep 2017 19:39:08 GMT
-  last_checked: '2026-12-01T20:40:51+00:00'
-  consecutive_crawl_failures: 4
+  last_checked: '2027-01-01T10:58:10+00:00'
+  consecutive_crawl_failures: 5
   unverified_resources: {}
   content_signals:
     frameworks:
@@ -1460,23 +1410,25 @@
   github_meta:
     license: CC0-1.0
     stars: 62
-    last_pushed: '2026-12-01T19:28:00Z'
-  etag: W/"6b0f1ff5-3599"
-  last_modified: Tue, 01 Dec 2026 19:28:53 GMT
-  last_checked: '2026-12-01T20:43:57+00:00'
+    last_pushed: '2027-01-01T07:43:52Z'
+  etag: W/"6b33bd6c-3599"
+  last_modified: Tue, 29 Dec 2026 14:02:20 GMT
+  last_checked: '2027-01-01T11:01:46+00:00'
   likely_unmaintained: false
   consecutive_crawl_failures: 0
   unverified_resources:
     github:
     - https://gist.github.com/craigmdennis/6655047
   content_signals:
+    accessibility_conformance: WCAG 2.0 AA
     frameworks:
     - React
     - Web Components
   content_signal_sources:
+    accessibility_conformance: https://cfpb.github.io/design-system/guidelines/design-and-development
     frameworks:
-      React: https://cfpb.github.io/design-system/components/expandables
-      Web Components: https://cfpb.github.io/design-system/components/expandables
+      React: https://cfpb.github.io/design-system/components/taglines
+      Web Components: https://cfpb.github.io/design-system/components/taglines
   thin_page_ratio: 0.08
   has_localized_docs: false
   render_mode: ''
@@ -1634,11 +1586,11 @@
     Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host=''comet.discoveryeducation.com'',
     port=443): Failed to resolve ''comet.discoveryeducation.com'' ([Errno -2] Name
     or service not known)"))'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T20:47:07+00:00'
+  last_checked: '2027-01-01T11:03:19+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -1676,8 +1628,8 @@
   crawl_error: crawl returned 0 pages
   likely_spa: false
   etag: W/"16a32-OkdzQlALzM4q5A1dh8YSb6/ytc4"
-  last_checked: '2026-12-01T20:47:32+00:00'
-  consecutive_crawl_failures: 5
+  last_checked: '2027-01-01T11:04:17+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://www.duolingo.com/sitemap_index.xml
@@ -1738,9 +1690,9 @@
   hit_max_pages: false
   crawl_error: '403 Client Error: Forbidden for url: https://playbook.ebay.com/'
   likely_spa: false
-  last_checked: '2026-12-01T20:48:21+00:00'
+  last_checked: '2027-01-01T11:04:40+00:00'
   likely_unmaintained: false
-  consecutive_crawl_failures: 4
+  consecutive_crawl_failures: 5
   unverified_resources: {}
   content_signals: {}
   content_signal_sources: {}
@@ -1979,24 +1931,22 @@
   hit_max_pages: false
   crawl_error: ''
   likely_spa: false
-  last_checked: '2026-12-01T20:52:03+00:00'
+  last_checked: '2027-01-01T11:07:44+00:00'
   resources:
     figma:
     - https://figma.com/design/A1xWacpiD78gQSVpaXwjLV/%F0%9F%94%B7-Brand---Logos
-    - https://figma.com/design/27fMG3SrUcYhLhyNTmsuV3/%F0%9F%92%8E-DDS-2.0---WIP
     - https://figma.com/design/G4alDnApAMevLkdNKPG4fgRu/%F0%9F%94%B7-Brand---Icons
     - https://figma.com/design/NZMXNJpfAvyw7GkdxaAexw/%F0%9F%94%B7-Brand---Shapes
     - https://figma.com/design/n3jbrOBHjKLMKuZ1baDcRb/%F0%9F%94%B7-brand-estonia-%7C-social-media
+    - https://figma.com/design/27fMG3SrUcYhLhyNTmsuV3/%F0%9F%92%8E-DDS-2.0---WIP
   consecutive_crawl_failures: 0
   unverified_resources: {}
   content_signals:
-    governance_model: true
     frameworks:
     - React
   sitemap_url: https://brand.estonia.ee/sitemap.xml
   likely_unmaintained: false
   content_signal_sources:
-    governance_model: https://brand.estonia.ee/estonian-brand/messages/ict
     frameworks:
       React: https://brand.estonia.ee/estonian-brand/messages/food-and-bevarage
   thin_page_ratio: 0.04
@@ -2010,13 +1960,13 @@
   hit_max_pages: false
   crawl_error: 'HTTPSConnectionPool(host=''style.eurostar.com'', port=443): Max retries
     exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host=''style.eurostar.com'',
-    port=443): Failed to resolve ''style.eurostar.com'' ([Errno -2] Name or service
-    not known)"))'
-  consecutive_crawl_failures: 6
+    port=443): Failed to resolve ''style.eurostar.com'' ([Errno -5] No address associated
+    with hostname)"))'
+  consecutive_crawl_failures: 7
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T20:53:19+00:00'
+  last_checked: '2027-01-01T11:06:25+00:00'
   content_signal_sources: {}
   thin_page_ratio: 1.0
   has_localized_docs: false
@@ -2031,11 +1981,11 @@
     - https://www.familysearch.org/llms.txt
   hit_max_pages: false
   crawl_error: '403 Client Error: Forbidden for url: https://www.familysearch.org:443/frontier/styleguide'
-  consecutive_crawl_failures: 6
+  consecutive_crawl_failures: 7
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T20:53:18+00:00'
+  last_checked: '2027-01-01T11:08:03+00:00'
   content_signal_sources: {}
   thin_page_ratio: 0.0
   has_localized_docs: false
@@ -2048,8 +1998,8 @@
   hit_max_pages: false
   crawl_error: crawl returned 0 pages
   likely_spa: false
-  last_checked: '2026-12-01T20:54:48+00:00'
-  consecutive_crawl_failures: 6
+  last_checked: '2027-01-01T11:09:07+00:00'
+  consecutive_crawl_failures: 7
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://origami.ft.com/sitemap.xml
@@ -2066,11 +2016,11 @@
     Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host=''design.fusionfabric.cloud'',
     port=443): Failed to resolve ''design.fusionfabric.cloud'' ([Errno -2] Name or
     service not known)"))'
-  consecutive_crawl_failures: 6
+  consecutive_crawl_failures: 7
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T20:54:22+00:00'
+  last_checked: '2027-01-01T11:08:53+00:00'
   content_signal_sources: {}
   thin_page_ratio: 1.0
   has_localized_docs: false
@@ -2308,11 +2258,11 @@
     retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "[SSL:
     CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate
     is not valid for ''edisondesignsystem.com''. (_ssl.c:1011)")))'
-  consecutive_crawl_failures: 7
+  consecutive_crawl_failures: 8
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T20:57:11+00:00'
+  last_checked: '2027-01-01T11:11:36+00:00'
   content_signal_sources: {}
   thin_page_ratio: 1.0
   has_localized_docs: false
@@ -2492,12 +2442,15 @@
   - https://asphalt.gojek.io/
   pages_indexed: 10
   hit_max_pages: false
-  crawl_error: ''
+  crawl_error: 'HTTPSConnectionPool(host=''asphalt.gojek.io'', port=443): Max retries
+    exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host=''asphalt.gojek.io'',
+    port=443): Failed to resolve ''asphalt.gojek.io'' ([Errno -2] Name or service
+    not known)"))'
   likely_spa: false
   etag: W/"82bf127a5cf3e930ed0c19fea0a9be36"
   last_modified: Mon, 30 May 2022 18:41:16 GMT
-  last_checked: '2026-12-01T20:58:44+00:00'
-  consecutive_crawl_failures: 0
+  last_checked: '2027-01-01T11:12:44+00:00'
+  consecutive_crawl_failures: 1
   unverified_resources: {}
   content_signals:
     dark_mode: true
@@ -2525,10 +2478,10 @@
   hit_max_pages: false
   crawl_error: crawl returned 0 pages
   likely_spa: false
-  etag: '"8e5f71901024ee5b4598b00401d26a47"'
-  last_modified: Tue, 01 Dec 2026 14:02:24 GMT
-  last_checked: '2026-12-01T21:00:03+00:00'
-  consecutive_crawl_failures: 5
+  etag: W/"5c224b3e404ea7645df8eead55d2b055"
+  last_modified: Fri, 01 Jan 2027 04:59:10 GMT
+  last_checked: '2027-01-01T11:14:00+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://design.gs.com/sitemap.xml
@@ -2723,8 +2676,8 @@
   hit_max_pages: false
   crawl_error: '403 Client Error: Forbidden for url: https://workbench.gusto.com/'
   likely_spa: false
-  last_checked: '2026-12-01T21:03:43+00:00'
-  consecutive_crawl_failures: 5
+  last_checked: '2027-01-01T11:17:32+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://workbench.gusto.com/sitemap.xml
@@ -2772,11 +2725,11 @@
     exceeded with url: /design (Caused by NameResolutionError("HTTPSConnection(host=''developer.dxc.com'',
     port=443): Failed to resolve ''developer.dxc.com'' ([Errno -2] Name or service
     not known)"))'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T21:04:11+00:00'
+  last_checked: '2027-01-01T11:18:46+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -2788,11 +2741,11 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: '526 Server Error: <none> for url: https://pulse.heartbeat.ua/'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T21:05:19+00:00'
+  last_checked: '2027-01-01T11:19:15+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -2807,49 +2760,49 @@
     - https://github.com/hashicorp/design-system
     - https://github.com/hashicorp/react-components
     figma:
-    - https://figma.com/design/EEfM1jjqLfUv59eYLopn5x/HDS-A11Y-Helper-UI-Kit
-    - https://figma.com/design/w0ukydeAsbv6sJirLxZMBo/HDS-Wireframes
-    - https://figma.com/design/5Pv32j4QiOOD8lkFTD1dxC/HDS-Patterns-v2.0
-    - https://figma.com/design/vqhh0wWZ8PwnRkvh1jk7jB/Utilities-UI-Kit
     - https://figma.com/design/uX4OEaJQdWfzULADchjAeN/HDS-Foundations-v2.0
-    - https://figma.com/design/k34tT4poC2p1RBQxVwZhW5/-Alpha--Carbon-Charts-Library-Kit-%E2%80%93-Carbon-Design-System--Copy-
+    - https://figma.com/design/EEfM1jjqLfUv59eYLopn5x/HDS-A11Y-Helper-UI-Kit
     - https://figma.com/design/TLnoT5AYQfy3tZ0H68BgOr/HDS-Icons
+    - https://figma.com/design/k34tT4poC2p1RBQxVwZhW5/-Alpha--Carbon-Charts-Library-Kit-%E2%80%93-Carbon-Design-System--Copy-
     - https://figma.com/design/iweq3r2Pi8xiJfD9e6lOhF/HDS-Components-v2.0
+    - https://figma.com/design/5Pv32j4QiOOD8lkFTD1dxC/HDS-Patterns-v2.0
+    - https://figma.com/design/w0ukydeAsbv6sJirLxZMBo/HDS-Wireframes
+    - https://figma.com/design/vqhh0wWZ8PwnRkvh1jk7jB/Utilities-UI-Kit
     - https://figma.com/design/YAnB1jKx0yCUL29j6uSLpg/-v11--Carbon-Design-System
     markdown_docs:
-    - https://github.com/hashicorp/design-system/blob/main/packages/components/README.md
-    - https://github.com/hashicorp/design-system/blob/main/packages/tokens/CONTRIBUTING.md
-    - https://github.com/hashicorp/design-system/blob/main/packages/components/CONTRIBUTING.md
     - https://github.com/hashicorp/design-system/blob/main/packages/tokens/README.md
+    - https://github.com/hashicorp/design-system/blob/main/packages/components/README.md
+    - https://github.com/hashicorp/design-system/blob/main/packages/components/CONTRIBUTING.md
+    - https://github.com/hashicorp/design-system/blob/main/packages/tokens/CONTRIBUTING.md
     mcp:
-    - https://modelcontextprotocol.io/
     - https://helios.hashicorp.design/tooling/mcp-server
+    - https://modelcontextprotocol.io/
     npm:
     - https://npmjs.com/package/@hashicorp/design-system-mcp
     icons:
-    - https://helios.hashicorp.design/icons/library
     - https://helios.hashicorp.design/components/icon
+    - https://helios.hashicorp.design/icons/library
     - https://carbondesignsystem.com/elements/icons/library
   hit_max_pages: false
   crawl_error: ''
   likely_spa: false
-  etag: W/"b5f57223cd6024cb384bf4e9ac50f01f"
-  last_modified: Mon, 30 Nov 2026 20:29:15 GMT
-  last_checked: '2026-12-01T21:11:26+00:00'
+  etag: W/"1625cf840474554716c32e3cbddf94db"
+  last_modified: Mon, 21 Dec 2026 06:54:02 GMT
+  last_checked: '2027-01-01T11:26:49+00:00'
   likely_unmaintained: false
   consecutive_crawl_failures: 0
   unverified_resources:
     github:
-    - https://github.com/cibernox/ember-power-select
+    - https://github.com/ember-a11y/ember-a11y-testing
+    - https://github.com/ember-template-lint/ember-template-lint
     - https://github.com/ember-a11y/ember-a11y-refocus
-    - https://github.com/ember-a11y/a11y-announcer
+    - https://github.com/ember-cli/ember-page-title
     - https://github.com/simplabs/ember-test-selectors
     - https://github.com/ember-intl/ember-intl
-    - https://github.com/josemarluedke/ember-focus-trap
-    - https://github.com/ember-a11y/ember-a11y-testing
+    - https://github.com/cibernox/ember-power-select
     - https://github.com/NullVoxPopuli/ember-composable-helpers
-    - https://github.com/ember-template-lint/ember-template-lint
-    - https://github.com/ember-cli/ember-page-title
+    - https://github.com/josemarluedke/ember-focus-trap
+    - https://github.com/ember-a11y/a11y-announcer
   content_signals:
     dark_mode: true
     tokens_format: Style Dictionary
@@ -2868,18 +2821,18 @@
     frameworks:
       Web Components: https://helios.hashicorp.design/about
       React: https://helios.hashicorp.design/carbonization/introduction
-  thin_page_ratio: 0.06
+  thin_page_ratio: 0.03
   has_localized_docs: false
   sitemap_url: https://helios.hashicorp.design/sitemap.xml
-  sitemap_last_modified: '2026-11-30'
+  sitemap_last_modified: '2026-12-11'
   github_meta:
     license: MPL-2.0
     stars: 521
-    last_pushed: '2026-12-01T20:58:42Z'
+    last_pushed: '2027-01-01T01:20:26Z'
   npm_meta:
     latest_version: 0.2.3
     last_published: '2026-11-09T21:26:03.658Z'
-    weekly_downloads: 1899
+    weekly_downloads: 289
   render_mode: ''
 - organization: Help Scout
   design_system: Help Scout Style Guide
@@ -2892,10 +2845,10 @@
   hit_max_pages: false
   crawl_error: crawl returned 0 pages
   likely_spa: false
-  etag: W/"baf2b491fb75e133a41615ffdb152d87"
-  last_modified: Tue, 01 Dec 2026 20:46:53 GMT
-  last_checked: '2026-12-01T21:05:19+00:00'
-  consecutive_crawl_failures: 5
+  etag: W/"5a79fafea5046d7fce0018e214181b70"
+  last_modified: Sun, 27 Dec 2026 20:02:08 GMT
+  last_checked: '2027-01-01T11:20:01+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://style.helpscout.com/sitemap.xml
@@ -2995,14 +2948,14 @@
       React: https://design.herokai.com/malibu
   thin_page_ratio: 0.2
   has_localized_docs: false
-  last_checked: '2026-12-01T21:07:07+00:00'
+  last_checked: '2027-01-01T11:20:44+00:00'
   last_modified: Tue, 06 Jun 2023 20:46:14 GMT
   resources:
     github:
     - https://github.com/heroku/design-systems
-    - https://github.com/heroku/malibu
     - https://github.com/heroku/react-malibu
     - https://github.com/heroku/ember-malibu-icon
+    - https://github.com/heroku/malibu
   render_mode: ''
 - organization: Hewlett Packard
   design_system: Grommet
@@ -3047,10 +3000,10 @@
   hit_max_pages: false
   crawl_error: crawl returned 0 pages
   likely_spa: false
-  etag: W/"2539049f9fd20d6f914dfcc7a575b252"
+  etag: W/"4e35d3d94e9e70e45d89beee5266053f"
   last_modified: Wed, 28 Aug 2024 11:00:01 GMT
-  last_checked: '2026-12-01T21:06:29+00:00'
-  consecutive_crawl_failures: 5
+  last_checked: '2027-01-01T11:21:31+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://canvas.hubspot.com/sitemap.xml
@@ -3242,17 +3195,17 @@
   hit_max_pages: false
   crawl_error: page exceeded 3000000 bytes, skipped
   likely_spa: false
-  etag: '"a795bf5bd1ee3eac74941f1316ba97b2"'
-  last_modified: Thu, 26 Nov 2026 16:09:46 GMT
-  last_checked: '2026-12-01T21:08:48+00:00'
+  etag: '"2c0f663eceed1cd2156a99bd6a0df9f9"'
+  last_modified: Mon, 14 Dec 2026 20:11:26 GMT
+  last_checked: '2027-01-01T11:22:55+00:00'
   likely_unmaintained: false
-  consecutive_crawl_failures: 4
+  consecutive_crawl_failures: 5
   unverified_resources: {}
   content_signals: {}
   content_signal_sources: {}
   thin_page_ratio: 1.0
   has_localized_docs: false
-  sitemap_url: https://www.ibm.com/content/dam/adobe-cms/IBM_Adobe_Sitemap.xml
+  sitemap_url: https://www.ibm.com/content/sitemap/href-sitemap-index.xml
 - organization: Indiana University
   design_system: Rivet
   start_urls:
@@ -3363,10 +3316,10 @@
   hit_max_pages: false
   crawl_error: crawl returned 0 pages
   likely_spa: false
-  etag: W/"6b0f0c1e-c51"
-  last_modified: Tue, 01 Dec 2026 18:04:14 GMT
-  last_checked: '2026-12-01T21:11:06+00:00'
-  consecutive_crawl_failures: 5
+  etag: W/"6b3475ed-c51"
+  last_modified: Wed, 30 Dec 2026 03:09:33 GMT
+  last_checked: '2027-01-01T11:25:01+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources: {}
   content_signals:
     accessibility_conformance: WCAG 2.1 AA
@@ -3383,8 +3336,8 @@
   hit_max_pages: false
   crawl_error: crawl returned 0 pages
   likely_spa: false
-  last_checked: '2026-12-01T21:12:24+00:00'
-  consecutive_crawl_failures: 5
+  last_checked: '2027-01-01T11:25:57+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources: {}
   content_signals:
     frameworks:
@@ -3402,8 +3355,8 @@
   hit_max_pages: false
   crawl_error: crawl returned 0 pages
   likely_spa: false
-  last_checked: '2026-12-01T21:12:54+00:00'
-  consecutive_crawl_failures: 5
+  last_checked: '2027-01-01T11:27:23+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources: {}
   content_signals:
     frameworks:
@@ -3543,69 +3496,31 @@
   design_system: PIE
   start_urls:
   - https://pie.design/
-  pages_indexed: 278
+  pages_indexed: 292
   resources:
     github:
-    - https://github.com/justeattakeaway/pie
-    - https://github.com/justeattakeaway/fozzie-components
-    - https://github.com/justeat/pie-project
     - https://github.com/justeat/pie-design-tokens
-    storybook:
-    - https://storybook.js.org/addons/@storybook/addon-a11y
     figma:
-    - https://figma.com/file/BRwqw7B4dm4mVPdvfVLSNY/Process
     - https://figma.com/design/k7gPJ4MZRUj4nlZK2hL0Op/-Core--Icons--PIE-3-
-    - https://figma.com/design/2c3RYLNtwjPhUdrmKlPg8D/-BA--Logistics-Delco---Patterns
-    - https://figma.com/design/XoCqFBgXafCrQR6hkuFaRj/-BA--Scoober-Logistics-%E2%80%93-Patterns--PIE-3-
     - https://figma.com/design/DoilInMsO5L6Rrui7IWgl3
-    - https://figma.com/design/64d6BFbEaP9tjrDmOCJpQh/%E2%9C%A8--Core--Foundations--PIE-3-
-    - https://figma.com/design/CSxFGnwnBBBNPF6FYeB8qs/-BA--Partner--PIE-3-
-    - https://figma.com/design/XK2nYzvIZ0QCATVuccBJUJ/-BA--Partner-Patterns--PIE-3-
-    - https://figma.com/design/KAsRXLmSLSQ8a2JLXg6OsS/-BA--Customer-%E2%80%93-Skip--PIE-3-
-    - https://figma.com/design/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8--Core--Web-Components--PIE-3-
-    - https://figma.com/design/0olH9rKFUmtbp3R6KmFqm1/Customer---JET---OA-OW-
-    - https://figma.com/design/vU0z8Jgaxm5SRDqnk6xY0j/-Core--Illustrations--PIE-3-
-    - https://figma.com/design/uaJffo34Bxyo3Xq67Okhvw/-BA--Skip-%E2%80%93-PLO--PIE-3-
-    - https://figma.com/design/k7gPJ4MZRUj4nlZK2hL0Op
-    - https://figma.com/design/3nSkAn3xL6jEOXKt1MePPd/-BA--Logistics-Delco---Components
-    - https://figma.com/design/vU0z8Jgaxm5SRDqnk6xY0j/-Core--Illustrations--PIE-3.0-
-    - https://figma.com/design/W4DEzDRBQOBohZ7yZr3LXf/-BA--Partner-Portal-%E2%80%93-Skip--PIE-3-
-    - https://figma.com/design/qVVNVoZgeqkQhlMxsrUhd7/Core-AI-Components
-    - https://figma.com/design/7Auqy3S8J787NywZ0gtgZm/-BA--Customer-%E2%80%93-JE---TA--PIE-3-
-    - https://figma.com/design/eUOZTTYaTYbmy73i0wpkL9/-Core--Brand-assets--PIE-3-
-    - https://figma.com/design/pPSC73rPin4csb8DiK1CRr/%E2%9C%A8-%5BCore%5D-Web-Components-%5BPIE-3%5D
-    - https://figma.com/design/pPSC73rPin4csb8DiK1CRr
-    - https://figma.com/design/hvXst0EMuOpwgMcWp6mbib/-BA--Scoober-Logistics-%E2%80%93-Components--PIE-3-
-    - https://figma.com/design/DoilInMsO5L6Rrui7IWgl3/%E2%9C%A8--Core--Apps-Components--PIE-3-
     - https://figma.com/design/OOgnT2oNMdGFytj5AanYvt/-Core--Web-Component-Documentation--PIE-3-
-    - https://figma.com/design/2JSAh62IcfXyVffR5yT6Sg/-BA--Fintech--PIE-3-
-    - https://figma.com/design/mJiLMfnMfnEYWJh2Njutdq/-Core--Motion--PIE-3-
-    - https://figma.com/file/Rqz8KHogVsGCS4j0nDueNo/[Core]-Patterns-%E2%9A%AA%EF%B8%8F-[PIE-2.0]
-    - https://figma.com/design/eAITIXG1I2aIvHgkhyc5ro/3D-devices
+    - https://figma.com/design/k7gPJ4MZRUj4nlZK2hL0Op
+    - https://figma.com/design/pPSC73rPin4csb8DiK1CRr
+    - https://figma.com/design/DoilInMsO5L6Rrui7IWgl3/%E2%9C%A8--Core--Apps-Components--PIE-3-
     agent_instructions:
     - https://pie.design/llms.txt
-    npm:
-    - https://npmjs.com/package/@justeattakeaway/pie-webc
-    - https://npmjs.com/package/@justeattakeaway/pie-css
-    icons:
-    - https://pie.design/components/tooltip/icon/web
-    - https://pie.design/components/tooltip/icon/motion
-    - https://pie.design/components/tooltip/icon
-  hit_max_pages: false
+  hit_max_pages: true
   crawl_error: ''
   likely_spa: false
   github_meta:
     license: Apache-2.0
     stars: 42
     last_pushed: '2026-12-02T18:49:27Z'
-  etag: W/"3ac4263102943668a3ea2e6aa57c8a5b"
-  last_modified: Wed, 02 Dec 2026 15:43:50 GMT
-  last_checked: '2026-12-03T03:54:58+00:00'
+  etag: W/"6db75befa0caf1373b310a2c9938136e"
+  last_modified: Wed, 30 Dec 2026 11:23:35 GMT
+  last_checked: '2027-01-01T11:32:47+00:00'
   consecutive_crawl_failures: 0
-  unverified_resources:
-    github:
-    - https://github.com/google/Accessibility-Test-Framework-for-Android
-    - https://github.com/google/GTXiLib
+  unverified_resources: {}
   content_signals:
     governance_model: true
     dark_mode: true
@@ -3613,7 +3528,7 @@
     - React
     - Vue
     - Web Components
-    - Jetpack Compose
+    - SwiftUI
   npm_meta:
     latest_version: 1.1.5
     last_published: '2026-12-02T15:45:55.073Z'
@@ -3624,10 +3539,10 @@
     governance_model: https://pie.design/foundations/design-tokens/updates-and-maintenance
     dark_mode: https://pie.design/foundations/colour
     frameworks:
-      React: https://pie.design/foundations/design-tokens/updates-and-maintenance
-      Vue: https://pie.design/foundations/design-tokens/updates-and-maintenance
-      Web Components: https://pie.design/foundations/design-tokens/updates-and-maintenance
-      Jetpack Compose: https://pie.design/foundations/iconography/code
+      React: https://pie.design/components/navigation/app-bar
+      Vue: https://pie.design/components/navigation/app-bar
+      Web Components: https://pie.design/components/navigation/app-bar
+      SwiftUI: https://pie.design/components/navigation/app-bar
   thin_page_ratio: 0.07
   has_localized_docs: false
   render_mode: ''
@@ -3697,11 +3612,11 @@
     with url: / (Caused by NameResolutionError("HTTPSConnection(host=''orbit.kiwi'',
     port=443): Failed to resolve ''orbit.kiwi'' ([Errno -5] No address associated
     with hostname)"))'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T21:14:59+00:00'
+  last_checked: '2027-01-01T11:28:46+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -3710,13 +3625,13 @@
   design_system: KoliBri - Public UI
   start_urls:
   - https://public-ui.github.io/
-  pages_indexed: 322
-  hit_max_pages: false
+  pages_indexed: 326
+  hit_max_pages: true
   crawl_error: ''
   likely_spa: false
-  etag: W/"6b102da5-7979"
-  last_modified: Wed, 02 Dec 2026 14:39:33 GMT
-  last_checked: '2026-12-03T04:00:18+00:00'
+  etag: W/"6b34e83e-740a"
+  last_modified: Wed, 30 Dec 2026 11:17:18 GMT
+  last_checked: '2027-01-01T11:37:02+00:00'
   consecutive_crawl_failures: 0
   unverified_resources: {}
   content_signals:
@@ -3734,17 +3649,9 @@
   thin_page_ratio: 0.02
   has_localized_docs: false
   resources:
-    markdown_docs:
-    - https://gitlab.opencode.de/kern-ux/kern-developer-kit/-/blob/main/CONTRIBUTING.md
-    npm:
-    - https://npmjs.com/package/@public-ui/kolibri-cli
     icons:
     - https://public-ui.github.io/docs/components/icon
-    - https://public-ui.github.io/v2/docs/tags/icon
-    - https://public-ui.github.io/v3/docs/components/icon
     - https://public-ui.github.io/en/docs/components/icon
-    - https://public-ui.github.io/v2/docs/components/icon
-    - https://public-ui.github.io/v3/docs/tags/icon
   npm_meta:
     latest_version: 4.6.0
     last_published: '2026-11-18T10:54:21.920Z'
@@ -3754,7 +3661,7 @@
   design_system: Kontur
   start_urls:
   - https://guides.kontur.ru/
-  pages_indexed: 89
+  pages_indexed: 91
   resources:
     icons:
     - https://guides.kontur.ru/re/sources/icons
@@ -3763,15 +3670,15 @@
   hit_max_pages: false
   crawl_error: ''
   likely_spa: false
-  etag: W/"dadd-87RrFLqAVMfq+FC8xoU6L+nkWuM"
-  last_checked: '2026-12-01T21:24:16+00:00'
+  etag: W/"e08c-qMdaTr7Qpf6R0zhKQfph7tncCvU"
+  last_checked: '2027-01-01T11:35:25+00:00'
   consecutive_crawl_failures: 0
   unverified_resources: {}
   content_signals:
     frameworks:
     - React
   sitemap_url: https://guides.kontur.ru/sitemap.xml
-  sitemap_last_modified: '2026-11-30T10:31:58Z'
+  sitemap_last_modified: '2026-12-29T10:30:08Z'
   likely_unmaintained: false
   content_signal_sources:
     frameworks:
@@ -3811,13 +3718,13 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: '404 Client Error: Not Found for url: https://liferay.design/lexicon'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://liferay.design/sitemap.xml
-  sitemap_last_modified: '2026-09-29T14:18:34+00:00'
-  last_checked: '2026-12-01T21:19:00+00:00'
+  sitemap_last_modified: '2026-10-08T15:46:28+00:00'
+  last_checked: '2027-01-01T11:32:09+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -3865,17 +3772,17 @@
   hit_max_pages: false
   crawl_error: 'HTTPSConnectionPool(host=''duetds.com'', port=443): Max retries exceeded
     with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host=''duetds.com'',
-    port=443) at 0x7f5de4f25a30>, ''Connection to duetds.com timed out. (connect timeout=10)''))'
+    port=443) at 0x7f802bd28f80>, ''Connection to duetds.com timed out. (connect timeout=10)''))'
   likely_spa: false
   github_meta:
     license: NOASSERTION
     stars: 6
     last_pushed: '2022-03-02T14:15:13Z'
-  etag: W/"0x8DF4FB21D7813C0"
-  last_modified: Tue, 01 Dec 2026 13:50:52 GMT
-  last_checked: '2026-12-01T21:20:57+00:00'
+  etag: W/"0x8DF659A0448F6AE"
+  last_modified: Tue, 29 Dec 2026 10:53:48 GMT
+  last_checked: '2027-01-01T11:35:07+00:00'
   likely_unmaintained: false
-  consecutive_crawl_failures: 4
+  consecutive_crawl_failures: 5
   unverified_resources: {}
   content_signals: {}
   content_signal_sources: {}
@@ -3892,11 +3799,11 @@
     retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host=''rizzo.lonelyplanet.com'',
     port=443): Failed to resolve ''rizzo.lonelyplanet.com'' ([Errno -5] No address
     associated with hostname)"))'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T21:21:12+00:00'
+  last_checked: '2027-01-01T11:34:44+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -4132,19 +4039,23 @@
   design_system: Mapbox Base
   start_urls:
   - https://www.mapbox.com/design-system
-  pages_indexed: 0
+  pages_indexed: 1
   hit_max_pages: false
   crawl_error: '401 Client Error: Unauthorized for url: https://www.mapbox.com/design-system'
-  consecutive_crawl_failures: 5
-  likely_spa: false
+  consecutive_crawl_failures: 6
+  likely_spa: true
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://www.mapbox.com/sitemap.xml
-  last_checked: '2026-12-01T21:23:28+00:00'
+  last_checked: '2027-01-01T11:37:18+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
-  thin_page_ratio: 1.0
+  thin_page_ratio: 0.0
   has_localized_docs: false
+  sitemap_last_modified: '2026-12-23T20:24:35.565Z'
+  resources:
+    agent_instructions:
+    - https://www.mapbox.com/llms.txt
 - organization: Marvel
   design_system: Marvel Styleguide
   start_urls:
@@ -4366,7 +4277,7 @@
       React: https://mongodb.design/component/date-picker/design-docs
   thin_page_ratio: 0.83
   has_localized_docs: false
-  last_checked: '2026-12-01T21:28:39+00:00'
+  last_checked: '2027-01-01T11:41:36+00:00'
   resources:
     github:
     - https://github.com/mongodb/leafygreen-ui
@@ -4377,8 +4288,8 @@
     - https://mongodb.design/component/icon/guidelines
   github_meta:
     license: Apache-2.0
-    stars: 275
-    last_pushed: '2026-11-25T05:03:39Z'
+    stars: 277
+    last_pushed: '2026-12-22T23:20:23Z'
   render_mode: ''
 - organization: Monzo
   design_system: Monzo Tone of Voice
@@ -4429,42 +4340,42 @@
   pages_indexed: 154
   resources:
     github:
-    - https://github.com/mozilla/protocol-tokens
     - https://github.com/mozilla/protocol
+    - https://github.com/mozilla/protocol-tokens
     npm:
     - https://npmjs.com/package/@mozilla-protocol/tokens
     - https://npmjs.com/package/@mozilla-protocol/core
-  hit_max_pages: false
+  hit_max_pages: true
   crawl_error: ''
   likely_spa: false
   github_meta:
     license: MPL-2.0
-    stars: 29
-    last_pushed: '2026-04-02T06:45:49Z'
+    stars: 304
+    last_pushed: '2026-12-31T07:59:29Z'
   npm_meta:
     latest_version: 7.0.0
     last_published: '2025-08-26T22:32:12.156Z'
-    weekly_downloads: 374
-  etag: W/"9c8975cf3f95c7c57c5447987253f739-ssl"
-  last_checked: '2026-12-03T03:53:32+00:00'
+    weekly_downloads: 419
+  etag: W/"275e1d0bcaa03a70b2644e6c177278e9-ssl"
+  last_checked: '2027-01-01T11:45:52+00:00'
   consecutive_crawl_failures: 0
   unverified_resources:
     github:
-    - https://help.github.com/articles/creating-a-pull-request-from-a-fork
-    - https://help.github.com/articles/creating-and-deleting-branches-within-your-repository
-    - https://help.github.com/articles/set-up-git
-    - https://help.github.com/articles/pushing-to-a-remote
-    - https://help.github.com/articles/editing-files-in-another-users-repository
-    - https://help.github.com/articles/fork-a-repo
     - https://help.github.com/articles/cloning-a-repository
+    - https://help.github.com/articles/creating-and-deleting-branches-within-your-repository
+    - https://help.github.com/articles/pushing-to-a-remote
+    - https://help.github.com/articles/fork-a-repo
+    - https://help.github.com/articles/set-up-git
+    - https://help.github.com/articles/creating-a-pull-request-from-a-fork
+    - https://help.github.com/articles/editing-files-in-another-users-repository
   content_signals:
-    dark_mode: true
     validation_loop: true
+    dark_mode: true
   likely_unmaintained: false
   content_signal_sources:
-    dark_mode: https://protocol.mozilla.org/components/detail/sticky-promo--dark-theme
     validation_loop: https://protocol.mozilla.org/docs/contributing/css-guide
-  thin_page_ratio: 0.04
+    dark_mode: https://protocol.mozilla.org/components/detail/sticky-promo--dark-theme
+  thin_page_ratio: 0.03
   has_localized_docs: false
   render_mode: ''
 - organization: Mozilla firefox
@@ -4534,9 +4445,9 @@
   hit_max_pages: false
   crawl_error: crawl returned 0 pages
   likely_spa: false
-  etag: W/"33b002ab6644e84041c3f83061a22df7"
-  last_checked: '2026-12-01T21:30:11+00:00'
-  consecutive_crawl_failures: 5
+  etag: W/"64dafac7a9794adf4c1443a2e9871feb"
+  last_checked: '2027-01-01T11:43:29+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://feelix.myob.com/sitemap.xml
@@ -4662,13 +4573,13 @@
     retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, "[SSL:
     CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate
     is not valid for ''nationbuilder.design''. (_ssl.c:1011)")))'
-  consecutive_crawl_failures: 3
+  consecutive_crawl_failures: 4
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://www.nationbuilder.design/sitemap_index.xml
-  sitemap_last_modified: '2026-12-01T21:31:22Z'
-  last_checked: '2026-12-01T21:31:23+00:00'
+  sitemap_last_modified: '2027-01-01T11:44:14Z'
+  last_checked: '2027-01-01T11:44:14+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 0.1
@@ -4682,7 +4593,7 @@
   crawl_error: ''
   likely_spa: false
   last_modified: Tue, 24 Nov 2026 23:00:05 GMT
-  last_checked: '2026-12-01T21:33:01+00:00'
+  last_checked: '2027-01-01T11:46:26+00:00'
   likely_unmaintained: false
   consecutive_crawl_failures: 0
   unverified_resources: {}
@@ -4754,13 +4665,13 @@
   likely_spa: false
   etag: W/"206788fed97911fc752f6a67a1aa4a38"
   last_modified: Thu, 16 Jul 2020 04:29:12 GMT
-  last_checked: '2026-12-01T21:34:43+00:00'
+  last_checked: '2027-01-01T11:47:45+00:00'
   consecutive_crawl_failures: 0
   unverified_resources:
     github:
+    - https://github.com/alphagov/govuk-frontend
     - https://github.com/GOVTNZ/govtnz-design-system
     - https://github.com/kristoferjoseph/flexboxgrid
-    - https://github.com/alphagov/govuk-frontend
   content_signals:
     dark_mode: true
     frameworks:
@@ -4779,11 +4690,11 @@
   design_system: Design System
   start_urls:
   - https://designsystem.education.govt.nz/
-  pages_indexed: 60
+  pages_indexed: 61
   hit_max_pages: false
   crawl_error: ''
   likely_spa: false
-  last_checked: '2026-12-01T21:36:30+00:00'
+  last_checked: '2027-01-01T11:49:32+00:00'
   resources:
     icons:
     - https://m3.material.io/styles/icons/overview
@@ -4845,42 +4756,42 @@
   design_system: Service Manual
   start_urls:
   - https://service-manual.nhs.uk/
-  pages_indexed: 213
+  pages_indexed: 218
   resources:
     github:
-    - https://github.com/nhsuk/nhsuk-frontend
+    - https://github.com/nhsuk/nhsuk-service-manual-backlog
     - https://github.com/NHSDigital/nhsuk-frontend-jinja
     - https://github.com/NHSDigital/nhsuk-react-components
-    - https://github.com/nhsuk/nhsuk-service-manual-backlog
+    - https://github.com/nhsuk/nhsuk-frontend
     figma:
     - https://figma.com/community/file/1217465175363344449/nhs-figma-design-system
     icons:
     - https://service-manual.nhs.uk/design-example/styles/icons/user
-    - https://service-manual.nhs.uk/design-system/styles/icons
-    - https://service-manual.nhs.uk/design-example/styles/icons/arrows
-    - https://service-manual.nhs.uk/design-example/styles/icons/tick-and-cross
-    - https://service-manual.nhs.uk/design-example/styles/icons/sizes
-    - https://service-manual.nhs.uk/design-example/styles/icons/arrow-right-circle
     - https://service-manual.nhs.uk/design-example/styles/icons/chevron-right-circle
+    - https://service-manual.nhs.uk/design-system/styles/icons
+    - https://service-manual.nhs.uk/design-example/styles/icons/sizes
+    - https://service-manual.nhs.uk/design-example/styles/icons/arrows
     - https://service-manual.nhs.uk/design-example/styles/icons/search
-  hit_max_pages: false
+    - https://service-manual.nhs.uk/design-example/styles/icons/arrow-right-circle
+    - https://service-manual.nhs.uk/design-example/styles/icons/tick-and-cross
+  hit_max_pages: true
   crawl_error: ''
   likely_spa: false
   github_meta:
     license: null
-    stars: 5
-    last_pushed: '2026-11-25T16:21:18Z'
-  last_checked: '2026-12-03T04:06:13+00:00'
-  likely_unmaintained: false
+    stars: 68
+    last_pushed: '2024-10-24T14:59:56Z'
+  last_checked: '2027-01-01T11:56:38+00:00'
+  likely_unmaintained: true
   consecutive_crawl_failures: 0
   unverified_resources: {}
   content_signals:
-    accessibility_conformance: WCAG 2.2 AA
     governance_model: true
+    accessibility_conformance: WCAG 2.1 AA
   content_signal_sources:
-    accessibility_conformance: https://service-manual.nhs.uk/standards-and-technology/service-standard-points/5-make-sure-everyone-can-use-the-service
     governance_model: https://service-manual.nhs.uk/standards-and-technology/service-standard-points/9-create-a-secure-service-which-protects-peoples-privacy
-  thin_page_ratio: 0.46
+    accessibility_conformance: https://service-manual.nhs.uk/accessibility/design
+  thin_page_ratio: 0.02
   has_localized_docs: false
   sitemap_url: https://service-manual.nhs.uk/sitemap.xml
   render_mode: ''
@@ -5030,31 +4941,31 @@
     storybook:
     - https://master--5f60c6c285eaad0022dce67f.chromatic.com/
     figma:
-    - https://figma.com/file/IH4gk9P2E4xEYiNKoD22Jd/NDS-v1
     - https://figma.com/file/jRQxfwCL27gfqfrdCxOIQG/NDS
+    - https://figma.com/file/IH4gk9P2E4xEYiNKoD22Jd/NDS-v1
     markdown_docs:
     - https://github.com/nulogy/design-system/blob/master/components/README.md
     icons:
-    - https://fonts.google.com/icons
     - https://nulogy.design/components/icon
+    - https://fonts.google.com/icons
   hit_max_pages: false
   crawl_error: ''
   likely_spa: false
   etag: W/"63652f25-bd94"
   last_modified: Fri, 04 Nov 2022 15:26:29 GMT
-  last_checked: '2026-12-01T21:41:49+00:00'
+  last_checked: '2027-01-01T11:54:40+00:00'
   likely_unmaintained: false
   consecutive_crawl_failures: 0
   unverified_resources:
     github:
     - https://github.com/semantic-release/changelog
-    - https://github.com/features/actions
     - https://github.com/semantic-release/npm
-    - https://github.com/semantic-release/release-notes-generator
-    - https://github.com/semantic-release/github
-    - https://github.com/semantic-release/semantic-release
-    - https://github.com/semantic-release/commit-analyzer
+    - https://github.com/features/actions
     - https://github.com/semantic-release/git
+    - https://github.com/semantic-release/release-notes-generator
+    - https://github.com/semantic-release/semantic-release
+    - https://github.com/semantic-release/github
+    - https://github.com/semantic-release/commit-analyzer
   content_signals:
     frameworks:
     - React
@@ -5221,11 +5132,11 @@
     exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host=''studio.patreon.com'',
     port=443): Failed to resolve ''studio.patreon.com'' ([Errno -2] Name or service
     not known)"))'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T21:44:04+00:00'
+  last_checked: '2027-01-01T11:57:16+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -5359,11 +5270,11 @@
     retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host=''sparkdesignsystem.com'',
     port=443): Failed to resolve ''sparkdesignsystem.com'' ([Errno -5] No address
     associated with hostname)"))'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T21:46:44+00:00'
+  last_checked: '2027-01-01T11:59:10+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -5678,21 +5589,31 @@
   design_system: Reshaped
   start_urls:
   - https://reshaped.so/content/docs/getting-started/overview
-  pages_indexed: 0
+  pages_indexed: 1
   hit_max_pages: false
-  crawl_error: '404 Client Error: Not Found for url: https://www.reshaped.so/content/docs/getting-started/overview'
-  consecutive_crawl_failures: 4
-  likely_spa: false
+  crawl_error: '404 Client Error: Not Found for url: https://reshaped.so/content/docs/getting-started/overview'
+  consecutive_crawl_failures: 5
+  likely_spa: true
   unverified_resources: {}
-  content_signals: {}
-  etag: W/"5893751eb4f9d8ab6df45a7dd0f07f7d"
-  last_modified: Sat, 21 Nov 2026 23:50:01 GMT
+  content_signals:
+    dark_mode: true
+    frameworks:
+    - React
+  etag: W/"ae86e94d4103778a38fde0407e54c623"
+  last_modified: Thu, 24 Dec 2026 15:33:42 GMT
   sitemap_url: https://reshaped.so/sitemap.xml
-  last_checked: '2026-12-01T21:49:46+00:00'
+  last_checked: '2027-01-01T12:02:59+00:00'
   likely_unmaintained: false
-  content_signal_sources: {}
-  thin_page_ratio: 1.0
+  content_signal_sources:
+    dark_mode: https://reshaped.so/llms.txt
+    frameworks:
+      React: https://reshaped.so/llms.txt
+  thin_page_ratio: 0.0
   has_localized_docs: false
+  sitemap_last_modified: '2026-12-21'
+  resources:
+    agent_instructions:
+    - https://reshaped.so/llms.txt
 - organization: Royal Canin
   design_system: Royal Canin's Design Language
   start_urls:
@@ -5706,13 +5627,13 @@
   likely_spa: false
   unverified_resources:
     github:
-    - https://github.com/ganlanyuan/tiny-slider
-    - https://github.com/atomiks/tippyjs
     - https://github.com/leongersen/noUiSlider
+    - https://github.com/atomiks/tippyjs
     - https://github.com/dbushell/Pikaday
-    - https://github.com/Pikaday/Pikaday
+    - https://github.com/ganlanyuan/tiny-slider
     - https://github.com/dixonandmoe/rellax
     - https://github.com/roadhump/SublimeLinter-eslint
+    - https://github.com/Pikaday/Pikaday
     - https://github.com/jshjohnson/Choices
   content_signals:
     validation_loop: true
@@ -5723,7 +5644,7 @@
   etag: '"06f8f5297f0d91:0"'
   last_modified: Tue, 26 Sep 2023 16:34:30 GMT
   sitemap_url: https://developer.royalcanin.com/sitemap.xml
-  last_checked: '2026-12-01T21:51:32+00:00'
+  last_checked: '2027-01-01T12:04:26+00:00'
   likely_unmaintained: false
   consecutive_crawl_failures: 0
   content_signal_sources:
@@ -5741,11 +5662,11 @@
     retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host=''luna.sainsburys.co.uk'',
     port=443): Failed to resolve ''luna.sainsburys.co.uk'' ([Errno -2] Name or service
     not known)"))'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T21:50:03+00:00'
+  last_checked: '2027-01-01T12:03:35+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -5819,8 +5740,8 @@
   hit_max_pages: false
   crawl_error: ''
   likely_spa: false
-  etag: W/"199f9-fjI3MKxb8oR1jBEoRuC7/vqc72A"
-  last_checked: '2026-12-01T21:53:50+00:00'
+  etag: W/"19a01-90D+FW9Q4UBFT2Ry8oEBHoyEvKs"
+  last_checked: '2027-01-01T12:06:51+00:00'
   likely_unmaintained: false
   consecutive_crawl_failures: 0
   unverified_resources: {}
@@ -5829,7 +5750,7 @@
   thin_page_ratio: 0.02
   has_localized_docs: false
   sitemap_url: https://developer.samsung.com/sitemap.xml
-  sitemap_last_modified: '2026-11-27'
+  sitemap_last_modified: '2026-12-28'
   render_mode: ''
 - organization: SAP
   design_system: Fiori
@@ -5838,17 +5759,17 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: '403 Client Error: Forbidden for url: https://www.sap.com/design-system/fiori-design-web'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T21:52:15+00:00'
+  last_checked: '2027-01-01T12:05:10+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
   has_localized_docs: false
-  sitemap_url: https://www.sap.com/sitemap-documents-index.xml
-  sitemap_last_modified: '2026-12-01T00:00:35Z'
+  sitemap_url: https://www.sap.com/sitemap-videos-index.xml
+  sitemap_last_modified: '2027-01-01T00:00:43Z'
 - organization: SAP
   design_system: Fiori Fundamentals
   start_urls:
@@ -5924,11 +5845,11 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: '403 Client Error: Forbidden for url: https://tegel.scania.com/'
-  consecutive_crawl_failures: 6
+  consecutive_crawl_failures: 7
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T21:53:33+00:00'
+  last_checked: '2027-01-01T12:06:21+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -5940,11 +5861,11 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: '403 Client Error: Forbidden for url: https://tegel.scania.com/home'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T21:53:24+00:00'
+  last_checked: '2027-01-01T12:06:11+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -6097,9 +6018,9 @@
     github:
     - https://github.com/YannLynn/semi-ai-chat-demo
     figma:
-    - https://figma.com/community/file/1509783980598707066/semi-design-library
     - https://figma.com/design/81rCf36kFTcxedsGgAibzd/Semi-Design--Base-
     - https://figma.com/file/TlLeWouyImYUexTmhdLiIn/D2C-Getting-Start-Demo%EF%BC%88Figma-Community%EF%BC%89
+    - https://figma.com/community/file/1509783980598707066/semi-design-library
     - https://figma.com/file/TlLeWouyImYUexTmhdLiIn/D2C-Getting-Start-Demo
     mcp:
     - https://modelcontextprotocol.io/
@@ -6111,22 +6032,22 @@
   crawl_error: ''
   likely_spa: false
   npm_meta:
-    latest_version: 2.105.2
-    last_published: '2026-11-24T03:58:08.591Z'
-    weekly_downloads: 2373
-  last_checked: '2026-12-01T22:04:04+00:00'
+    latest_version: 2.106.0
+    last_published: '2026-12-22T11:11:41.502Z'
+    weekly_downloads: 5123
+  last_checked: '2027-01-01T12:16:10+00:00'
   likely_unmaintained: false
   consecutive_crawl_failures: 0
   unverified_resources:
     github:
-    - https://github.com/clauderic/dnd-kit
-    - https://github.com/bvaughn/react-virtualized
     - https://github.com/clauderic/react-sortable-hoc
-    - https://github.com/CassetteRocks/react-infinite-scroller
-    - https://github.com/stipsan/scroll-into-view-if-needed
-    - https://github.com/airbnb/lottie-web
     - https://github.com/microsoft/vscode
+    - https://github.com/stipsan/scroll-into-view-if-needed
+    - https://github.com/clauderic/dnd-kit
+    - https://github.com/CassetteRocks/react-infinite-scroller
+    - https://github.com/airbnb/lottie-web
     - https://github.com/yiminghe/async-validator
+    - https://github.com/bvaughn/react-virtualized
     npm:
     - https://npmjs.com/package/reset-css
   content_signals:
@@ -6142,7 +6063,7 @@
   thin_page_ratio: 0.12
   has_localized_docs: false
   sitemap_url: https://semi.design/sitemap.xml
-  sitemap_last_modified: '2026-11-23T06:49:47.382Z'
+  sitemap_last_modified: '2026-12-23T06:46:41.142Z'
   github_meta:
     license: MIT
     stars: 13
@@ -6156,60 +6077,27 @@
   resources:
     github:
     - https://github.com/semrush/intergalactic
-    figma:
-    - https://figma.com/design/hwYZpLVEg6TU1AFwpBvYXA/%F0%9F%90%8B-Table-Components
-    - https://figma.com/file/eqedT6ztHYWNoikkTOmiUV/Notes-%E2%80%A2-List%2C-widget%2C-library
-    - https://figma.com/design/iwWLdt4VZkZBx1XQltLsBL/Libraries-onboarding---playground-%F0%9F%8E%93
-    - https://figma.com/design/RLic9ruqNNm6qgARKFk5Ae/%F0%9F%90%8B-Core-Components
-    - https://figma.com/design/EWdX1ly5KsoNu8sywYJdKk/%F0%9F%92%A0-UX-Patterns
-    - https://figma.com/design/uBxKSTlXSEDiKvFp6txzrr/%F0%9F%93%AE-Product-Email-Library
-    - https://figma.com/design/3oPFz95uakNgr0diY7k5dW/%F0%9F%90%8B-Design-Tokens
-    - https://figma.com/file/EWdX1ly5KsoNu8sywYJdKk
-    - https://figma.com/file/ZDRC056k8PbUFi3qoFAWj9/Design-File-Template-Library
-    - https://figma.com/file/eqmm39DfX895qOSM0KnQGb/Web-performance-schemes
-    - https://figma.com/design/lVX2dKnVFtcSTQV7eSS5j1/%F0%9F%90%8B-Icons
-    - https://figma.com/file/EWdX1ly5KsoNu8sywYJdKk/%F0%9F%92%A0-UX-Patterns
-    - https://figma.com/design/DjWsMXmFfCMxtiyNtoYjRO/%F0%9F%90%8B-Flags
-    - https://figma.com/design/EBG44NotS7lmjZnUOkhyrp/%F0%9F%90%8B-Charts-Components
-    - https://figma.com/design/t7T1SLzIkERV1IrsjsKugE/%F0%9F%90%8B-UX-Patterns
-    - https://figma.com/design/1zWWz7R5Lt9tt9BM6Bzf6W/%F0%9F%90%8B-Filter-Patterns
-    markdown_docs:
-    - https://github.com/semrush/intergalactic/blob/HEAD/tools/babel-plugin-react-semcore/README.md
-    - https://github.com/semrush/intergalactic/tree/HEAD/tools/process-css-unplugin/README.md
     icons:
-    - https://developer.semrush.com/intergalactic/style/icon/icon-changelog
-    - https://developer.semrush.com/intergalactic/style/icon/icon-a11y
-    - https://developer.semrush.com/intergalactic/style/icon/icon-code
-    - https://developer.semrush.com/intergalactic/style/icon/icon
     - https://developer.semrush.com/intergalactic/style/icon/icon-api
+    - https://developer.semrush.com/intergalactic/style/icon/icon
     agent_instructions:
     - https://developer.semrush.com/llms.txt
-  hit_max_pages: false
+  hit_max_pages: true
   crawl_error: ''
   likely_spa: false
   github_meta:
     license: MIT
-    stars: 186
-    last_pushed: '2026-12-02T15:04:21Z'
+    stars: 184
+    last_pushed: '2026-12-31T11:06:37Z'
   npm_meta:
     latest_version: 1.1.0
     weekly_downloads: 43
-  etag: W/"6b0d89c1-114c0"
-  last_modified: Mon, 30 Nov 2026 14:35:45 GMT
-  last_checked: '2026-12-03T04:10:00+00:00'
+  etag: W/"6b23ff27-114c0"
+  last_modified: Thu, 17 Dec 2026 15:26:31 GMT
+  last_checked: '2027-01-01T12:12:06+00:00'
   likely_unmaintained: false
   consecutive_crawl_failures: 0
-  unverified_resources:
-    github:
-    - https://github.com/d3/d3-shape
-    - https://github.com/bvaughn/react-virtualized
-    - https://github.com/d3/d3-scale
-    - https://github.com/unjs/unplugin
-    npm:
-    - https://npmjs.com/package/webpack-node-externals
-    - https://npmjs.com/package/webpack-bundle-analyzer
-    - https://npmjs.com/package/@semcore/stylelint-plugin
-    - https://npmjs.com/package/update-by-scope
+  unverified_resources: {}
   content_signals:
     exemplars: true
     frameworks:
@@ -6218,7 +6106,7 @@
     exemplars: https://developer.semrush.com/intergalactic/components/button/button
     frameworks:
       React: https://developer.semrush.com/intergalactic
-  thin_page_ratio: 0.01
+  thin_page_ratio: 0.04
   has_localized_docs: false
   sitemap_url: https://developer.semrush.com/sitemap.xml
   render_mode: ''
@@ -6228,13 +6116,12 @@
   - https://horizon.servicenow.com/
   pages_indexed: 0
   hit_max_pages: false
-  crawl_error: 'HTTPSConnectionPool(host=''horizon.servicenow.com'', port=443): Read
-    timed out. (read timeout=30)'
-  consecutive_crawl_failures: 5
+  crawl_error: '403 Client Error: Forbidden for url: https://horizon.servicenow.com/'
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T21:58:31+00:00'
+  last_checked: '2027-01-01T12:09:47+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -6243,74 +6130,63 @@
   design_system: Anvil
   start_urls:
   - https://anvil.servicetitan.com/
-  pages_indexed: 380
+  pages_indexed: 474
   resources:
     github:
-    - https://github.com/servicetitan/hammer
     - https://github.com/servicetitan/anvil2-ios
+    - https://github.com/servicetitan/hammer
     storybook:
     - https://storybook.js.org/docs/writing-tests/accessibility-testing
-    - https://storybook.js.org/
-    - https://main--64627e95c8a540f70fd17e9e.chromatic.com/
-    - https://chromatic.com/
     figma:
-    - https://figma.com/design/QEIsArLktLeJAaFvcpw3PO/AI-Kit-Web-Component-Library
-    - https://figma.com/design/gjGWnAOnI1kukfzjsUQ6dP/Mobile-Agentic-Component-Library
-    - https://figma.com/design/mDQWExIArlqrnHQMvOW2O6/Slider
     - https://figma.com/design/xaNQsvRKczoxu7pj0M6QT8/Anvil2-v3
+    - https://figma.com/design/gjGWnAOnI1kukfzjsUQ6dP/branch/Flafpie9NO7GglSCPpkLMo/-NEW--Mobile-Component-Library
     - https://figma.com/design/KfMPM2hzHLX6Sr1YGWNXHc/Anvil2
-    - https://figma.com/proto/xDpwL1pomsuEb4vd8X42PT/Anvil-Color-Accessibility-Guide
-    - https://figma.com/design/jgymIi7ydk9JE2Q5RM6uLz/%F0%9F%8C%88-Spike--Expanded-Color-Ramps-in-Anvil
+    - https://figma.com/design/yCDxYsAsJzB120nUeU8I1T/Summaries-In-Anvil
+    - https://figma.com/design/gjGWnAOnI1kukfzjsUQ6dP/Mobile-Agentic-Component-Library
+    - https://figma.com/design/QEIsArLktLeJAaFvcpw3PO/AI-Kit-Web-Component-Library
     markdown_docs:
-    - https://github.com/servicetitan/hammer/blob/main/packages/anvil2/README.md
-    - https://github.com/servicetitan/hammer/blob/main/README.md
-    - https://github.com/servicetitan/hammer/blob/main/CONTRIBUTING.md
+    - https://github.com/servicetitan/hammer/blob/main/apps/anvil2-android-sample/README.md
+    - https://github.com/servicetitan/hammer/blob/main/apps/anvil2-ios-sample/README.md
+    - https://github.com/servicetitan/hammer/tree/main/packages/ext-common/README.md
     agent_instructions:
     - https://anvil.servicetitan.com/llms.txt
     - https://anvil.servicetitan.com/llms-full.txt
     - https://anvil.servicetitan.com/AGENTS.md
-    npm:
-    - https://npmjs.com/package/@servicetitan/startup
-    - https://npmjs.com/package/@servicetitan/anvil2
     icons:
-    - https://anvil.servicetitan.com/docs/icons/index
-    - https://anvil.servicetitan.com/docs/icons/material
     - https://anvil.servicetitan.com/docs/icons
+    - https://anvil.servicetitan.com/docs/icons/material
     - https://anvil.servicetitan.com/docs/icons/lucide
     - https://fonts.google.com/icons
-    - https://anvil.servicetitan.com/docs/components/icon/tokens
     - https://anvil.servicetitan.com/docs/components/icon/web
+    - https://anvil.servicetitan.com/docs/icons/index
     mcp:
     - https://anvil.servicetitan.com/.well-known/mcp.json
-  hit_max_pages: false
+  hit_max_pages: true
   crawl_error: ''
   likely_spa: false
-  last_checked: '2026-12-03T04:26:40+00:00'
+  last_checked: '2027-01-01T12:27:08+00:00'
   consecutive_crawl_failures: 0
   unverified_resources:
     github:
     - https://github.com/dequelabs/axe-core
-    - https://github.com/kentcdodds/match-sorter
   content_signals:
-    accessibility_conformance: WCAG 2.2 AA
     dark_mode: true
-    prohibition: true
     frameworks:
     - React
     - SwiftUI
     - Jetpack Compose
+    - Web Components
   sitemap_url: https://anvil.servicetitan.com/sitemap.xml
-  sitemap_last_modified: '2026-12-02T21:53:14.323Z'
+  sitemap_last_modified: '2026-12-29T15:50:01.127Z'
   likely_unmaintained: false
   content_signal_sources:
-    accessibility_conformance: https://anvil.servicetitan.com/docs/accessibility
-    dark_mode: https://anvil.servicetitan.com/docs/illustrations
-    prohibition: https://anvil.servicetitan.com/docs/charts/amcharts/getting-started
+    dark_mode: https://anvil.servicetitan.com/docs/components/alert/android
     frameworks:
       React: https://anvil.servicetitan.com/docs/getting-started
       SwiftUI: https://anvil.servicetitan.com/docs/getting-started
       Jetpack Compose: https://anvil.servicetitan.com/docs/getting-started
-  thin_page_ratio: 0.15
+      Web Components: https://anvil.servicetitan.com/docs/components/action-card/web
+  thin_page_ratio: 0.1
   has_localized_docs: false
   npm_meta:
     latest_version: 41.0.0
@@ -6318,7 +6194,7 @@
     weekly_downloads: 25674
   etag: W/"cs38o5pr05a17o"
   render_mode: ''
-  last_modified: Thu, 03 Dec 2026 03:58:33 GMT
+  last_modified: Thu, 31 Dec 2026 19:47:55 GMT
 - organization: Shopify
   design_system: Polaris
   start_urls:
@@ -6333,10 +6209,10 @@
     mcp:
     - https://polaris.shopify.com/.well-known/mcp.json
   etag: W/"1665de5f6b76e77f"
-  last_checked: '2026-12-01T21:59:48+00:00'
+  last_checked: '2027-01-01T12:11:46+00:00'
   hit_max_pages: false
   crawl_error: crawl returned 0 pages
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals:
@@ -6350,98 +6226,77 @@
   design_system: Siemens iX
   start_urls:
   - https://ix.siemens.io/
-  pages_indexed: 287
+  pages_indexed: 293
   resources:
     github:
-    - https://github.com/siemens/ix
-    - https://github.com/yagizhanNY/siemens-ix-blazor
     - https://github.com/siemens/ix-icons
+    - https://github.com/siemens/ix
     figma:
     - https://figma.com/design/KbgPxj7qLgngXkJfnDM4Ty/SDL-AI-UX-Guidelines
-    - https://figma.com/design/7QfrdFpMmjDSDFDhTXwhZs/Product-illustrations
+    - https://figma.com/design/r2nqdNNXXZtPmWuVjIlM1Q/iX-Components
     - https://figma.com/design/lqjt9c5IzzwQ4eJ4nqG7Kv/AI-Terminology
-    markdown_docs:
-    - https://github.com/siemens/ix/blob/main/CONTRIBUTING.md
     mcp:
-    - https://ix.siemens.io/docs/home/mcp-server.md
     - https://ix.siemens.io/docs/home/mcp-server
-    - https://ix.siemens.io//docs/home/mcp-server
-    skills:
-    - https://ix.siemens.io/docs/home/agent-skill.md
     icons:
-    - https://ix.siemens.io/docs/icons/developing-with-icons.md
-    - https://ix.siemens.io//docs/icons/developing-with-icons
-    - https://ix.siemens.io/docs/icons/developing-with-icons
-    - https://ix.siemens.io//docs/icons/icon-library
     - https://ix.siemens.io/docs/icon-library/icons
-    - https://brandville.siemens.com/en/design-elements/icons/ui-icons
-    - https://ix.siemens.io/docs/icons/icon-usage.md
     - https://ix.siemens.io/docs/icons/icon-library
-    - https://ix.siemens.io//docs/icons/design-new-icons
-    - https://ix.siemens.io/docs/icons/design-new-icons.md
-    - https://ix.siemens.io/docs/icons/icon-usage
-    - https://ix.siemens.io/docs/icons/icon-library.md
-    - https://ix.siemens.io//docs/icons/icon-usage
-    - https://ix.siemens.io/docs/icons/design-new-icons
     agent_instructions:
     - https://ix.siemens.io/llms.txt
     - https://ix.siemens.io/llms-full.txt
-  hit_max_pages: false
+  hit_max_pages: true
   crawl_error: ''
   likely_spa: false
-  etag: W/"6b06c611-12bd"
-  last_modified: Wed, 25 Nov 2026 11:27:13 GMT
-  last_checked: '2026-12-03T04:17:49+00:00'
+  etag: W/"6b33da37-12bd"
+  last_modified: Tue, 29 Dec 2026 16:05:11 GMT
+  last_checked: '2027-01-01T12:20:11+00:00'
   consecutive_crawl_failures: 0
-  unverified_resources:
-    github:
-    - https://github.com/Rich-Harris/degit
-    npm:
-    - https://npmjs.com/package/@axe-core/playwright
+  unverified_resources: {}
   content_signals:
+    exemplars: true
     dark_mode: true
     frameworks:
-    - Angular
     - React
     - Vue
+    - Angular
   sitemap_url: https://ix.siemens.io/sitemap.xml
   likely_unmaintained: false
   content_signal_sources:
+    exemplars: https://ix.siemens.io/docs/home/migration/4_0_0
     dark_mode: https://ix.siemens.io/docs/components/application-menu/guide
     frameworks:
-      Angular: https://ix.siemens.io/docs/components/charts-overview/overview
-      React: https://ix.siemens.io/docs/components/chip/guide
-      Vue: https://ix.siemens.io/docs/components/forms-validation/code
-  thin_page_ratio: 0.43
+      React: https://ix.siemens.io/docs/home/migration/2_0_0
+      Vue: https://ix.siemens.io/docs/home/migration/2_0_0
+      Angular: https://ix.siemens.io/docs/home/migration/2_0_0
+  thin_page_ratio: 0.6
   has_localized_docs: false
   github_meta:
     license: MIT
-    stars: 400
-    last_pushed: '2026-12-02T20:42:18Z'
+    stars: 52
+    last_pushed: '2026-12-04T09:58:27Z'
   render_mode: ''
 - organization: ''
   design_system: Singapore Government Design System
   start_urls:
   - https://www.designsystem.tech.gov.sg/
-  pages_indexed: 147
+  pages_indexed: 149
   resources:
     mcp:
+    - https://designsystem.tech.gov.sg/ai/mcp-server
     - https://developers.figma.com/docs/figma-mcp-server/remote-server-installation
     - https://designsystem.tech.gov.sg/ai/mcp-server-setup
-    - https://designsystem.tech.gov.sg/ai/mcp-server
     icons:
     - https://designsystem.tech.gov.sg/components/icon
-  hit_max_pages: false
+    agent_instructions:
+    - https://www.designsystem.tech.gov.sg/llms.txt
+  hit_max_pages: true
   crawl_error: ''
   likely_spa: false
-  etag: W/"7b5199592329b3e40b11349b2bae6179"
-  last_modified: Thu, 26 Nov 2026 09:21:45 GMT
-  last_checked: '2026-12-03T04:10:23+00:00'
+  etag: W/"852722f40e68236b4ddf32c78f8e792f"
+  last_modified: Thu, 03 Dec 2026 15:51:22 GMT
+  last_checked: '2027-01-01T12:17:36+00:00'
   likely_unmaintained: false
   consecutive_crawl_failures: 0
-  unverified_resources:
-    github:
-    - https://github.com/GovTechSG/sgds-web-component
+  unverified_resources: {}
   content_signals:
     figma_code_connect: true
     dark_mode: true
@@ -6460,7 +6315,7 @@
       Vue: https://designsystem.tech.gov.sg/ai/development-workflows
       Angular: https://designsystem.tech.gov.sg/ai/development-workflows
       Web Components: https://designsystem.tech.gov.sg/ai/development-workflows
-  thin_page_ratio: 0.06
+  thin_page_ratio: 0.39
   has_localized_docs: false
   sitemap_url: https://www.designsystem.tech.gov.sg/sitemap.xml
   render_mode: ''
@@ -6494,14 +6349,14 @@
   start_urls:
   - https://design.sis.gov.uk/
   pages_indexed: 97
-  hit_max_pages: false
+  hit_max_pages: true
   crawl_error: page exceeded 3000000 bytes, skipped
   likely_spa: false
   etag: W/"6a8c5a88-2e3e01"
   last_modified: Mon, 24 Aug 2026 14:51:52 GMT
-  last_checked: '2026-12-03T04:17:25+00:00'
+  last_checked: '2027-01-01T12:22:11+00:00'
   likely_unmaintained: false
-  consecutive_crawl_failures: 7
+  consecutive_crawl_failures: 8
   unverified_resources:
     github:
     - https://github.com/avanslaars/cypress-axe
@@ -6549,14 +6404,14 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: '404 Client Error: Not Found for url: https://www.sky.com/toolkit'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  etag: '"a23cc0663788b9253e7d833606869bb3:1781101607.475861"'
+  etag: '"12cho8w3nzc7cdn"'
   last_modified: Wed, 10 Jun 2026 14:26:47 GMT
   sitemap_url: https://www.sky.com/sitemap_index.xml
-  last_checked: '2026-12-01T22:06:55+00:00'
+  last_checked: '2027-01-01T12:19:00+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -6590,17 +6445,26 @@
   - https://design.sparebank1.no/
   pages_indexed: 1
   hit_max_pages: false
-  crawl_error: page exceeded 3000000 bytes, skipped
+  crawl_error: ''
   likely_spa: false
-  etag: W/"6b0f37ec-488cc2"
-  last_modified: Tue, 01 Dec 2026 21:11:08 GMT
-  last_checked: '2026-12-01T22:08:07+00:00'
-  consecutive_crawl_failures: 4
+  etag: W/"6b1ab0ab-3633"
+  last_modified: Thu, 10 Dec 2026 14:01:15 GMT
+  last_checked: '2027-01-01T12:21:50+00:00'
+  consecutive_crawl_failures: 0
   unverified_resources: {}
   content_signals: {}
   likely_unmaintained: false
   content_signal_sources: {}
   has_localized_docs: false
+  thin_page_ratio: 0.0
+  resources:
+    github:
+    - https://github.com/SpareBank1/designsystem
+  github_meta:
+    license: MIT
+    stars: 116
+    last_pushed: '2026-12-31T18:42:27Z'
+  render_mode: ''
 - organization: Sprout Social
   design_system: Seeds
   start_urls:
@@ -6612,9 +6476,9 @@
   hit_max_pages: false
   crawl_error: crawl returned 0 pages
   likely_spa: false
-  etag: W/"54ed74d40c18a0fce60b6b6bc06d66f8-ssl"
-  last_checked: '2026-12-01T22:09:06+00:00'
-  consecutive_crawl_failures: 5
+  etag: W/"a7867b66b55a24beb2e98d1ff2164ca0-ssl"
+  last_checked: '2027-01-01T12:21:26+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://sproutsocial.com/nextsitemap.xml
@@ -6648,20 +6512,23 @@
   design_system: Starbucks Style Guide
   start_urls:
   - https://www.starbucks.com/static/reference/styleguide/
-  pages_indexed: 0
+  pages_indexed: 1
   hit_max_pages: false
   crawl_error: '404 Client Error: Not Found for url: https://www.starbucks.com/static/reference/styleguide'
-  consecutive_crawl_failures: 5
-  likely_spa: false
+  consecutive_crawl_failures: 6
+  likely_spa: true
   unverified_resources: {}
   content_signals: {}
-  etag: '"qfpqgz"'
+  etag: '"6i95g"'
   sitemap_url: https://www.starbucks.com/sitemap.xml
-  last_checked: '2026-12-01T22:10:39+00:00'
+  last_checked: '2027-01-01T12:23:10+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
-  thin_page_ratio: 1.0
+  thin_page_ratio: 0.0
   has_localized_docs: false
+  resources:
+    agent_instructions:
+    - https://www.starbucks.com/llms.txt
 - organization: State of New South Wales
   design_system: Digital NSW
   start_urls:
@@ -6677,10 +6544,10 @@
     license: MIT
     stars: 90
     last_pushed: '2026-09-16T07:17:16Z'
-  etag: W/"1796158536"
-  last_modified: Tue, 01 Dec 2026 20:55:36 GMT
-  last_checked: '2026-12-01T22:11:14+00:00'
-  consecutive_crawl_failures: 5
+  etag: W/"1798725116"
+  last_modified: Thu, 31 Dec 2026 13:51:56 GMT
+  last_checked: '2027-01-01T12:23:31+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources: {}
   content_signals:
     frameworks:
@@ -6700,11 +6567,11 @@
     Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host=''styleguide.studyportals.com'',
     port=443): Failed to resolve ''styleguide.studyportals.com'' ([Errno -5] No address
     associated with hostname)"))'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T22:11:45+00:00'
+  last_checked: '2027-01-01T12:24:26+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -6799,13 +6666,13 @@
     agent_instructions:
     - https://po-ui.io/llms.txt
     - https://po-ui.io/llms-full.txt
-  hit_max_pages: false
+  hit_max_pages: true
   crawl_error: crawl returned 0 pages
   likely_spa: false
-  etag: '"0f6a521f81dd1:0"'
-  last_modified: Mon, 30 Nov 2026 21:09:48 GMT
-  last_checked: '2026-12-03T04:20:04+00:00'
-  consecutive_crawl_failures: 8
+  etag: '"0e949c8d897dd1:0"'
+  last_modified: Tue, 29 Dec 2026 21:08:42 GMT
+  last_checked: '2027-01-01T12:31:17+00:00'
+  consecutive_crawl_failures: 9
   unverified_resources: {}
   content_signals:
     frameworks:
@@ -6862,10 +6729,10 @@
   hit_max_pages: false
   crawl_error: crawl returned 0 pages
   likely_spa: false
-  etag: W/"1896802418f57a0595bc7ba78d881e79"
-  last_modified: Tue, 01 Dec 2026 20:23:11 GMT
-  last_checked: '2026-12-01T22:19:28+00:00'
-  consecutive_crawl_failures: 5
+  etag: W/"78e94cf45249905b5ca398e3c4269e9d"
+  last_modified: Fri, 01 Jan 2027 01:50:07 GMT
+  last_checked: '2027-01-01T12:31:13+00:00'
+  consecutive_crawl_failures: 6
   unverified_resources: {}
   content_signals: {}
   sitemap_url: https://design.trello.com/sitemap.xml
@@ -7020,12 +6887,12 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: '404 Client Error: Not Found for url: https://uspto.github.io/USPTO-Design-System'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  etag: W/"6b0f14e9-239b"
-  last_checked: '2026-12-01T22:22:21+00:00'
+  etag: W/"6b19ba64-239b"
+  last_checked: '2027-01-01T12:35:45+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -7051,10 +6918,10 @@
   npm_meta:
     latest_version: 8.0.0
     weekly_downloads: 3493
-  etag: '"5106a169ae850952be22adf3e705f4aad721984e840f6c660d8bec2c0fb72075"'
-  last_checked: '2026-12-01T22:23:47+00:00'
+  etag: '"7dbfd217feb9bb8a275d6b73d3ffc056b29d1f876e463d53e62ba6829a4024d8"'
+  last_checked: '2027-01-01T12:36:46+00:00'
   likely_unmaintained: false
-  consecutive_crawl_failures: 2
+  consecutive_crawl_failures: 3
   unverified_resources: {}
   content_signals:
     dark_mode: true
@@ -7071,7 +6938,7 @@
   thin_page_ratio: 0.05
   has_localized_docs: false
   sitemap_url: https://www.astrouxds.com/sitemap.xml
-  last_modified: Wed, 11 Nov 2026 18:24:12 GMT
+  last_modified: Mon, 07 Dec 2026 20:27:08 GMT
 - organization: USAJobs
   design_system: USA jobs design system
   start_urls:
@@ -7079,12 +6946,12 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: '404 Client Error: Not Found for url: https://usajobs.github.io/design-system'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  etag: W/"6b0f14e9-239b"
-  last_checked: '2026-12-01T22:25:01+00:00'
+  etag: W/"6b19ba64-239b"
+  last_checked: '2027-01-01T12:36:58+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -7274,11 +7141,11 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: '403 Client Error: Forbidden for url: https://developer.volvocars.com/design-system/web'
-  consecutive_crawl_failures: 6
+  consecutive_crawl_failures: 7
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T22:26:25+00:00'
+  last_checked: '2027-01-01T12:39:00+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -7445,11 +7312,11 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: '429 Client Error: Too Many Requests for url: https://gel.westpacgroup.com.au/'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T22:27:03+00:00'
+  last_checked: '2027-01-01T12:39:21+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -7587,11 +7454,11 @@
   pages_indexed: 0
   hit_max_pages: false
   crawl_error: '403 Client Error: Forbidden for url: https://canvas.workday.com/'
-  consecutive_crawl_failures: 5
+  consecutive_crawl_failures: 6
   likely_spa: false
   unverified_resources: {}
   content_signals: {}
-  last_checked: '2026-12-01T22:28:24+00:00'
+  last_checked: '2027-01-01T12:40:16+00:00'
   likely_unmaintained: false
   content_signal_sources: {}
   thin_page_ratio: 1.0
@@ -7604,7 +7471,7 @@
   hit_max_pages: false
   crawl_error: ''
   likely_spa: false
-  last_checked: '2026-12-01T22:28:29+00:00'
+  last_checked: '2027-01-01T12:40:24+00:00'
   consecutive_crawl_failures: 0
   unverified_resources: {}
   content_signals: {}
@@ -7809,8 +7676,8 @@
   - /angular/
   - /preact/
   likely_unmaintained: false
-  pages_indexed: 105
-  hit_max_pages: false
+  pages_indexed: 106
+  hit_max_pages: true
   crawl_error: ''
   consecutive_crawl_failures: 0
   likely_spa: false
@@ -7827,28 +7694,28 @@
       React: https://ark-ui.com/
       Vue: https://ark-ui.com/
       Svelte: https://ark-ui.com/
-  thin_page_ratio: 0.61
+  thin_page_ratio: 0.44
   has_localized_docs: false
-  last_checked: '2026-12-03T04:28:07+00:00'
-  etag: '"511c1d563314188ee561949203d70c9a"'
+  last_checked: '2027-01-01T12:49:31+00:00'
+  etag: '"cc34768e290b4ecb2731675f18eb8046"'
   sitemap_url: https://ark-ui.com/sitemap.xml
   resources:
     github:
     - https://github.com/chakra-ui/ark
     mcp:
-    - https://modelcontextprotocol.io/introduction
-    - https://ark-ui.com/docs/ai/mcp-server.mdx
-    - https://ark-ui.com/docs/ai/mcp-server
     - https://modelcontextprotocol.io/specification/2025-06-18/basic/transports
+    - https://ark-ui.com/docs/ai/mcp-server
+    - https://ark-ui.com/docs/ai/mcp-server.mdx
     - https://ark-ui.com/react/docs/ai/mcp-server
+    - https://modelcontextprotocol.io/introduction
     agent_instructions:
-    - https://ark-ui.com/llms.txt
     - https://ark-ui.com/docs/ai/llms.txt
+    - https://ark-ui.com/llms.txt
     - https://ark-ui.com/llms-full.txt
   github_meta:
     license: MIT
-    stars: 5493
-    last_pushed: '2026-12-03T02:30:47Z'
+    stars: 5527
+    last_pushed: '2027-01-01T07:20:21Z'
   render_mode: ''
 - organization: MUI
   design_system: Base UI
@@ -7886,112 +7753,62 @@
   start_urls:
   - https://daisyui.com/
   likely_unmaintained: false
-  pages_indexed: 300
+  pages_indexed: 449
   hit_max_pages: true
   crawl_error: ''
   consecutive_crawl_failures: 0
   likely_spa: false
   unverified_resources:
     github:
-    - https://github.com/wind-press/windpress
-    - https://github.com/getzola/zola
-    - https://github.com/lit/lit
-    - https://github.com/angular/angular
-    - https://github.com/oven-sh/bun
-    - https://github.com/withastro/astro
-    - https://github.com/facebook/react
-    - https://github.com/electron/electron
-    - https://github.com/DioxusLabs/dioxus
+    - https://github.com/hotwired/stimulus
     - https://github.com/saadeghi/theme-change
-    - https://github.com/vitejs/vite
-    - https://github.com/tailwindlabs/tailwindcss
-    - https://github.com/django/django
-    - https://github.com/emberjs/ember.js
-    - https://github.com/unocss/unocss
-    - https://github.com/denoland/fresh
-    - https://github.com/yewstack/yew
-    - https://github.com/elysiajs/elysia
-    - https://github.com/vercel/next.js
-    - https://github.com/bigskysoftware/htmx
-    - https://github.com/web-infra-dev/rsbuild
-    - https://github.com/solidjs/solid
-    - https://github.com/vuejs/core
-    - https://github.com/nuxt/nuxt
-    - https://github.com/11ty/eleventy
-    - https://github.com/rails/rails
-    - https://github.com/sveltejs/kit
-    - https://github.com/tailwindlabs/tailwindcss-forms
-    - https://github.com/wakujs/waku
-    - https://github.com/solidjs/solid-start
-    - https://github.com/laravel/laravel
-    - https://github.com/postcss/postcss
-    - https://github.com/remix-run/react-router
-    - https://github.com/BuilderIO/qwik
-    - https://github.com/phoenixframework/phoenix
-    - https://github.com/rails/tailwindcss-rails
-    - https://github.com/WordPress/WordPress
-    - https://github.com/preactjs/preact
-    - https://github.com/vikejs/vike
-    - https://github.com/tailwindlabs/tailwindcss-typography
   content_signals:
     dark_mode: true
-    cli_scaffolding: true
     frameworks:
     - Vue
     - React
-    - Web Components
-    - Angular
-    - Svelte
   content_signal_sources:
     dark_mode: https://daisyui.com/
-    cli_scaffolding: https://daisyui.com/docs/install/astro
     frameworks:
       Vue: https://daisyui.com/
-      React: https://daisyui.com/django-ui-library
-      Web Components: https://daisyui.com/docs/config
-      Angular: https://daisyui.com/docs/install
-      Svelte: https://daisyui.com/docs/install/astro
+      React: https://daisyui.com/compare/daisyui-vs-tailwindplus
   thin_page_ratio: -0.01
   has_localized_docs: false
-  last_checked: '2026-09-28T10:43:31+00:00'
-  last_modified: Fri, 25 Sep 2026 21:49:52 GMT
+  last_checked: '2027-01-01T12:50:14+00:00'
+  last_modified: Thu, 10 Dec 2026 20:23:28 GMT
   sitemap_url: https://daisyui.com/sitemap.xml
   resources:
     github:
-    - https://github.com/ameinhardt/unocss-preset-daisy
     - https://github.com/saadeghi/daisyui
-    - https://github.com/daisyui/v4-themes-for-v5
-    figma:
-    - https://figma.com/community/file/1417577350704829934
     markdown_docs:
+    - https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/skill/skill-filesystem/README.md
     - https://github.com/saadeghi/daisyui/blob/master/.github/CONTRIBUTING.md
-    mcp:
-    - https://docs.x.ai/build/features/mcp-servers
+    - https://github.com/deepseek-ai/deepseek-harness/blob/master/packages/mcp/mcp-client/README.md
     skills:
-    - https://daisyui.com/docs/skill/codex
-    - https://daisyui.com/docs/skill/grok
-    - https://daisyui.com/skills/daisyui-charts
-    - https://daisyui.com/docs/skill/claude-code
-    - https://daisyui.com/docs/skill/antigravity
-    - https://daisyui.com/docs/skill/copilot
-    - https://daisyui.com/SKILL.md
-    - https://daisyui.com/docs/skill/cursor
-    - https://daisyui.com/skills/daisyui
     - https://daisyui.com/skills/daisyui-dashboard
-    - https://raw.githubusercontent.com/saadeghi/daisyui/refs/heads/master/packages/docs/src/routes/(routes)/docs/skill/+page.md
+    - https://daisyui.com/docs/skill/pi
+    - https://raw.githubusercontent.com/saadeghi/daisyui/refs/heads/master/packages/docs/src/routes/(routes)/docs/skill/deepseek/+page.md
+    - https://daisyui.com/skills/daisyui-charts
+    - https://daisyui.com/docs/skill/copilot
+    - https://daisyui.com/docs/skill/deepseek
+    - https://daisyui.com/docs/skill/antigravity
+    - https://daisyui.com/docs/skill/codex
+    - https://daisyui.com/docs/skill/claude-code
+    - https://daisyui.com/docs/skill/amp
     - https://daisyui.com/docs/skill/opencode
+    - https://daisyui.com/SKILL.md
     agent_instructions:
     - https://daisyui.com/llms.txt
     npm:
     - https://npmjs.com/package/daisyui
   github_meta:
     license: MIT
-    stars: 43
-    last_pushed: '2025-06-01T09:04:31Z'
+    stars: 43314
+    last_pushed: '2026-12-10T20:23:00Z'
   npm_meta:
-    latest_version: 5.7.46
-    last_published: '2026-09-24T19:49:25.154Z'
-    weekly_downloads: 1140178
+    latest_version: 5.8.3
+    last_published: '2026-11-26T11:29:43.114Z'
+    weekly_downloads: 1969603
   render_mode: ''
 - organization: ''
   design_system: HeroUI
@@ -8101,14 +7918,14 @@
       Vue: https://headlessui.com/
   thin_page_ratio: 0.0
   has_localized_docs: false
-  last_checked: '2026-12-01T22:40:59+00:00'
-  last_modified: Mon, 23 Nov 2026 01:30:47 GMT
+  last_checked: '2027-01-01T12:52:49+00:00'
+  last_modified: Mon, 21 Dec 2026 17:17:08 GMT
   resources:
     github:
     - https://github.com/tailwindlabs/headlessui
   github_meta:
     license: MIT
-    stars: 28855
+    stars: 28879
     last_pushed: '2026-04-13T16:12:31Z'
   render_mode: ''
 - organization: ''
@@ -8303,57 +8120,57 @@
   content_signal_sources: {}
   thin_page_ratio: 0.0
   has_localized_docs: false
-  last_checked: '2026-12-01T22:40:31+00:00'
-  last_modified: Tue, 01 Dec 2026 15:14:35 GMT
+  last_checked: '2027-01-01T12:53:08+00:00'
+  last_modified: Thu, 31 Dec 2026 15:14:29 GMT
   sitemap_url: https://develop.kde.org/sitemap.xml
-  sitemap_last_modified: '2026-11-29T21:14:17-07:00'
+  sitemap_last_modified: '2026-12-14T19:13:24+01:00'
   resources:
     markdown_docs:
     - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/README.md
     icons:
-    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/_index.md
+    - https://develop.kde.org/hig/icons
+    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/application.md
     - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/action.md
     - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/action.md
-    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/category_preferences.md
-    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/_index.md
-    - https://develop.kde.org/hig/icons/action
-    - https://develop.kde.org/hig/icons
-    - https://develop.kde.org/hig/icons/mimetype
-    - https://develop.kde.org/hig/icons/colorful/application
-    - https://develop.kde.org/hig/icons/monochrome/action
-    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/status.md
-    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/status.md
-    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/_index.md
-    - https://develop.kde.org/hig/icons/colorful/category_preferences
-    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/places.md
-    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/places.md
-    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/category_preferences.md
-    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/mimetype.md
-    - https://develop.kde.org/hig/icons/monochrome/places
-    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/_index.md
-    - https://develop.kde.org/icons
-    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/_index.md
-    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/localization/index.md
-    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/mimetype.md
-    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/application.md
-    - https://develop.kde.org/hig/icons/colorful/mimetype
-    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/_index.md
-    - https://develop.kde.org/hig/icons/places
-    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/mimetype.md
-    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/mimetype.md
-    - https://develop.kde.org/hig/icons/colorful/places
-    - https://develop.kde.org/hig/icons/monochrome/status
-    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/emblem.md
-    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/application.md
     - https://develop.kde.org/hig/icons/monochrome/mimetype
-    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/places.md
-    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/emblem.md
-    - https://develop.kde.org/hig/icons/localization
-    - https://develop.kde.org/hig/icons/monochrome
-    - https://develop.kde.org/hig/icons/colorful
-    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/places.md
     - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/localization/index.md
+    - https://develop.kde.org/hig/icons/localization
+    - https://develop.kde.org/hig/icons/monochrome/status
+    - https://develop.kde.org/hig/icons/monochrome/places
+    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/places.md
+    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/mimetype.md
+    - https://develop.kde.org/hig/icons/monochrome
+    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/_index.md
+    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/places.md
+    - https://develop.kde.org/hig/icons/colorful/places
+    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/mimetype.md
+    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/emblem.md
+    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/_index.md
+    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/places.md
+    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/mimetype.md
+    - https://develop.kde.org/icons
+    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/_index.md
+    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/category_preferences.md
+    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/status.md
+    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/places.md
+    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/status.md
     - https://develop.kde.org/hig/icons/monochrome/emblem
+    - https://develop.kde.org/hig/icons/colorful/mimetype
+    - https://develop.kde.org/hig/icons/action
+    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/monochrome/_index.md
+    - https://develop.kde.org/hig/icons/monochrome/action
+    - https://develop.kde.org/hig/icons/mimetype
+    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/_index.md
+    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/category_preferences.md
+    - https://develop.kde.org/hig/icons/colorful/application
+    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/mimetype.md
+    - https://develop.kde.org/hig/icons/places
+    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/colorful/application.md
+    - https://invent.kde.org/documentation/develop-kde-org/-/edit/master/content/hig/icons/localization/index.md
+    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/colorful/_index.md
+    - https://develop.kde.org/hig/icons/colorful
+    - https://invent.kde.org/documentation/develop-kde-org/-/blob/master/content/hig/icons/monochrome/emblem.md
+    - https://develop.kde.org/hig/icons/colorful/category_preferences
   render_mode: ''
 - organization: ''
   design_system: Shizen Design System
@@ -8413,54 +8230,38 @@
   start_urls:
   - https://radianui.com/
   likely_unmaintained: false
-  pages_indexed: 501
-  hit_max_pages: false
+  pages_indexed: 650
+  hit_max_pages: true
   crawl_error: ''
   consecutive_crawl_failures: 0
   likely_spa: false
-  unverified_resources:
-    github:
-    - https://github.com/pacocoursey/next-themes
-    - https://github.com/malekpour/noto-color-emoji-flags
-    - https://github.com/missive/emoji-mart
-    - https://github.com/muan/unicode-emoji-json
-    npm:
-    - https://npmjs.com/package/noto-color-emoji-flags
-    - https://npmjs.com/package/unicode-emoji-json
-    - https://npmjs.com/package/react-international-phone
-    - https://npmjs.com/package/react-resizable-panels
-    - https://npmjs.com/package/cmdk
-    - https://npmjs.com/package/@emoji-mart/data
-    - https://npmjs.com/package/frimousse
-    - https://npmjs.com/package/react-currency-input-field
-    - https://npmjs.com/package/@emoji-mart/react
-    - https://npmjs.com/package/@tanstack/react-virtual
+  unverified_resources: {}
   content_signals:
+    dark_mode: true
+    exemplars: true
     frameworks:
     - React
   content_signal_sources:
+    dark_mode: https://radianui.com/docs/components/chart
+    exemplars: https://radianui.com/resources/emoji/check_box_with_check
     frameworks:
       React: https://radianui.com/
-  thin_page_ratio: -0.0
+  thin_page_ratio: -0.01
   has_localized_docs: false
-  last_checked: '2026-12-03T04:34:05+00:00'
+  last_checked: '2027-01-01T12:57:33+00:00'
   sitemap_url: https://radianui.com/sitemap.xml
   resources:
     github:
     - https://github.com/Radian-os/radianui
-    storybook:
-    - https://radianui.com/resources/brand-logos/storybook
     figma:
-    - https://figma.com/community/file/1601125934366184350/radian-design-system-version-0-1-2
-    - https://figma.com/community/file/1601125934366184350
-    - https://figma.com/design/qYQGVpM2Ax7a1Tfj8Gxyga/Documentation
     - https://figma.com/design/ZB8gTZwafZOYY7rdJjSRz6/%E2%9D%96-Preview-%E2%9D%96-Radian-Design-System-%E2%9D%96-Version-0.3
+    - https://figma.com/community/file/1601125934366184350/radian-design-system-version-0-5
     agent_instructions:
     - https://radianui.com/llms.txt
   github_meta:
     license: MIT
-    stars: 67
-    last_pushed: '2026-12-02T09:12:07Z'
+    stars: 70
+    last_pushed: '2026-12-31T07:12:03Z'
   npm_meta:
     latest_version: 1.0.0
     last_published: '2026-09-29T10:58:23.525Z'
@@ -8474,7 +8275,7 @@
   pages_indexed: 34
   hit_max_pages: false
   crawl_error: crawl returned 0 pages
-  consecutive_crawl_failures: 1
+  consecutive_crawl_failures: 2
   likely_spa: false
   unverified_resources: {}
   content_signals:
@@ -8487,7 +8288,7 @@
       Vue: https://dutchy.demothat.app/components/accordion
   thin_page_ratio: 0.21
   has_localized_docs: false
-  last_checked: '2026-12-01T22:42:16+00:00'
+  last_checked: '2027-01-01T12:54:32+00:00'
   resources:
     github:
     - https://github.com/skitsanos/dutchy-design-system

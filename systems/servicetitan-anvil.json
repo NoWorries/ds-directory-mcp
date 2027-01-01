@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-31T12:03:54+00:00",
+  "generated_at": "2027-01-01T13:04:19+00:00",
   "id": "servicetitan-anvil",
   "organization": "ServiceTitan",
   "design_system": "Anvil",
@@ -9,55 +9,46 @@
     "https://anvil.servicetitan.com/"
   ],
   "detail_url": "/systems/servicetitan-anvil",
-  "pages_indexed": 380,
-  "coverage_status": "full",
-  "hit_max_pages": false,
+  "pages_indexed": 474,
+  "coverage_status": "partial",
+  "hit_max_pages": true,
   "likely_spa": false,
-  "last_checked": "2026-12-03T04:26:40+00:00",
-  "last_modified": "Thu, 03 Dec 2026 03:58:33 GMT",
-  "sitemap_last_modified": "2026-12-02T21:53:14.323Z",
+  "last_checked": "2027-01-01T12:27:08+00:00",
+  "last_modified": "Thu, 31 Dec 2026 19:47:55 GMT",
+  "sitemap_last_modified": "2026-12-29T15:50:01.127Z",
   "resources": {
     "github": [
-      "https://github.com/servicetitan/hammer",
-      "https://github.com/servicetitan/anvil2-ios"
+      "https://github.com/servicetitan/anvil2-ios",
+      "https://github.com/servicetitan/hammer"
     ],
     "storybook": [
-      "https://storybook.js.org/docs/writing-tests/accessibility-testing",
-      "https://storybook.js.org/",
-      "https://main--64627e95c8a540f70fd17e9e.chromatic.com/",
-      "https://chromatic.com/"
+      "https://storybook.js.org/docs/writing-tests/accessibility-testing"
     ],
     "figma": [
-      "https://figma.com/design/QEIsArLktLeJAaFvcpw3PO/AI-Kit-Web-Component-Library",
-      "https://figma.com/design/gjGWnAOnI1kukfzjsUQ6dP/Mobile-Agentic-Component-Library",
-      "https://figma.com/design/mDQWExIArlqrnHQMvOW2O6/Slider",
       "https://figma.com/design/xaNQsvRKczoxu7pj0M6QT8/Anvil2-v3",
+      "https://figma.com/design/gjGWnAOnI1kukfzjsUQ6dP/branch/Flafpie9NO7GglSCPpkLMo/-NEW--Mobile-Component-Library",
       "https://figma.com/design/KfMPM2hzHLX6Sr1YGWNXHc/Anvil2",
-      "https://figma.com/proto/xDpwL1pomsuEb4vd8X42PT/Anvil-Color-Accessibility-Guide",
-      "https://figma.com/design/jgymIi7ydk9JE2Q5RM6uLz/%F0%9F%8C%88-Spike--Expanded-Color-Ramps-in-Anvil"
+      "https://figma.com/design/yCDxYsAsJzB120nUeU8I1T/Summaries-In-Anvil",
+      "https://figma.com/design/gjGWnAOnI1kukfzjsUQ6dP/Mobile-Agentic-Component-Library",
+      "https://figma.com/design/QEIsArLktLeJAaFvcpw3PO/AI-Kit-Web-Component-Library"
     ],
     "markdown_docs": [
-      "https://github.com/servicetitan/hammer/blob/main/packages/anvil2/README.md",
-      "https://github.com/servicetitan/hammer/blob/main/README.md",
-      "https://github.com/servicetitan/hammer/blob/main/CONTRIBUTING.md"
+      "https://github.com/servicetitan/hammer/blob/main/apps/anvil2-android-sample/README.md",
+      "https://github.com/servicetitan/hammer/blob/main/apps/anvil2-ios-sample/README.md",
+      "https://github.com/servicetitan/hammer/tree/main/packages/ext-common/README.md"
     ],
     "agent_instructions": [
       "https://anvil.servicetitan.com/llms.txt",
       "https://anvil.servicetitan.com/llms-full.txt",
       "https://anvil.servicetitan.com/AGENTS.md"
     ],
-    "npm": [
-      "https://npmjs.com/package/@servicetitan/startup",
-      "https://npmjs.com/package/@servicetitan/anvil2"
-    ],
     "icons": [
-      "https://anvil.servicetitan.com/docs/icons/index",
-      "https://anvil.servicetitan.com/docs/icons/material",
       "https://anvil.servicetitan.com/docs/icons",
+      "https://anvil.servicetitan.com/docs/icons/material",
       "https://anvil.servicetitan.com/docs/icons/lucide",
       "https://fonts.google.com/icons",
-      "https://anvil.servicetitan.com/docs/components/icon/tokens",
-      "https://anvil.servicetitan.com/docs/components/icon/web"
+      "https://anvil.servicetitan.com/docs/components/icon/web",
+      "https://anvil.servicetitan.com/docs/icons/index"
     ],
     "mcp": [
       "https://anvil.servicetitan.com/.well-known/mcp.json"
@@ -65,18 +56,16 @@
   },
   "unverified_resources": {
     "github": [
-      "https://github.com/dequelabs/axe-core",
-      "https://github.com/kentcdodds/match-sorter"
+      "https://github.com/dequelabs/axe-core"
     ]
   },
   "content_signals": {
-    "accessibility_conformance": "WCAG 2.2 AA",
     "dark_mode": true,
-    "prohibition": true,
     "frameworks": [
       "React",
       "SwiftUI",
-      "Jetpack Compose"
+      "Jetpack Compose",
+      "Web Components"
     ]
   },
   "github_meta": null,
@@ -103,6 +92,18 @@
       "title": "Accessible Custom Components - Anvil2"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/action-card/web",
+      "title": "Action Card - Web"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/action-log/android",
+      "title": "Action Log - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/action-log/ios",
+      "title": "Action Log - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/action-log/react-native",
       "title": "Action Log - React Native"
     },
@@ -123,6 +124,14 @@
       "title": "Agent Media Card - Web"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/agent-message/android",
+      "title": "Agent Message - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/agent-message/ios",
+      "title": "Agent Message - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/agent-message/react-native",
       "title": "Agent Message - React Native"
     },
@@ -131,8 +140,24 @@
       "title": "Agent Message - Web"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/agent-prompt/android",
+      "title": "Agent Prompt - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/agent-prompt/ios",
+      "title": "Agent Prompt - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/agent-prompt/web",
       "title": "Agent Prompt - Web"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/agent-thinking/android",
+      "title": "Agent Thinking - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/agent-thinking/ios",
+      "title": "Agent Thinking - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/agent-thinking/react-native",
@@ -159,8 +184,24 @@
       "title": "AI Marks - Anvil2"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/ai-recommendation/web",
+      "title": "AI Recommendation - Web"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/ai-recommendation/tokens",
+      "title": "Ai Recommendation – Tokens"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/getting-started/ai-tooling-and-anvil2",
       "title": "AI Tooling and Anvil2 - Anvil2"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/alert/android",
+      "title": "Alert - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/alert/ios",
+      "title": "Alert - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/alert/web",
@@ -223,6 +264,14 @@
       "title": "Area – Charts - React Native"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/artifact-card/android",
+      "title": "Artifact Card - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/artifact-card/ios",
+      "title": "Artifact Card - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/artifact-card/web",
       "title": "Artifact Card - Web"
     },
@@ -259,12 +308,36 @@
       "title": "Atlas Logo - React Native"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/avatar/android",
+      "title": "Avatar - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/avatar/ios",
+      "title": "Avatar - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/avatar/web",
       "title": "Avatar - Web"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/avatar/tokens",
       "title": "Avatar – Tokens"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/backdrop/android",
+      "title": "Backdrop - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/backdrop/ios",
+      "title": "Backdrop - iOS"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/badge/android",
+      "title": "Badge - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/badge/ios",
+      "title": "Badge - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/badge/web",
@@ -303,6 +376,14 @@
       "title": "Boolean Edit Mode - Anvil2"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/bottom-sheet/android",
+      "title": "Bottom Sheet - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/bottom-sheet/ios",
+      "title": "Bottom Sheet - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/bottom-sheet/react-native",
       "title": "Bottom Sheet - React Native"
     },
@@ -339,6 +420,14 @@
       "title": "Button - Web (AI Kit)"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/button-toggle/android",
+      "title": "Button Toggle - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/button-toggle/ios",
+      "title": "Button Toggle - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/button-toggle/react-native",
       "title": "Button Toggle - React Native"
     },
@@ -369,6 +458,14 @@
     {
       "url": "https://anvil.servicetitan.com/docs/foundations/content/capitalization",
       "title": "Capitalization - Anvil2"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/card/android",
+      "title": "Card - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/card/ios",
+      "title": "Card - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/card/react-native",
@@ -427,6 +524,14 @@
       "title": "Chat Composer Rich – Code"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/chat-header/android",
+      "title": "Chat Header - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/chat-header/ios",
+      "title": "Chat Header - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/chat-history/web",
       "title": "Chat History - Web"
     },
@@ -459,12 +564,28 @@
       "title": "Checkbox – Tokens"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/chip/android",
+      "title": "Chip - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/chip/ios",
+      "title": "Chip - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/chip/web",
       "title": "Chip - Web"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/chip/tokens",
       "title": "Chip – Tokens"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/citation/android",
+      "title": "Citation - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/citation/ios",
+      "title": "Citation - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/citation/web",
@@ -515,6 +636,10 @@
       "title": "Complex Reasoning with AI - Anvil2"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components",
+      "title": "Components"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/patterns/confirmation/web",
       "title": "Confirmation - Web"
     },
@@ -563,6 +688,10 @@
       "title": "Data Attributes - Anvil2"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/data-table/web",
+      "title": "Data Table - Web"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/data-table/tokens",
       "title": "Data Table – Tokens"
     },
@@ -577,6 +706,14 @@
     {
       "url": "https://anvil.servicetitan.com/docs/foundations/content/date-and-time",
       "title": "Date and Time - Anvil2"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/date-field/android",
+      "title": "Date Field - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/date-field/ios",
+      "title": "Date Field - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/date-field-range/web",
@@ -603,8 +740,16 @@
       "title": "Days Of The Week - Web"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/decorative-icon/android",
+      "title": "Decorative Icon - Android"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/blocks/decorative-icon",
       "title": "Decorative Icon - Anvil2"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/decorative-icon/ios",
+      "title": "Decorative Icon - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/decorative-icon/web",
@@ -639,6 +784,14 @@
       "title": "Developer Quickstart - Anvil2"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/dialog/android",
+      "title": "Dialog - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/dialog/ios",
+      "title": "Dialog - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/dialog/react-native",
       "title": "Dialog - React Native"
     },
@@ -657,6 +810,14 @@
     {
       "url": "https://anvil.servicetitan.com/docs/components/diff-value/web",
       "title": "Diff Value - Web"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/divider/android",
+      "title": "Divider - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/divider/ios",
+      "title": "Divider - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/divider/web",
@@ -723,6 +884,14 @@
       "title": "Embedded AI - Web"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/empty-state/android",
+      "title": "Empty State - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/empty-state/ios",
+      "title": "Empty State - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/blocks/empty-state",
       "title": "Empty States - Anvil2"
     },
@@ -743,12 +912,28 @@
       "title": "Evidence Disclosure - Web"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/field-label/android",
+      "title": "Field Label - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/field-label/ios",
+      "title": "Field Label - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/field-label/web",
       "title": "Field Label - Web"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/field-label/tokens",
       "title": "Field Label – Tokens"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/field-message/android",
+      "title": "Field Message - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/field-message/ios",
+      "title": "Field Message - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/field-message/web",
@@ -775,6 +960,18 @@
       "title": "Flex - Web"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/floating-action-button/android",
+      "title": "Floating Action Button - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/floating-action-button/ios",
+      "title": "Floating Action Button - iOS"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/floating-action-button/react-native",
+      "title": "Floating Action Button - React Native"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/kits/atlas/components/footer/code",
       "title": "Footer – Code"
     },
@@ -797,10 +994,6 @@
     {
       "url": "https://anvil.servicetitan.com/docs/data-visualization/gauge-charts",
       "title": "Gauge Charts - Anvil2"
-    },
-    {
-      "url": "https://anvil.servicetitan.com/docs/getting-started",
-      "title": "Getting Started"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/getting-started/android",
@@ -975,6 +1168,14 @@
       "title": "Line – Charts - React Native"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/link/android",
+      "title": "Link - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/link/ios",
+      "title": "Link - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/link/web",
       "title": "Link - Web"
     },
@@ -989,6 +1190,14 @@
     {
       "url": "https://anvil.servicetitan.com/docs/components/list/web",
       "title": "List - Web"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/list-item/android",
+      "title": "List Item - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/list-item/ios",
+      "title": "List Item - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/list-view/web",
@@ -1159,6 +1368,10 @@
       "title": "Persona and Voice Guidelines - Anvil2"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/platform-support",
+      "title": "Platform support"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/popover/web",
       "title": "Popover - Web"
     },
@@ -1183,12 +1396,28 @@
       "title": "Progress Bar – Tokens"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/prompt-bar/android",
+      "title": "Prompt Bar - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/prompt-bar/ios",
+      "title": "Prompt Bar - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/prompt-bar/react-native",
       "title": "Prompt Bar - React Native"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/prompt-bar/web",
       "title": "Prompt Bar - Web"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/radio/android",
+      "title": "Radio - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/radio/ios",
+      "title": "Radio - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/radio/web",
@@ -1211,12 +1440,32 @@
       "title": "Roadmap - Anvil2"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/getting-started/native-sample-apps",
+      "title": "Run the Native Sample Apps"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/saved-filters-button/web",
       "title": "Saved Filters Button - Web"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/search-field/android",
+      "title": "Search Field - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/search-field/ios",
+      "title": "Search Field - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/search-field/web",
       "title": "Search Field - Web"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/segmented-control/android",
+      "title": "Segmented Control - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/segmented-control/ios",
+      "title": "Segmented Control - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/segmented-control/web",
@@ -1225,6 +1474,14 @@
     {
       "url": "https://anvil.servicetitan.com/docs/components/segmented-control/tokens",
       "title": "Segmented Control – Tokens"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/select-card/android",
+      "title": "Select Card - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/select-card/ios",
+      "title": "Select Card - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/select-card/web",
@@ -1239,12 +1496,28 @@
       "title": "Select Edit Mode - Anvil2"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/select-field/android",
+      "title": "Select Field - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/select-field/ios",
+      "title": "Select Field - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/filter-bar/beta-changes/select-filters-rework",
       "title": "Select Filter Rework - Anvil2"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/select-menu/web",
       "title": "Select Menu - Web"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/select-picker/android",
+      "title": "Select Picker - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/select-picker/ios",
+      "title": "Select Picker - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/select-trigger/web",
@@ -1277,6 +1550,10 @@
     {
       "url": "https://anvil.servicetitan.com/docs/charts/react-native/palettes/semantic",
       "title": "Semantic palette – Charts - React Native"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/getting-started",
+      "title": "ServiceTitan Design System - Anvil2"
     },
     {
       "url": "https://anvil.servicetitan.com/llms.txt",
@@ -1363,6 +1640,14 @@
       "title": "Stepper – Tokens"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/suggestion/android",
+      "title": "Suggestion - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/suggestion/ios",
+      "title": "Suggestion - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/suggestion/react-native",
       "title": "Suggestion - React Native"
     },
@@ -1373,6 +1658,14 @@
     {
       "url": "https://anvil.servicetitan.com/docs/kits/atlas/components/suggestion/code",
       "title": "Suggestion – Code"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/switch/android",
+      "title": "Switch - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/switch/ios",
+      "title": "Switch - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/switch/web",
@@ -1389,6 +1682,14 @@
     {
       "url": "https://anvil.servicetitan.com/docs/kits/atlas/components/messages/system-message/code",
       "title": "System Message – Code"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/tab/android",
+      "title": "Tab - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/tab/ios",
+      "title": "Tab - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/tab/web",
@@ -1423,6 +1724,14 @@
       "title": "Text - Web (AI Kit)"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/text-field/android",
+      "title": "Text Field - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/text-field/ios",
+      "title": "Text Field - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/text-field/web",
       "title": "Text Field - Web"
     },
@@ -1435,12 +1744,44 @@
       "title": "Text – Tokens"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/textarea/android",
+      "title": "Textarea - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/textarea/ios",
+      "title": "Textarea - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/textarea/web",
       "title": "Textarea - Web"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/foundations/theming",
       "title": "Theming - Anvil2"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/thumbnail/android",
+      "title": "Thumbnail - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/thumbnail/ios",
+      "title": "Thumbnail - iOS"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/thumbnail-gallery/android",
+      "title": "Thumbnail Gallery - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/thumbnail-gallery/ios",
+      "title": "Thumbnail Gallery - iOS"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/time-field/android",
+      "title": "Time Field - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/time-field/ios",
+      "title": "Time Field - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/time-field/web",
@@ -1555,8 +1896,20 @@
       "title": "usePrefersReducedMotion - Anvil2"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/kits/common/hooks/use-priority-call-toast",
+      "title": "usePriorityCallToast - Anvil2"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/user-media-message/web",
       "title": "User Media Message - Web"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/user-message/android",
+      "title": "User Message - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/user-message/ios",
+      "title": "User Message - iOS"
     },
     {
       "url": "https://anvil.servicetitan.com/docs/components/user-message/react-native",
@@ -1595,6 +1948,14 @@
       "title": "Voice Experience - Anvil2"
     },
     {
+      "url": "https://anvil.servicetitan.com/docs/components/voice-mode-fab/android",
+      "title": "Voice Mode Fab - Android"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/components/voice-mode-fab/ios",
+      "title": "Voice Mode Fab - iOS"
+    },
+    {
       "url": "https://anvil.servicetitan.com/docs/components/voice-mode-fab/react-native",
       "title": "Voice Mode Fab - React Native"
     },
@@ -1605,6 +1966,10 @@
     {
       "url": "https://anvil.servicetitan.com/docs/components/window/web",
       "title": "Window - Web"
+    },
+    {
+      "url": "https://anvil.servicetitan.com/docs/kits/common/wizard-flow",
+      "title": "WizardFlow - Anvil2"
     }
   ]
 }

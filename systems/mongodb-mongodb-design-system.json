@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-31T12:03:54+00:00",
+  "generated_at": "2027-01-01T13:04:19+00:00",
   "id": "mongodb-mongodb-design-system",
   "organization": "MongoDB",
   "design_system": "MongoDB Design System",
@@ -13,7 +13,7 @@
   "coverage_status": "full",
   "hit_max_pages": false,
   "likely_spa": false,
-  "last_checked": "2026-12-01T21:28:39+00:00",
+  "last_checked": "2027-01-01T11:41:36+00:00",
   "last_modified": null,
   "sitemap_last_modified": null,
   "resources": {
@@ -37,8 +37,8 @@
   },
   "github_meta": {
     "license": "Apache-2.0",
-    "stars": 275,
-    "last_pushed": "2026-11-25T05:03:39Z"
+    "stars": 277,
+    "last_pushed": "2026-12-22T23:20:23Z"
   },
   "npm_meta": null,
   "indexed_pages": [
@@ -59,7 +59,7 @@
       "title": "Date & Time"
     },
     {
-      "url": "https://mongodb.design/component/date-picker/design-docs",
+      "url": "https://mongodb.design/component/modal/design-docs",
       "title": "Design docs"
     },
     {
@@ -71,15 +71,15 @@
       "title": "Design docs"
     },
     {
-      "url": "https://mongodb.design/component/modal/design-docs",
-      "title": "Design docs"
-    },
-    {
-      "url": "https://mongodb.design/component/card/design-docs",
+      "url": "https://mongodb.design/component/date-picker/design-docs",
       "title": "Design docs"
     },
     {
       "url": "https://mongodb.design/component/drawer/design-docs",
+      "title": "Design docs"
+    },
+    {
+      "url": "https://mongodb.design/component/card/design-docs",
       "title": "Design docs"
     },
     {

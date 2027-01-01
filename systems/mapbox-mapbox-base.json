@@ -1,0 +1,34 @@
+{
+  "$schema": "../design-system.schema.json#/$defs/system",
+  "generated_at": "2027-01-01T13:04:19+00:00",
+  "id": "mapbox-mapbox-base",
+  "organization": "Mapbox",
+  "design_system": "Mapbox Base",
+  "full_name": "Mapbox — Mapbox Base",
+  "start_urls": [
+    "https://www.mapbox.com/design-system"
+  ],
+  "detail_url": "/systems/mapbox-mapbox-base",
+  "pages_indexed": 1,
+  "coverage_status": "partial",
+  "hit_max_pages": false,
+  "likely_spa": true,
+  "last_checked": "2027-01-01T11:37:18+00:00",
+  "last_modified": null,
+  "sitemap_last_modified": "2026-12-23T20:24:35.565Z",
+  "resources": {
+    "agent_instructions": [
+      "https://www.mapbox.com/llms.txt"
+    ]
+  },
+  "unverified_resources": {},
+  "content_signals": {},
+  "github_meta": null,
+  "npm_meta": null,
+  "indexed_pages": [
+    {
+      "url": "https://www.mapbox.com/llms.txt",
+      "title": "Mapbox — Mapbox Base — llms.txt"
+    }
+  ]
+}

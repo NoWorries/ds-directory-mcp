@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-31T12:03:54+00:00",
+  "generated_at": "2027-01-01T13:04:19+00:00",
   "id": "kolibri-kolibri-public-ui",
   "organization": "KoliBri",
   "design_system": "KoliBri - Public UI",
@@ -9,27 +9,17 @@
     "https://public-ui.github.io/"
   ],
   "detail_url": "/systems/kolibri-kolibri-public-ui",
-  "pages_indexed": 322,
-  "coverage_status": "full",
-  "hit_max_pages": false,
+  "pages_indexed": 326,
+  "coverage_status": "partial",
+  "hit_max_pages": true,
   "likely_spa": false,
-  "last_checked": "2026-12-03T04:00:18+00:00",
-  "last_modified": "Wed, 02 Dec 2026 14:39:33 GMT",
+  "last_checked": "2027-01-01T11:37:02+00:00",
+  "last_modified": "Wed, 30 Dec 2026 11:17:18 GMT",
   "sitemap_last_modified": null,
   "resources": {
-    "markdown_docs": [
-      "https://gitlab.opencode.de/kern-ux/kern-developer-kit/-/blob/main/CONTRIBUTING.md"
-    ],
-    "npm": [
-      "https://npmjs.com/package/@public-ui/kolibri-cli"
-    ],
     "icons": [
       "https://public-ui.github.io/docs/components/icon",
-      "https://public-ui.github.io/v2/docs/tags/icon",
-      "https://public-ui.github.io/v3/docs/components/icon",
-      "https://public-ui.github.io/en/docs/components/icon",
-      "https://public-ui.github.io/v2/docs/components/icon",
-      "https://public-ui.github.io/v3/docs/tags/icon"
+      "https://public-ui.github.io/en/docs/components/icon"
     ]
   },
   "unverified_resources": {},
@@ -48,20 +38,24 @@
   },
   "indexed_pages": [
     {
-      "url": "https://public-ui.github.io/docs/components/abbr",
-      "title": "Abbr | KoliBri - Public UI"
-    },
-    {
-      "url": "https://public-ui.github.io/en/docs/components/abbr",
-      "title": "Abbr | KoliBri - Public UI"
-    },
-    {
       "url": "https://public-ui.github.io/v3/docs/components/abbr",
       "title": "Abbr | KoliBri - Public UI"
     },
     {
       "url": "https://public-ui.github.io/v2/docs/components/abbr",
       "title": "Abbr | KoliBri - Public UI"
+    },
+    {
+      "url": "https://public-ui.github.io/docs/components/abbr",
+      "title": "Abbreviation | KoliBri - Public UI"
+    },
+    {
+      "url": "https://public-ui.github.io/en/docs/components/abbr",
+      "title": "Abbreviation | KoliBri - Public UI"
+    },
+    {
+      "url": "https://public-ui.github.io/en/docs/ezb",
+      "title": "Accessibility statement | KoliBri - Public UI"
     },
     {
       "url": "https://public-ui.github.io/docs/components/accordion",
@@ -241,7 +235,11 @@
     },
     {
       "url": "https://public-ui.github.io/en/docs/concepts/styling/designer",
-      "title": "Create a KoliBri theme | KoliBri - Public UI"
+      "title": "Creating a theme for KoliBri | KoliBri - Public UI"
+    },
+    {
+      "url": "https://public-ui.github.io/en/docs/concepts/data-protection",
+      "title": "Data protection | KoliBri - Public UI"
     },
     {
       "url": "https://public-ui.github.io/docs/concepts/data-protection",
@@ -281,7 +279,7 @@
     },
     {
       "url": "https://public-ui.github.io/en/docs/concepts/known-issues",
-      "title": "Device and browser specific issues | KoliBri - Public UI"
+      "title": "Device- and browser-specific issues | KoliBri - Public UI"
     },
     {
       "url": "https://public-ui.github.io/docs/components/dialog",
@@ -336,6 +334,10 @@
       "title": "Eigenschaften | KoliBri - Public UI"
     },
     {
+      "url": "https://public-ui.github.io/docs/ezb",
+      "title": "Erklärung zur Barrierefreiheit | KoliBri - Public UI"
+    },
+    {
       "url": "https://public-ui.github.io/docs/get-started/first-steps",
       "title": "Erste Schritte | KoliBri - Public UI"
     },
@@ -348,12 +350,12 @@
       "title": "Erste Schritte | KoliBri - Public UI"
     },
     {
-      "url": "https://public-ui.github.io/docs/concepts/expert-slot",
-      "title": "Expert-Slot | KoliBri - Public UI"
+      "url": "https://public-ui.github.io/en/docs/concepts/expert-slot",
+      "title": "Expert slot | KoliBri - Public UI"
     },
     {
-      "url": "https://public-ui.github.io/en/docs/concepts/expert-slot",
-      "title": "Expert-slot | KoliBri - Public UI"
+      "url": "https://public-ui.github.io/docs/concepts/expert-slot",
+      "title": "Expert-Slot | KoliBri - Public UI"
     },
     {
       "url": "https://public-ui.github.io/v3/docs/concepts/expert-slot",
@@ -644,11 +646,11 @@
       "title": "InputRange | KoliBri - Public UI"
     },
     {
-      "url": "https://public-ui.github.io/docs/concepts/form-input",
-      "title": "Inputs, Select und Textarea | KoliBri - Public UI"
+      "url": "https://public-ui.github.io/en/docs/concepts/form-input",
+      "title": "Inputs, Select and Textarea | KoliBri - Public UI"
     },
     {
-      "url": "https://public-ui.github.io/en/docs/concepts/form-input",
+      "url": "https://public-ui.github.io/docs/concepts/form-input",
       "title": "Inputs, Select und Textarea | KoliBri - Public UI"
     },
     {
@@ -772,6 +774,10 @@
       "title": "Manifest | KoliBri - Public UI"
     },
     {
+      "url": "https://public-ui.github.io/docs/concepts/label-multi-language",
+      "title": "Mehrsprachige Labels | KoliBri - Public UI"
+    },
+    {
       "url": "https://public-ui.github.io/docs/components/meter",
       "title": "Meter | KoliBri - Public UI"
     },
@@ -810,6 +816,10 @@
     {
       "url": "https://public-ui.github.io/v2/docs/components/modal",
       "title": "Modal | KoliBri - Public UI"
+    },
+    {
+      "url": "https://public-ui.github.io/en/docs/concepts/label-multi-language",
+      "title": "Multilingual labels | KoliBri - Public UI"
     },
     {
       "url": "https://public-ui.github.io/docs/components/nav",
@@ -886,10 +896,6 @@
     {
       "url": "https://public-ui.github.io/v2/docs/components/popover-button",
       "title": "PopoverButton | KoliBri - Public UI"
-    },
-    {
-      "url": "https://public-ui.github.io/en/docs/concepts/data-protection",
-      "title": "Privacy | KoliBri - Public UI"
     },
     {
       "url": "https://public-ui.github.io/docs/components/progress",
@@ -1088,20 +1094,24 @@
       "title": "Swizzling | KoliBri - Public UI"
     },
     {
+      "url": "https://public-ui.github.io/docs/components/table-stateful",
+      "title": "Table (Stateful) | KoliBri - Public UI"
+    },
+    {
+      "url": "https://public-ui.github.io/en/docs/components/table-stateful",
+      "title": "Table (Stateful) | KoliBri - Public UI"
+    },
+    {
       "url": "https://public-ui.github.io/docs/components/table-stateless",
+      "title": "Table (Stateless) | KoliBri - Public UI"
+    },
+    {
+      "url": "https://public-ui.github.io/en/docs/components/table-stateless",
       "title": "Table (Stateless) | KoliBri - Public UI"
     },
     {
       "url": "https://public-ui.github.io/v2/docs/components/table",
       "title": "Table | KoliBri - Public UI"
-    },
-    {
-      "url": "https://public-ui.github.io/docs/components/table-stateful",
-      "title": "TableStateful | KoliBri - Public UI"
-    },
-    {
-      "url": "https://public-ui.github.io/en/docs/components/table-stateful",
-      "title": "TableStateful | KoliBri - Public UI"
     },
     {
       "url": "https://public-ui.github.io/v3/docs/components/table-stateful",
@@ -1110,10 +1120,6 @@
     {
       "url": "https://public-ui.github.io/v2/docs/components/table-stateful",
       "title": "TableStateful | KoliBri - Public UI"
-    },
-    {
-      "url": "https://public-ui.github.io/en/docs/components/table-stateless",
-      "title": "TableStateless | KoliBri - Public UI"
     },
     {
       "url": "https://public-ui.github.io/v3/docs/components/table-stateless",
@@ -1196,11 +1202,11 @@
       "title": "Theme für KoliBri erstellen | KoliBri - Public UI"
     },
     {
-      "url": "https://public-ui.github.io/docs/concepts/scenes",
-      "title": "Themes - Barrierefreie Layout-Varianten | KoliBri - Public UI"
+      "url": "https://public-ui.github.io/en/docs/concepts/scenes",
+      "title": "Themes - Accessible layout variants | KoliBri - Public UI"
     },
     {
-      "url": "https://public-ui.github.io/en/docs/concepts/scenes",
+      "url": "https://public-ui.github.io/docs/concepts/scenes",
       "title": "Themes - Barrierefreie Layout-Varianten | KoliBri - Public UI"
     },
     {
@@ -1272,10 +1278,6 @@
       "title": "Tooltip | KoliBri - Public UI"
     },
     {
-      "url": "https://public-ui.github.io/en/docs/components/tree-item",
-      "title": "Tree Item | KoliBri - Public UI"
-    },
-    {
       "url": "https://public-ui.github.io/v3/docs/components/tree-item",
       "title": "Tree Item | KoliBri - Public UI"
     },
@@ -1301,6 +1303,10 @@
     },
     {
       "url": "https://public-ui.github.io/docs/components/tree-item",
+      "title": "Tree-Item | KoliBri - Public UI"
+    },
+    {
+      "url": "https://public-ui.github.io/en/docs/components/tree-item",
       "title": "Tree-Item | KoliBri - Public UI"
     },
     {

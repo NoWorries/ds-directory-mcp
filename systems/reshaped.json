@@ -1,0 +1,39 @@
+{
+  "$schema": "../design-system.schema.json#/$defs/system",
+  "generated_at": "2027-01-01T13:04:19+00:00",
+  "id": "reshaped",
+  "organization": null,
+  "design_system": "Reshaped",
+  "full_name": "Reshaped",
+  "start_urls": [
+    "https://reshaped.so/content/docs/getting-started/overview"
+  ],
+  "detail_url": "/systems/reshaped",
+  "pages_indexed": 1,
+  "coverage_status": "partial",
+  "hit_max_pages": false,
+  "likely_spa": true,
+  "last_checked": "2027-01-01T12:02:59+00:00",
+  "last_modified": "Thu, 24 Dec 2026 15:33:42 GMT",
+  "sitemap_last_modified": "2026-12-21",
+  "resources": {
+    "agent_instructions": [
+      "https://reshaped.so/llms.txt"
+    ]
+  },
+  "unverified_resources": {},
+  "content_signals": {
+    "dark_mode": true,
+    "frameworks": [
+      "React"
+    ]
+  },
+  "github_meta": null,
+  "npm_meta": null,
+  "indexed_pages": [
+    {
+      "url": "https://reshaped.so/llms.txt",
+      "title": "Reshaped — llms.txt"
+    }
+  ]
+}

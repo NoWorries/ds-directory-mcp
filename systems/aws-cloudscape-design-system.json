@@ -1,6 +1,6 @@
 {
   "$schema": "../design-system.schema.json#/$defs/system",
-  "generated_at": "2026-12-31T12:03:54+00:00",
+  "generated_at": "2027-01-01T13:04:19+00:00",
   "id": "aws-cloudscape-design-system",
   "organization": "AWS",
   "design_system": "Cloudscape Design System",
@@ -9,51 +9,33 @@
     "https://cloudscape.design/"
   ],
   "detail_url": "/systems/aws-cloudscape-design-system",
-  "pages_indexed": 159,
-  "coverage_status": "full",
-  "hit_max_pages": false,
+  "pages_indexed": 181,
+  "coverage_status": "partial",
+  "hit_max_pages": true,
   "likely_spa": false,
-  "last_checked": "2026-12-03T03:44:46+00:00",
-  "last_modified": "Sat, 21 Nov 2026 00:31:47 GMT",
+  "last_checked": "2027-01-01T10:49:59+00:00",
+  "last_modified": "Wed, 30 Dec 2026 14:21:31 GMT",
   "sitemap_last_modified": null,
   "resources": {
     "github": [
-      "https://github.com/cloudscape-design/jest-preset",
       "https://github.com/cloudscape-design/components"
     ],
     "figma": [
       "https://figma.com/design/fwbGAQCAvHX0rcmxxTTmV8/%5BCDS%5D-Foundations"
     ],
     "markdown_docs": [
-      "https://github.com/cloudscape-design/components/blob/main/CONTRIBUTING.md",
-      "https://github.com/cloudscape-design/jest-preset/blob/main/README.md"
+      "https://github.com/cloudscape-design/components/blob/main/CONTRIBUTING.md"
     ],
     "agent_instructions": [
       "https://cloudscape.design/llms.txt"
-    ],
-    "npm": [
-      "https://npmjs.com/package/@cloudscape-design/collection-hooks",
-      "https://npmjs.com/package/@cloudscape-design/global-styles"
     ],
     "icons": [
       "https://cloudscape.design/components/icon"
     ]
   },
-  "unverified_resources": {
-    "github": [
-      "https://github.com/webpack-contrib/mini-css-extract-plugin",
-      "https://github.com/NMFR/optimize-css-assets-webpack-plugin",
-      "https://github.com/testing-library/react-testing-library",
-      "https://github.com/csstools/stylelint-use-logical",
-      "https://github.com/modosc/global-jsdom"
-    ],
-    "npm": [
-      "https://npmjs.com/package/normalize.css"
-    ]
-  },
+  "unverified_resources": {},
   "content_signals": {
     "dark_mode": true,
-    "tokens_format": "DTCG",
     "cli_scaffolding": true,
     "frameworks": [
       "React"
@@ -61,8 +43,8 @@
   },
   "github_meta": {
     "license": "Apache-2.0",
-    "stars": 5,
-    "last_pushed": "2026-11-11T07:40:59Z"
+    "stars": 2714,
+    "last_pushed": "2026-12-31T19:46:25Z"
   },
   "npm_meta": {
     "latest_version": "1.0.111",
@@ -70,6 +52,10 @@
     "weekly_downloads": 178720
   },
   "indexed_pages": [
+    {
+      "url": "https://cloudscape.design/ai/about",
+      "title": "About AI - Cloudscape Design System"
+    },
     {
       "url": "https://cloudscape.design/about",
       "title": "About Cloudscape - Cloudscape Design System"
@@ -87,8 +73,36 @@
       "title": "Actions - Cloudscape Design System"
     },
     {
+      "url": "https://cloudscape.design/ai/starting/adding-context",
+      "title": "Adding context - Cloudscape Design System"
+    },
+    {
+      "url": "https://cloudscape.design/ai/starting/agent-management",
+      "title": "Agent management - Cloudscape Design System"
+    },
+    {
       "url": "https://cloudscape.design/gen-ai/patterns/agent-management",
       "title": "Agent management - Cloudscape Design System"
+    },
+    {
+      "url": "https://cloudscape.design/ai",
+      "title": "AI - Cloudscape Design System"
+    },
+    {
+      "url": "https://cloudscape.design/ai/conversing/ai-chat",
+      "title": "AI chat - Cloudscape Design System"
+    },
+    {
+      "url": "https://cloudscape.design/components/ai-components",
+      "title": "AI components - Cloudscape Design System"
+    },
+    {
+      "url": "https://cloudscape.design/ai/refining/ai-feedback",
+      "title": "AI feedback - Cloudscape Design System"
+    },
+    {
+      "url": "https://cloudscape.design/ai/receiving/ai-output-label",
+      "title": "AI output label - Cloudscape Design System"
     },
     {
       "url": "https://cloudscape.design/get-started/for-developers/ai-tools-support",
@@ -113,6 +127,10 @@
     {
       "url": "https://cloudscape.design/components/area-chart",
       "title": "Area chart - Cloudscape Design System"
+    },
+    {
+      "url": "https://cloudscape.design/ai/receiving/artifact-previews",
+      "title": "Artifact previews - Cloudscape Design System"
     },
     {
       "url": "https://cloudscape.design/gen-ai/patterns/artifact-previews",
@@ -191,6 +209,10 @@
       "title": "Collection select filter - Cloudscape Design System"
     },
     {
+      "url": "https://cloudscape.design/ai/foundation/colors",
+      "title": "Colors - Cloudscape Design System"
+    },
+    {
       "url": "https://cloudscape.design/foundation/visual-foundation/colors",
       "title": "Colors - Cloudscape Design System"
     },
@@ -209,6 +231,10 @@
     {
       "url": "https://cloudscape.design/gen-ai/components",
       "title": "Components - Cloudscape Design System"
+    },
+    {
+      "url": "https://cloudscape.design/ai/refining/confidence-signal",
+      "title": "Confidence signal - Cloudscape Design System"
     },
     {
       "url": "https://cloudscape.design/patterns/general/service-dashboard/configurable-dashboard",
@@ -315,6 +341,10 @@
       "title": "Error messages - Cloudscape Design System"
     },
     {
+      "url": "https://cloudscape.design/ai/intervening/error-recovery",
+      "title": "Error recovery - Cloudscape Design System"
+    },
+    {
       "url": "https://cloudscape.design/patterns/general/errors",
       "title": "Errors - Cloudscape Design System"
     },
@@ -349,6 +379,10 @@
     {
       "url": "https://cloudscape.design/foundation/core-principles/accessibility/focus-management-principles",
       "title": "Focus management principles - Cloudscape Design System"
+    },
+    {
+      "url": "https://cloudscape.design/ai/intervening/follow-up-questions",
+      "title": "Follow-up questions - Cloudscape Design System"
     },
     {
       "url": "https://cloudscape.design/gen-ai/patterns/follow-up-questions",
@@ -411,6 +445,10 @@
       "title": "Hotspot - Cloudscape Design System"
     },
     {
+      "url": "https://cloudscape.design/ai/foundation/iconography",
+      "title": "Iconography - Cloudscape Design System"
+    },
+    {
       "url": "https://cloudscape.design/foundation/visual-foundation/iconography",
       "title": "Iconography - Cloudscape Design System"
     },
@@ -431,8 +469,16 @@
       "title": "In-context actions - Cloudscape Design System"
     },
     {
+      "url": "https://cloudscape.design/ai/intervening/in-flow-user-input",
+      "title": "In-flow user input - Cloudscape Design System"
+    },
+    {
       "url": "https://cloudscape.design/gen-ai/patterns/in-flow-user-input",
       "title": "In-flow user input - Cloudscape Design System"
+    },
+    {
+      "url": "https://cloudscape.design/ai/starting/ingress",
+      "title": "Ingress - Cloudscape Design System"
     },
     {
       "url": "https://cloudscape.design/gen-ai/patterns/ingress",
@@ -453,6 +499,10 @@
     {
       "url": "https://cloudscape.design/components/line-chart",
       "title": "Line chart - Cloudscape Design System"
+    },
+    {
+      "url": "https://cloudscape.design/ai/ai-tools/llms-txt-files",
+      "title": "LLMs.txt files - Cloudscape Design System"
     },
     {
       "url": "https://cloudscape.design/gen-ai/ai-tools/llms-txt-files",
@@ -491,6 +541,10 @@
       "title": "Page edit - Cloudscape Design System"
     },
     {
+      "url": "https://cloudscape.design/ai/pattern-abstraction",
+      "title": "Pattern abstraction - Cloudscape Design System"
+    },
+    {
       "url": "https://cloudscape.design/gen-ai/patterns/pattern-abstraction",
       "title": "Pattern abstraction - Cloudscape Design System"
     },
@@ -523,6 +577,10 @@
       "title": "Resource details - Cloudscape Design System"
     },
     {
+      "url": "https://cloudscape.design/ai/refining/response-regeneration",
+      "title": "Response regeneration - Cloudscape Design System"
+    },
+    {
       "url": "https://cloudscape.design/gen-ai/patterns/response-regeneration",
       "title": "Response regeneration - Cloudscape Design System"
     },
@@ -553,6 +611,10 @@
     {
       "url": "https://cloudscape.design/patterns/general/service-navigation",
       "title": "Service navigation - Cloudscape Design System"
+    },
+    {
+      "url": "https://cloudscape.design/ai/starting/shortcut-menus",
+      "title": "Shortcut menus - Cloudscape Design System"
     },
     {
       "url": "https://cloudscape.design/gen-ai/patterns/shortcut-menus",
@@ -659,6 +721,10 @@
       "title": "Typography - Cloudscape Design System"
     },
     {
+      "url": "https://cloudscape.design/ai/intervening/user-authorized-actions",
+      "title": "User authorized actions - Cloudscape Design System"
+    },
+    {
       "url": "https://cloudscape.design/gen-ai/patterns/user-authorized-actions",
       "title": "User authorized actions - Cloudscape Design System"
     },
@@ -681,6 +747,10 @@
     {
       "url": "https://cloudscape.design/patterns/resource-management/view",
       "title": "View resources - Cloudscape Design System"
+    },
+    {
+      "url": "https://cloudscape.design/ai/foundation/visual-affordance",
+      "title": "Visual affordance - Cloudscape Design System"
     },
     {
       "url": "https://cloudscape.design/gen-ai/foundation/visual-affordance",
